@@ -88,40 +88,40 @@
      "y": 38
     },
     {
-     "id": "home-6535",
-     "providerId": 6535,
-     "name": "Yalcouyé",
-     "num": 35,
+     "id": "home-493",
+     "providerId": 493,
+     "name": "Hinshelwood",
+     "num": 8,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-493",
-     "providerId": 493,
-     "name": "Hinshelwood",
-     "num": 8,
+     "id": "home-489",
+     "providerId": 489,
+     "name": "Minteh",
+     "num": 11,
      "pos": "AM",
      "role": "MID",
      "x": 34,
      "y": 50
     },
     {
-     "id": "home-489",
-     "providerId": 489,
-     "name": "Minteh",
-     "num": 11,
+     "id": "home-495",
+     "providerId": 495,
+     "name": "Kostoulas",
+     "num": 19,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-495",
-     "providerId": 495,
-     "name": "Kostoulas",
-     "num": 19,
+     "id": "home-1633",
+     "providerId": 1633,
+     "name": "Rutter",
+     "num": 10,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-11-29T14:05:00+00:00",
  "venue": null,
- "fetchedAt": "2026-11-28T01:47:31.856Z"
+ "fetchedAt": "2026-11-28T17:58:31.774Z"
 }

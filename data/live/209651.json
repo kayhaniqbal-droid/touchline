@@ -1,12 +1,12 @@
 {
  "fixtureId": 209651,
- "minute": 0,
- "status": "notstarted",
+ "minute": 90,
+ "status": "FT",
  "goals": {
-  "home": 0,
+  "home": 3,
   "away": 0
  },
- "lineupsConfirmed": false,
+ "lineupsConfirmed": true,
  "teams": {
   "home": {
    "code": "LEE",
@@ -28,10 +28,10 @@
      "y": 50
     },
     {
-     "id": "home-2846",
-     "providerId": 2846,
-     "name": "Muharemović",
-     "num": 5,
+     "id": "home-376",
+     "providerId": 376,
+     "name": "Justin",
+     "num": 24,
      "pos": "RCB",
      "role": "DEF",
      "x": 14,
@@ -48,80 +48,80 @@
      "y": 50
     },
     {
-     "id": "home-376",
-     "providerId": 376,
-     "name": "Justin",
-     "num": 24,
+     "id": "home-2846",
+     "providerId": 2846,
+     "name": "Muharemović",
+     "num": 5,
      "pos": "LCB",
      "role": "DEF",
      "x": 14,
      "y": 28
     },
     {
-     "id": "home-370",
-     "providerId": 370,
-     "name": "Gudmundsson",
-     "num": 3,
+     "id": "home-366",
+     "providerId": 366,
+     "name": "Bogle",
+     "num": 2,
      "pos": "RWB",
      "role": "MID",
      "x": 28,
      "y": 90
     },
     {
-     "id": "home-369",
-     "providerId": 369,
-     "name": "Stach",
-     "num": 18,
+     "id": "home-368",
+     "providerId": 368,
+     "name": "Ampadu",
+     "num": 4,
      "pos": "RCM",
      "role": "MID",
      "x": 25,
      "y": 60
     },
     {
-     "id": "home-368",
-     "providerId": 368,
-     "name": "Ampadu",
-     "num": 4,
+     "id": "home-369",
+     "providerId": 369,
+     "name": "Stach",
+     "num": null,
      "pos": "LCM",
      "role": "MID",
      "x": 25,
      "y": 40
     },
     {
-     "id": "home-367",
-     "providerId": 367,
-     "name": "Tanaka",
-     "num": 22,
+     "id": "home-1488",
+     "providerId": 1488,
+     "name": "Bard",
+     "num": null,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
      "y": 10
     },
     {
-     "id": "home-366",
-     "providerId": 366,
-     "name": "Bogle",
-     "num": 2,
+     "id": "home-830",
+     "providerId": 830,
+     "name": "Wilson",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 38,
      "y": 66
     },
     {
-     "id": "home-374",
-     "providerId": 374,
-     "name": "Okafor",
-     "num": 19,
+     "id": "home-380",
+     "providerId": 380,
+     "name": "Aaronson",
+     "num": null,
      "pos": "LAM",
      "role": "FWD",
      "x": 38,
      "y": 34
     },
     {
-     "id": "home-371",
-     "providerId": 371,
-     "name": "Calvert-Lewin",
-     "num": 9,
+     "id": "home-372",
+     "providerId": 372,
+     "name": "Nmecha",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -136,7 +136,7 @@
    "nick": "Coventry",
    "providerId": 203,
    "coach": null,
-   "formation": "4-2-3-1",
+   "formation": "3-4-2-1",
    "derivedShape": true,
    "players": [
     {
@@ -150,100 +150,100 @@
      "y": 50
     },
     {
-     "id": "away-6424",
-     "providerId": 6424,
-     "name": "DaSilva",
-     "num": 3,
-     "pos": "RB",
+     "id": "away-6687",
+     "providerId": 6687,
+     "name": "Thomas",
+     "num": 4,
+     "pos": "RCB",
      "role": "DEF",
-     "x": 82,
-     "y": 15
+     "x": 86,
+     "y": 28
     },
     {
      "id": "away-465",
      "providerId": 465,
      "name": "Pinnock",
      "num": 2,
-     "pos": "RCB",
+     "pos": "CB",
      "role": "DEF",
-     "x": 87,
-     "y": 37
+     "x": 88,
+     "y": 50
     },
     {
-     "id": "away-6687",
-     "providerId": 6687,
-     "name": "Thomas",
-     "num": 4,
+     "id": "away-4708",
+     "providerId": 4708,
+     "name": "Mfuni",
+     "num": 12,
      "pos": "LCB",
      "role": "DEF",
-     "x": 87,
-     "y": 63
+     "x": 86,
+     "y": 72
     },
     {
      "id": "away-6421",
      "providerId": 6421,
      "name": "v. Ewijk",
      "num": 27,
-     "pos": "LB",
-     "role": "DEF",
-     "x": 82,
-     "y": 85
+     "pos": "RWB",
+     "role": "MID",
+     "x": 72,
+     "y": 10
     },
     {
      "id": "away-6426",
      "providerId": 6426,
      "name": "Grimes",
-     "num": 6,
-     "pos": "RDM",
+     "num": null,
+     "pos": "RCM",
      "role": "MID",
      "x": 75,
-     "y": 38
+     "y": 40
     },
     {
      "id": "away-6425",
      "providerId": 6425,
      "name": "Torp",
-     "num": 29,
-     "pos": "LDM",
+     "num": null,
+     "pos": "LCM",
      "role": "MID",
      "x": 75,
-     "y": 62
+     "y": 60
     },
     {
-     "id": "away-6075",
-     "providerId": 6075,
-     "name": "Hamer",
-     "num": 38,
-     "pos": "RW",
+     "id": "away-6424",
+     "providerId": 6424,
+     "name": "DaSilva",
+     "num": 3,
+     "pos": "LWB",
      "role": "MID",
-     "x": 65,
-     "y": 16
-    },
-    {
-     "id": "away-6427",
-     "providerId": 6427,
-     "name": "Rudoni",
-     "num": 5,
-     "pos": "AM",
-     "role": "MID",
-     "x": 66,
-     "y": 50
-    },
-    {
-     "id": "away-6689",
-     "providerId": 6689,
-     "name": "Sakamoto",
-     "num": 7,
-     "pos": "LW",
-     "role": "MID",
-     "x": 65,
-     "y": 84
+     "x": 72,
+     "y": 90
     },
     {
      "id": "away-6887",
      "providerId": 6887,
      "name": "Thomas-Asante",
-     "num": 23,
+     "num": null,
+     "pos": "RAM",
+     "role": "FWD",
+     "x": 62,
+     "y": 34
+    },
+    {
+     "id": "away-3844",
+     "providerId": 3844,
+     "name": "Gboho",
+     "num": null,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 62,
+     "y": 66
+    },
+    {
+     "id": "away-6435",
+     "providerId": 6435,
+     "name": "Simms",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-11-28T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-11-28T01:47:53.370Z"
+ "fetchedAt": "2026-11-28T17:58:33.490Z"
 }
