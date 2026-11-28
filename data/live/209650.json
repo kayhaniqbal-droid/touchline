@@ -1,7 +1,7 @@
 {
  "fixtureId": 209650,
- "minute": 74,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 2,
   "away": 2
@@ -28,60 +28,60 @@
      "y": 50
     },
     {
-     "id": "home-4377",
-     "providerId": 4377,
-     "name": "Diop",
-     "num": 6,
+     "id": "home-4004",
+     "providerId": 4004,
+     "name": "Ouattara",
+     "num": 42,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
      "y": 85
     },
     {
-     "id": "home-6145",
-     "providerId": 6145,
-     "name": "O'Shea",
-     "num": 26,
+     "id": "home-4377",
+     "providerId": 4377,
+     "name": "Diop",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 13,
      "y": 63
     },
     {
-     "id": "home-6147",
-     "providerId": 6147,
-     "name": "Davis",
-     "num": 3,
+     "id": "home-6145",
+     "providerId": 6145,
+     "name": "O'Shea",
+     "num": 26,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-4004",
-     "providerId": 4004,
-     "name": "Ouattara",
-     "num": 42,
+     "id": "home-6147",
+     "providerId": 6147,
+     "name": "Davis",
+     "num": 3,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-828",
-     "providerId": 828,
-     "name": "Lukić",
-     "num": 23,
+     "id": "home-409",
+     "providerId": 409,
+     "name": "Luís",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
      "y": 62
     },
     {
-     "id": "home-409",
-     "providerId": 409,
-     "name": "Luís",
-     "num": null,
+     "id": "home-828",
+     "providerId": 828,
+     "name": "Lukić",
+     "num": 23,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -118,10 +118,10 @@
      "y": 16
     },
     {
-     "id": "home-1952",
-     "providerId": 1952,
-     "name": "Emersonn",
-     "num": 19,
+     "id": "home-411",
+     "providerId": 411,
+     "name": "Flemming",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -200,10 +200,10 @@
      "y": 38
     },
     {
-     "id": "away-528",
-     "providerId": 528,
-     "name": "Gomes",
-     "num": 35,
+     "id": "away-1630",
+     "providerId": 1630,
+     "name": "Barkley",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
@@ -220,10 +220,10 @@
      "y": 16
     },
     {
-     "id": "away-510",
-     "providerId": 510,
-     "name": "McGinn",
-     "num": 7,
+     "id": "away-2470",
+     "providerId": 2470,
+     "name": "Goretzka",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
@@ -240,10 +240,10 @@
      "y": 84
     },
     {
-     "id": "away-2471",
-     "providerId": 2471,
-     "name": "Jackson",
-     "num": 11,
+     "id": "away-4539",
+     "providerId": 4539,
+     "name": "Madjo",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-11-28T17:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-11-28T19:03:06.365Z"
+ "fetchedAt": "2026-11-28T20:44:23.957Z"
 }

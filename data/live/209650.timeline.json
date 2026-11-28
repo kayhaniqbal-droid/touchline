@@ -132,54 +132,54 @@
      "y": 50
     },
     {
-     "id": "home-4377",
-     "name": "Diop",
-     "num": 6,
+     "id": "home-4004",
+     "name": "Ouattara",
+     "num": 42,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
      "y": 85
     },
     {
-     "id": "home-6145",
-     "name": "O'Shea",
-     "num": 26,
+     "id": "home-4377",
+     "name": "Diop",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 13,
      "y": 63
     },
     {
-     "id": "home-6147",
-     "name": "Davis",
-     "num": 3,
+     "id": "home-6145",
+     "name": "O'Shea",
+     "num": 26,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-4004",
-     "name": "Ouattara",
-     "num": 42,
+     "id": "home-6147",
+     "name": "Davis",
+     "num": 3,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-828",
-     "name": "Lukić",
-     "num": 23,
+     "id": "home-409",
+     "name": "Luís",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
      "y": 62
     },
     {
-     "id": "home-409",
-     "name": "Luís",
-     "num": null,
+     "id": "home-828",
+     "name": "Lukić",
+     "num": 23,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -224,12 +224,12 @@
    ]
   },
   {
-   "id": "shift-home-74-like-for-like",
+   "id": "shift-home-74-double-change",
    "minute": 74,
    "side": "home",
-   "name": "74' Ipswich freshen it up",
-   "note": "Philogene-Bidace on for Clarke on 74', same job.",
-   "ruleId": "like-for-like",
+   "name": "74' Ipswich make a double change",
+   "note": "Philogene-Bidace and Flemming on together for Clarke and Emersonn on 74'.",
+   "ruleId": "double-change",
    "formation": "4-2-3-1",
    "players": [
     {
@@ -242,54 +242,54 @@
      "y": 50
     },
     {
-     "id": "home-4377",
-     "name": "Diop",
-     "num": 6,
+     "id": "home-4004",
+     "name": "Ouattara",
+     "num": 42,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
      "y": 85
     },
     {
-     "id": "home-6145",
-     "name": "O'Shea",
-     "num": 26,
+     "id": "home-4377",
+     "name": "Diop",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 13,
      "y": 63
     },
     {
-     "id": "home-6147",
-     "name": "Davis",
-     "num": 3,
+     "id": "home-6145",
+     "name": "O'Shea",
+     "num": 26,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-4004",
-     "name": "Ouattara",
-     "num": 42,
+     "id": "home-6147",
+     "name": "Davis",
+     "num": 3,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-828",
-     "name": "Lukić",
-     "num": 23,
+     "id": "home-409",
+     "name": "Luís",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
      "y": 62
     },
     {
-     "id": "home-409",
-     "name": "Luís",
-     "num": null,
+     "id": "home-828",
+     "name": "Lukić",
+     "num": 23,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -323,12 +323,232 @@
      "y": 16
     },
     {
-     "id": "home-1952",
-     "name": "Emersonn",
-     "num": 19,
+     "id": "home-411",
+     "name": "Flemming",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-away-78-double-change",
+   "minute": 78,
+   "side": "away",
+   "name": "78' Villa make a double change",
+   "note": "Barkley and Goretzka on together for Gomes and McGinn on 78'.",
+   "ruleId": "double-change",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-4055",
+     "name": "Suzuki",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-503",
+     "name": "Cash",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-519",
+     "name": "Lindelöf",
+     "num": 3,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-505",
+     "name": "Torres",
+     "num": 14,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-506",
+     "name": "Maatsen",
+     "num": 22,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-507",
+     "name": "Kamara",
+     "num": 8,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-1630",
+     "name": "Barkley",
+     "num": null,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-2255",
+     "name": "Mbaye",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-2470",
+     "name": "Goretzka",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-1178",
+     "name": "Manzambi",
+     "num": 44,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-2471",
+     "name": "Jackson",
+     "num": 11,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-away-83-like-for-like",
+   "minute": 83,
+   "side": "away",
+   "name": "83' Villa freshen it up",
+   "note": "Madjo on for Jackson on 83', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-4055",
+     "name": "Suzuki",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-503",
+     "name": "Cash",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-519",
+     "name": "Lindelöf",
+     "num": 3,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-505",
+     "name": "Torres",
+     "num": 14,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-506",
+     "name": "Maatsen",
+     "num": 22,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-507",
+     "name": "Kamara",
+     "num": 8,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-1630",
+     "name": "Barkley",
+     "num": null,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-2255",
+     "name": "Mbaye",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-2470",
+     "name": "Goretzka",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-1178",
+     "name": "Manzambi",
+     "num": 44,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-4539",
+     "name": "Madjo",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
      "y": 50
     }
    ]
