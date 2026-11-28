@@ -793,7 +793,7 @@
   },
   "209650": {
    "kickoff": "2026-11-28T17:30:00+00:00",
-   "status": "1st_half",
+   "status": "2nd_half",
    "home": "IPS",
    "away": "AVL",
    "confirmed": true
@@ -835,5 +835,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-11-28T17:58:33.929Z"
+ "updatedAt": "2026-11-28T19:03:07.810Z"
 }

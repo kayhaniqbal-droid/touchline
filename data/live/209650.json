@@ -1,9 +1,9 @@
 {
  "fixtureId": 209650,
- "minute": 27,
- "status": "1st_half",
+ "minute": 74,
+ "status": "2nd_half",
  "goals": {
-  "home": 1,
+  "home": 2,
   "away": 2
  },
  "lineupsConfirmed": true,
@@ -78,10 +78,10 @@
      "y": 62
     },
     {
-     "id": "home-4750",
-     "providerId": 4750,
-     "name": "Palacios",
-     "num": 25,
+     "id": "home-409",
+     "providerId": 409,
+     "name": "Luís",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -108,10 +108,10 @@
      "y": 50
     },
     {
-     "id": "home-6155",
-     "providerId": 6155,
-     "name": "Clarke",
-     "num": 47,
+     "id": "home-6152",
+     "providerId": 6152,
+     "name": "Philogene-Bidace",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 35,
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-6402",
-     "providerId": 6402,
-     "name": "Harwood-Bellis",
-     "num": 4,
+     "id": "away-503",
+     "providerId": 503,
+     "name": "Cash",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -210,10 +210,10 @@
      "y": 62
     },
     {
-     "id": "away-614",
-     "providerId": 614,
-     "name": "Alysson",
-     "num": 47,
+     "id": "away-2255",
+     "providerId": 2255,
+     "name": "Mbaye",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-11-28T17:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-11-28T17:58:32.621Z"
+ "fetchedAt": "2026-11-28T19:03:06.365Z"
 }
