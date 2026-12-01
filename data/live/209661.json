@@ -88,40 +88,40 @@
      "y": 38
     },
     {
-     "id": "home-329",
-     "providerId": 329,
-     "name": "Szoboszlai",
-     "num": 8,
+     "id": "home-331",
+     "providerId": 331,
+     "name": "Gakpo",
+     "num": 18,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-2261",
-     "providerId": 2261,
-     "name": "Barcola",
-     "num": 29,
+     "id": "home-329",
+     "providerId": 329,
+     "name": "Szoboszlai",
+     "num": 8,
      "pos": "AM",
      "role": "MID",
      "x": 34,
      "y": 50
     },
     {
-     "id": "home-332",
-     "providerId": 332,
-     "name": "Isak",
-     "num": 9,
+     "id": "home-2261",
+     "providerId": 2261,
+     "name": "Barcola",
+     "num": 29,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-341",
-     "providerId": 341,
-     "name": "Ngumoha",
-     "num": 73,
+     "id": "home-332",
+     "providerId": 332,
+     "name": "Isak",
+     "num": 9,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -200,10 +200,10 @@
      "y": 38
     },
     {
-     "id": "away-37161",
-     "providerId": 37161,
-     "name": "Ahoka",
-     "num": 29,
+     "id": "away-348",
+     "providerId": 348,
+     "name": "Xhaka",
+     "num": 34,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
@@ -220,10 +220,10 @@
      "y": 16
     },
     {
-     "id": "away-2369",
-     "providerId": 2369,
-     "name": "Rigg",
-     "num": 11,
+     "id": "away-37161",
+     "providerId": 37161,
+     "name": "Ahoka",
+     "num": 29,
      "pos": "AM",
      "role": "MID",
      "x": 66,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-02T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-01T00:13:11.611Z"
+ "fetchedAt": "2026-12-01T03:32:30.481Z"
 }

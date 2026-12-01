@@ -58,10 +58,10 @@
      "y": 37
     },
     {
-     "id": "home-801",
-     "providerId": 801,
-     "name": "Smith",
-     "num": 15,
+     "id": "home-1546",
+     "providerId": 1546,
+     "name": "Sánchez",
+     "num": 24,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-02T20:15:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-01T00:13:10.409Z"
+ "fetchedAt": "2026-12-01T03:32:29.060Z"
 }
