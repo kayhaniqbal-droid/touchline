@@ -1,7 +1,668 @@
 {
  "fixtureId": 209657,
- "title": "Brentford 0–0 Arsenal",
- "lineupStatus": "predicted",
- "phases": [],
+ "title": "Brentford 1–1 Arsenal",
+ "lineupStatus": "confirmed",
+ "phases": [
+  {
+   "id": "shift-away-61-double-change",
+   "minute": 61,
+   "side": "away",
+   "name": "61' Arsenal make a double change",
+   "note": "Timber and Rice on together for White and Guimarães on 61'.",
+   "ruleId": "double-change",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-442",
+     "name": "Raya",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-453",
+     "name": "Timber",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-3460",
+     "name": "Saliba",
+     "num": 2,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-4072",
+     "name": "Magalhães",
+     "num": 6,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-445",
+     "name": "Hincapié",
+     "num": 5,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-449",
+     "name": "Rice",
+     "num": null,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-451",
+     "name": "Merino",
+     "num": 23,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-450",
+     "name": "Madueke",
+     "num": 20,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-447",
+     "name": "Ødegaard",
+     "num": 8,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-454",
+     "name": "Eze",
+     "num": 10,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-456",
+     "name": "Gyökeres",
+     "num": 14,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-65-like-for-like",
+   "minute": 65,
+   "side": "home",
+   "name": "65' Brentford freshen it up",
+   "note": "Yarmoliuk on for Sangare on 65', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-4-2",
+   "players": [
+    {
+     "id": "home-462",
+     "name": "Kelleher",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-463",
+     "name": "Kayode",
+     "num": 33,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-464",
+     "name": "Ajer",
+     "num": 20,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-466",
+     "name": "van den Berg",
+     "num": 4,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-477",
+     "name": "Lewis-Potter",
+     "num": 23,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-410",
+     "name": "Anthony",
+     "num": 19,
+     "pos": "RM",
+     "role": "MID",
+     "x": 32,
+     "y": 86
+    },
+    {
+     "id": "home-468",
+     "name": "Yarmoliuk",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 28,
+     "y": 60
+    },
+    {
+     "id": "home-469",
+     "name": "Janelt",
+     "num": 27,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 28,
+     "y": 40
+    },
+    {
+     "id": "home-475",
+     "name": "Damsgaard",
+     "num": 24,
+     "pos": "LM",
+     "role": "MID",
+     "x": 32,
+     "y": 14
+    },
+    {
+     "id": "home-471",
+     "name": "Ouattara",
+     "num": 11,
+     "pos": "RS",
+     "role": "FWD",
+     "x": 43,
+     "y": 60
+    },
+    {
+     "id": "home-472",
+     "name": "Schade",
+     "num": 7,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 43,
+     "y": 40
+    }
+   ]
+  },
+  {
+   "id": "shift-home-79-double-change",
+   "minute": 79,
+   "side": "home",
+   "name": "79' Brentford make a double change",
+   "note": "Diouf and Jensen on together for Lewis-Potter and Anthony on 79'.",
+   "ruleId": "double-change",
+   "formation": "4-4-2",
+   "players": [
+    {
+     "id": "home-462",
+     "name": "Kelleher",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-463",
+     "name": "Kayode",
+     "num": 33,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-464",
+     "name": "Ajer",
+     "num": 20,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-466",
+     "name": "van den Berg",
+     "num": 4,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-1638",
+     "name": "Diouf",
+     "num": null,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-470",
+     "name": "Jensen",
+     "num": null,
+     "pos": "RM",
+     "role": "MID",
+     "x": 32,
+     "y": 86
+    },
+    {
+     "id": "home-468",
+     "name": "Yarmoliuk",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 28,
+     "y": 60
+    },
+    {
+     "id": "home-469",
+     "name": "Janelt",
+     "num": 27,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 28,
+     "y": 40
+    },
+    {
+     "id": "home-475",
+     "name": "Damsgaard",
+     "num": 24,
+     "pos": "LM",
+     "role": "MID",
+     "x": 32,
+     "y": 14
+    },
+    {
+     "id": "home-471",
+     "name": "Ouattara",
+     "num": 11,
+     "pos": "RS",
+     "role": "FWD",
+     "x": 43,
+     "y": 60
+    },
+    {
+     "id": "home-472",
+     "name": "Schade",
+     "num": 7,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 43,
+     "y": 40
+    }
+   ]
+  },
+  {
+   "id": "shift-away-79-double-change",
+   "minute": 79,
+   "side": "away",
+   "name": "79' Arsenal make a double change",
+   "note": "Lewis-Skelly and Tzolis on together for Merino and Madueke on 79'.",
+   "ruleId": "double-change",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-442",
+     "name": "Raya",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-453",
+     "name": "Timber",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-3460",
+     "name": "Saliba",
+     "num": 2,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-4072",
+     "name": "Magalhães",
+     "num": 6,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-445",
+     "name": "Hincapié",
+     "num": 5,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-449",
+     "name": "Rice",
+     "num": null,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-458",
+     "name": "Lewis-Skelly",
+     "num": null,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-3543",
+     "name": "Tzolis",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-447",
+     "name": "Ødegaard",
+     "num": 8,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-454",
+     "name": "Eze",
+     "num": 10,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-456",
+     "name": "Gyökeres",
+     "num": 14,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-away-85-like-for-like",
+   "minute": 85,
+   "side": "away",
+   "name": "85' Arsenal freshen it up",
+   "note": "Havertz on for Gyökeres on 85', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-442",
+     "name": "Raya",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-453",
+     "name": "Timber",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-3460",
+     "name": "Saliba",
+     "num": 2,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-4072",
+     "name": "Magalhães",
+     "num": 6,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-445",
+     "name": "Hincapié",
+     "num": 5,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-449",
+     "name": "Rice",
+     "num": null,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-458",
+     "name": "Lewis-Skelly",
+     "num": null,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-3543",
+     "name": "Tzolis",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-447",
+     "name": "Ødegaard",
+     "num": 8,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-454",
+     "name": "Eze",
+     "num": 10,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-4941",
+     "name": "Havertz",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-88-like-for-like",
+   "minute": 88,
+   "side": "home",
+   "name": "88' Brentford freshen it up",
+   "note": "Carvalho on for Kayode on 88', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-4-2",
+   "players": [
+    {
+     "id": "home-462",
+     "name": "Kelleher",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-4022",
+     "name": "Carvalho",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-464",
+     "name": "Ajer",
+     "num": 20,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-466",
+     "name": "van den Berg",
+     "num": 4,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-1638",
+     "name": "Diouf",
+     "num": null,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-470",
+     "name": "Jensen",
+     "num": null,
+     "pos": "RM",
+     "role": "MID",
+     "x": 32,
+     "y": 86
+    },
+    {
+     "id": "home-468",
+     "name": "Yarmoliuk",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 28,
+     "y": 60
+    },
+    {
+     "id": "home-469",
+     "name": "Janelt",
+     "num": 27,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 28,
+     "y": 40
+    },
+    {
+     "id": "home-475",
+     "name": "Damsgaard",
+     "num": 24,
+     "pos": "LM",
+     "role": "MID",
+     "x": 32,
+     "y": 14
+    },
+    {
+     "id": "home-471",
+     "name": "Ouattara",
+     "num": 11,
+     "pos": "RS",
+     "role": "FWD",
+     "x": 43,
+     "y": 60
+    },
+    {
+     "id": "home-472",
+     "name": "Schade",
+     "num": 7,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 43,
+     "y": 40
+    }
+   ]
+  }
+ ],
  "shifts": []
 }

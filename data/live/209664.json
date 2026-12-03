@@ -88,10 +88,10 @@
      "y": 38
     },
     {
-     "id": "home-30733",
-     "providerId": 30733,
-     "name": "Maddison",
-     "num": 10,
+     "id": "home-3474",
+     "providerId": 3474,
+     "name": "Williams-Barnett",
+     "num": 68,
      "pos": "RW",
      "role": "MID",
      "x": 35,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-03T20:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-02T15:28:54.634Z"
+ "fetchedAt": "2026-12-03T12:19:09.052Z"
 }
