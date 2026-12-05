@@ -912,7 +912,7 @@
   },
   "209667": {
    "kickoff": "2026-12-05T20:00:00+00:00",
-   "status": "2nd_half",
+   "status": "FT",
    "home": "BRE",
    "away": "MCI",
    "confirmed": true
@@ -975,5 +975,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-05T21:07:34.560Z"
+ "updatedAt": "2026-12-05T22:00:16.036Z"
 }
