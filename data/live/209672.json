@@ -1,12 +1,12 @@
 {
  "fixtureId": 209672,
- "minute": 0,
- "status": "notstarted",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 0,
-  "away": 0
+  "away": 1
  },
- "lineupsConfirmed": false,
+ "lineupsConfirmed": true,
  "teams": {
   "home": {
    "code": "NEW",
@@ -26,16 +26,6 @@
      "role": "GK",
      "x": 4,
      "y": 50
-    },
-    {
-     "id": "home-702",
-     "providerId": 702,
-     "name": "Hall",
-     "num": 3,
-     "pos": "RB",
-     "role": "DEF",
-     "x": 18,
-     "y": 85
     },
     {
      "id": "home-700",
@@ -58,20 +48,20 @@
      "y": 37
     },
     {
-     "id": "home-2052",
-     "providerId": 2052,
-     "name": "Dedić",
-     "num": 37,
+     "id": "home-702",
+     "providerId": 702,
+     "name": "Hall",
+     "num": 3,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-715",
-     "providerId": 715,
-     "name": "Willock",
-     "num": 28,
+     "id": "home-703",
+     "providerId": 703,
+     "name": "Miley",
+     "num": 67,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
@@ -81,47 +71,47 @@
      "id": "home-849",
      "providerId": 849,
      "name": "González",
-     "num": 6,
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
      "y": 38
     },
     {
-     "id": "home-708",
-     "providerId": 708,
-     "name": "Barnes",
-     "num": 11,
+     "id": "home-706",
+     "providerId": 706,
+     "name": "Murphy",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-703",
-     "providerId": 703,
-     "name": "Miley",
-     "num": 67,
+     "id": "home-705",
+     "providerId": 705,
+     "name": "Joelinton",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 34,
      "y": 50
     },
     {
-     "id": "home-706",
-     "providerId": 706,
-     "name": "Murphy",
-     "num": 23,
+     "id": "home-708",
+     "providerId": 708,
+     "name": "Barnes",
+     "num": 11,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-4279",
-     "providerId": 4279,
-     "name": "Osula",
-     "num": 10,
+     "id": "home-1464",
+     "providerId": 1464,
+     "name": "Fernández-Pardo",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -150,40 +140,40 @@
      "y": 50
     },
     {
-     "id": "away-346",
-     "providerId": 346,
-     "name": "Mandava",
-     "num": 17,
+     "id": "away-343",
+     "providerId": 343,
+     "name": "Mukiele",
+     "num": 20,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
      "y": 15
     },
     {
-     "id": "away-355",
-     "providerId": 355,
-     "name": "O'Nien",
-     "num": 13,
+     "id": "away-721",
+     "providerId": 721,
+     "name": "Danso",
+     "num": 4,
      "pos": "RCB",
      "role": "DEF",
      "x": 87,
      "y": 37
     },
     {
-     "id": "away-721",
-     "providerId": 721,
-     "name": "Danso",
-     "num": 4,
+     "id": "away-355",
+     "providerId": 355,
+     "name": "O'Nien",
+     "num": 13,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
      "y": 63
     },
     {
-     "id": "away-347",
-     "providerId": 347,
-     "name": "Hume",
-     "num": 32,
+     "id": "away-346",
+     "providerId": 346,
+     "name": "Mandava",
+     "num": 17,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
@@ -210,10 +200,10 @@
      "y": 62
     },
     {
-     "id": "away-7347",
-     "providerId": 7347,
-     "name": "Angulo",
-     "num": 10,
+     "id": "away-347",
+     "providerId": 347,
+     "name": "Hume",
+     "num": 32,
      "pos": "RW",
      "role": "MID",
      "x": 65,
@@ -230,20 +220,20 @@
      "y": 50
     },
     {
-     "id": "away-350",
-     "providerId": 350,
-     "name": "Talbi",
-     "num": 7,
+     "id": "away-7347",
+     "providerId": 7347,
+     "name": "Angulo",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
      "y": 84
     },
     {
-     "id": "away-353",
-     "providerId": 353,
-     "name": "Isidor",
-     "num": 18,
+     "id": "away-8389",
+     "providerId": 8389,
+     "name": "Tuterov",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +245,5 @@
  },
  "kickoff": "2026-12-06T14:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-06T00:47:37.961Z"
+ "fetchedAt": "2026-12-06T18:33:50.662Z"
 }
