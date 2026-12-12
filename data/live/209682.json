@@ -48,20 +48,20 @@
      "y": 63
     },
     {
-     "id": "home-325",
-     "providerId": 325,
-     "name": "van Dijk",
-     "num": 4,
+     "id": "home-3661",
+     "providerId": 3661,
+     "name": "Araújo",
+     "num": 33,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-3661",
-     "providerId": 3661,
-     "name": "Araújo",
-     "num": 33,
+     "id": "home-323",
+     "providerId": 323,
+     "name": "Gomez",
+     "num": 2,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
@@ -230,10 +230,10 @@
      "y": 34
     },
     {
-     "id": "away-374",
-     "providerId": 374,
-     "name": "Okafor",
-     "num": 19,
+     "id": "away-380",
+     "providerId": 380,
+     "name": "Aaronson",
+     "num": 11,
      "pos": "LAM",
      "role": "FWD",
      "x": 62,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-12T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-11T09:35:23.369Z"
+ "fetchedAt": "2026-12-12T03:03:24.519Z"
 }

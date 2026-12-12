@@ -98,10 +98,10 @@
      "y": 60
     },
     {
-     "id": "home-50187",
-     "providerId": 50187,
-     "name": "Hjertø-Dahl",
-     "num": 14,
+     "id": "home-4189",
+     "providerId": 4189,
+     "name": "Gourna-Douath",
+     "num": 29,
      "pos": "LCM",
      "role": "MID",
      "x": 27,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-12T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-11T09:35:24.971Z"
+ "fetchedAt": "2026-12-12T03:03:27.027Z"
 }

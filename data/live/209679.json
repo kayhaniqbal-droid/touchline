@@ -98,10 +98,10 @@
      "y": 84
     },
     {
-     "id": "home-837",
-     "providerId": 837,
-     "name": "King",
-     "num": 24,
+     "id": "home-842",
+     "providerId": 842,
+     "name": "Cairney",
+     "num": 10,
      "pos": "AM",
      "role": "MID",
      "x": 34,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-12T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-11T09:35:25.678Z"
+ "fetchedAt": "2026-12-12T03:03:28.155Z"
 }
