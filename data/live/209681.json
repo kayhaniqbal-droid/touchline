@@ -1,12 +1,12 @@
 {
  "fixtureId": 209681,
- "minute": 0,
- "status": "notstarted",
+ "minute": 93,
+ "status": "FT",
  "goals": {
   "home": 0,
-  "away": 0
+  "away": 3
  },
- "lineupsConfirmed": false,
+ "lineupsConfirmed": true,
  "teams": {
   "home": {
    "code": "IPS",
@@ -14,7 +14,7 @@
    "nick": "Ipswich",
    "providerId": 200,
    "coach": null,
-   "formation": "4-2-3-1",
+   "formation": "3-4-2-1",
    "derivedShape": true,
    "players": [
     {
@@ -28,100 +28,100 @@
      "y": 50
     },
     {
-     "id": "home-6147",
-     "providerId": 6147,
-     "name": "Davis",
-     "num": 3,
-     "pos": "RB",
-     "role": "DEF",
-     "x": 18,
-     "y": 85
-    },
-    {
      "id": "home-6145",
      "providerId": 6145,
      "name": "O'Shea",
      "num": 26,
      "pos": "RCB",
      "role": "DEF",
-     "x": 13,
-     "y": 63
+     "x": 14,
+     "y": 72
     },
     {
-     "id": "home-4377",
-     "providerId": 4377,
-     "name": "Diop",
-     "num": 6,
-     "pos": "LCB",
+     "id": "home-6146",
+     "providerId": 6146,
+     "name": "Kipré",
+     "num": null,
+     "pos": "CB",
      "role": "DEF",
-     "x": 13,
-     "y": 37
+     "x": 12,
+     "y": 50
     },
     {
      "id": "home-6160",
      "providerId": 6160,
      "name": "Greaves",
      "num": 24,
-     "pos": "LB",
+     "pos": "LCB",
      "role": "DEF",
-     "x": 18,
-     "y": 15
+     "x": 14,
+     "y": 28
     },
     {
      "id": "home-4004",
      "providerId": 4004,
      "name": "Ouattara",
      "num": 42,
-     "pos": "RDM",
+     "pos": "RWB",
      "role": "MID",
-     "x": 25,
-     "y": 62
+     "x": 28,
+     "y": 90
     },
     {
-     "id": "home-409",
-     "providerId": 409,
-     "name": "Luís",
-     "num": 12,
-     "pos": "LDM",
+     "id": "home-6148",
+     "providerId": 6148,
+     "name": "Matusiwa",
+     "num": null,
+     "pos": "RCM",
      "role": "MID",
      "x": 25,
-     "y": 38
+     "y": 60
     },
     {
-     "id": "home-1710",
-     "providerId": 1710,
-     "name": "Enciso",
-     "num": 10,
-     "pos": "RW",
+     "id": "home-6151",
+     "providerId": 6151,
+     "name": "Núñez",
+     "num": null,
+     "pos": "LCM",
      "role": "MID",
-     "x": 35,
-     "y": 84
+     "x": 25,
+     "y": 40
+    },
+    {
+     "id": "home-6147",
+     "providerId": 6147,
+     "name": "Davis",
+     "num": 3,
+     "pos": "LWB",
+     "role": "MID",
+     "x": 28,
+     "y": 10
     },
     {
      "id": "home-6131",
      "providerId": 6131,
      "name": "Issahaku",
      "num": 7,
-     "pos": "AM",
-     "role": "MID",
-     "x": 34,
-     "y": 50
+     "pos": "RAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 66
     },
     {
-     "id": "home-3393",
-     "providerId": 3393,
-     "name": "Maeda",
-     "num": 38,
-     "pos": "LW",
-     "role": "MID",
-     "x": 35,
-     "y": 16
+     "id": "home-6155",
+     "providerId": 6155,
+     "name": "Clarke",
+     "num": null,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 34
     },
     {
-     "id": "home-1952",
-     "providerId": 1952,
-     "name": "Emersonn",
-     "num": 19,
+     "id": "home-411",
+     "providerId": 411,
+     "name": "Flemming",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -136,7 +136,7 @@
    "nick": "Newcastle",
    "providerId": 4,
    "coach": null,
-   "formation": "4-2-3-1",
+   "formation": "4-3-3",
    "derivedShape": true,
    "players": [
     {
@@ -150,104 +150,104 @@
      "y": 50
     },
     {
-     "id": "away-702",
-     "providerId": 702,
-     "name": "Hall",
-     "num": 3,
+     "id": "away-703",
+     "providerId": 703,
+     "name": "Miley",
+     "num": 67,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
      "y": 15
     },
     {
-     "id": "away-701",
-     "providerId": 701,
-     "name": "Burn",
-     "num": 33,
+     "id": "away-700",
+     "providerId": 700,
+     "name": "Thiaw",
+     "num": 12,
      "pos": "RCB",
      "role": "DEF",
      "x": 87,
      "y": 37
     },
     {
-     "id": "away-700",
-     "providerId": 700,
-     "name": "Thiaw",
-     "num": 12,
+     "id": "away-3696",
+     "providerId": 3696,
+     "name": "Botman",
+     "num": null,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
      "y": 63
     },
     {
-     "id": "away-706",
-     "providerId": 706,
-     "name": "Murphy",
-     "num": 23,
+     "id": "away-702",
+     "providerId": 702,
+     "name": "Hall",
+     "num": 3,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
+     "id": "away-3618",
+     "providerId": 3618,
+     "name": "Bamba",
+     "num": null,
+     "pos": "DM",
+     "role": "MID",
+     "x": 75,
+     "y": 50
+    },
+    {
      "id": "away-849",
      "providerId": 849,
      "name": "González",
      "num": 6,
-     "pos": "RDM",
+     "pos": "RCM",
      "role": "MID",
-     "x": 75,
-     "y": 38
+     "x": 68,
+     "y": 32
     },
     {
-     "id": "away-703",
-     "providerId": 703,
-     "name": "Miley",
-     "num": 67,
-     "pos": "LDM",
+     "id": "away-5140",
+     "providerId": 5140,
+     "name": "Wissa",
+     "num": null,
+     "pos": "LCM",
      "role": "MID",
-     "x": 75,
-     "y": 62
+     "x": 68,
+     "y": 68
     },
     {
-     "id": "away-708",
-     "providerId": 708,
-     "name": "Barnes",
-     "num": 11,
+     "id": "away-706",
+     "providerId": 706,
+     "name": "Murphy",
+     "num": 23,
      "pos": "RW",
-     "role": "MID",
-     "x": 65,
+     "role": "FWD",
+     "x": 57,
      "y": 16
-    },
-    {
-     "id": "away-715",
-     "providerId": 715,
-     "name": "Willock",
-     "num": 28,
-     "pos": "AM",
-     "role": "MID",
-     "x": 66,
-     "y": 50
-    },
-    {
-     "id": "away-710",
-     "providerId": 710,
-     "name": "Elanga",
-     "num": 19,
-     "pos": "LW",
-     "role": "MID",
-     "x": 65,
-     "y": 84
     },
     {
      "id": "away-4279",
      "providerId": 4279,
      "name": "Osula",
-     "num": 10,
+     "num": null,
      "pos": "ST",
      "role": "FWD",
-     "x": 55,
+     "x": 54,
      "y": 50
+    },
+    {
+     "id": "away-2385",
+     "providerId": 2385,
+     "name": "Touré",
+     "num": null,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 57,
+     "y": 84
     }
    ],
    "bench": []
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-12T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-12T10:01:13.093Z"
+ "fetchedAt": "2026-12-13T01:50:22.541Z"
 }
