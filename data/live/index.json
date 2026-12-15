@@ -1045,12 +1045,12 @@
   },
   "642951": {
    "kickoff": "2026-12-14T20:00:00+00:00",
-   "status": "notstarted",
+   "status": "FT",
    "home": "HUL",
    "away": "TOT",
-   "confirmed": false
+   "confirmed": true
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-14T08:29:29.105Z"
+ "updatedAt": "2026-12-15T07:23:12.216Z"
 }
