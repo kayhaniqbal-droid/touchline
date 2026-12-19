@@ -1036,18 +1036,32 @@
    "away": "NFO",
    "confirmed": true
   },
+  "209685": {
+   "kickoff": "2026-12-20T16:30:00+00:00",
+   "status": "notstarted",
+   "home": "ARS",
+   "away": "MUN",
+   "confirmed": false
+  },
   "209686": {
    "kickoff": "2026-12-19T15:00:00+00:00",
-   "status": "notstarted",
+   "status": "1st_half",
    "home": "BOU",
    "away": "COV",
-   "confirmed": false
+   "confirmed": true
   },
   "209687": {
    "kickoff": "2026-12-19T12:30:00+00:00",
-   "status": "notstarted",
+   "status": "FT",
    "home": "BRE",
    "away": "NEW",
+   "confirmed": true
+  },
+  "209688": {
+   "kickoff": "2026-12-20T14:00:00+00:00",
+   "status": "notstarted",
+   "home": "BHA",
+   "away": "IPS",
    "confirmed": false
   },
   "209689": {
@@ -1059,10 +1073,10 @@
   },
   "209690": {
    "kickoff": "2026-12-19T15:00:00+00:00",
-   "status": "notstarted",
+   "status": "1st_half",
    "home": "LEE",
    "away": "FUL",
-   "confirmed": false
+   "confirmed": true
   },
   "209691": {
    "kickoff": "2026-12-19T17:30:00+00:00",
@@ -1073,9 +1087,23 @@
   },
   "209692": {
    "kickoff": "2026-12-19T15:00:00+00:00",
-   "status": "notstarted",
+   "status": "1st_half",
    "home": "MCI",
    "away": "HUL",
+   "confirmed": true
+  },
+  "209693": {
+   "kickoff": "2026-12-20T14:00:00+00:00",
+   "status": "notstarted",
+   "home": "NFO",
+   "away": "EVE",
+   "confirmed": false
+  },
+  "209694": {
+   "kickoff": "2026-12-20T14:00:00+00:00",
+   "status": "notstarted",
+   "home": "SUN",
+   "away": "CRY",
    "confirmed": false
   },
   "642951": {
@@ -1087,5 +1115,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-18T22:38:49.752Z"
+ "updatedAt": "2026-12-19T15:23:24.907Z"
 }
