@@ -1,7 +1,7 @@
 {
  "fixtureId": 209690,
- "minute": 22,
- "status": "1st_half",
+ "minute": 45,
+ "status": "halftime",
  "goals": {
   "home": 0,
   "away": 0
@@ -180,16 +180,6 @@
      "y": 63
     },
     {
-     "id": "away-4559",
-     "providerId": 4559,
-     "name": "Robinson",
-     "num": 33,
-     "pos": "LB",
-     "role": "DEF",
-     "x": 82,
-     "y": 85
-    },
-    {
      "id": "away-834",
      "providerId": 834,
      "name": "Castagne",
@@ -255,5 +245,5 @@
  },
  "kickoff": "2026-12-19T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-19T15:23:22.166Z"
+ "fetchedAt": "2026-12-19T15:59:37.076Z"
 }
