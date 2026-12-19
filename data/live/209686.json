@@ -1,10 +1,10 @@
 {
  "fixtureId": 209686,
- "minute": 45,
- "status": "halftime",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 1,
-  "away": 0
+  "away": 1
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -28,10 +28,10 @@
      "y": 50
     },
     {
-     "id": "home-801",
-     "providerId": 801,
-     "name": "Smith",
-     "num": 15,
+     "id": "home-786",
+     "providerId": 786,
+     "name": "Diakité",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
@@ -78,20 +78,20 @@
      "y": 62
     },
     {
-     "id": "home-789",
-     "providerId": 789,
-     "name": "Scott",
-     "num": 8,
+     "id": "home-2371",
+     "providerId": 2371,
+     "name": "Cook",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
      "y": 38
     },
     {
-     "id": "home-790",
-     "providerId": 790,
-     "name": "Adli",
-     "num": 21,
+     "id": "home-793",
+     "providerId": 793,
+     "name": "Kroupi",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 35,
@@ -108,20 +108,20 @@
      "y": 50
     },
     {
-     "id": "home-794",
-     "providerId": 794,
-     "name": "Tavernier",
-     "num": 16,
+     "id": "home-2372",
+     "providerId": 2372,
+     "name": "Brooks",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-795",
-     "providerId": 795,
-     "name": "Evanilson",
-     "num": 9,
+     "id": "home-663",
+     "providerId": 663,
+     "name": "Rayan",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -136,7 +136,7 @@
    "nick": "Coventry",
    "providerId": 203,
    "coach": null,
-   "formation": "5-3-2",
+   "formation": "3-4-2-1",
    "derivedShape": true,
    "players": [
     {
@@ -150,24 +150,14 @@
      "y": 50
     },
     {
-     "id": "away-6421",
-     "providerId": 6421,
-     "name": "v. Ewijk",
-     "num": 27,
-     "pos": "RWB",
-     "role": "DEF",
-     "x": 78,
-     "y": 12
-    },
-    {
-     "id": "away-465",
-     "providerId": 465,
-     "name": "Pinnock",
-     "num": 2,
+     "id": "away-6689",
+     "providerId": 6689,
+     "name": "Sakamoto",
+     "num": null,
      "pos": "RCB",
      "role": "DEF",
-     "x": 84,
-     "y": 30
+     "x": 86,
+     "y": 28
     },
     {
      "id": "away-6687",
@@ -176,18 +166,48 @@
      "num": 4,
      "pos": "CB",
      "role": "DEF",
-     "x": 86,
+     "x": 88,
      "y": 50
     },
     {
-     "id": "away-1362",
-     "providerId": 1362,
-     "name": "Amenda",
-     "num": 24,
+     "id": "away-465",
+     "providerId": 465,
+     "name": "Pinnock",
+     "num": 2,
      "pos": "LCB",
      "role": "DEF",
-     "x": 84,
-     "y": 70
+     "x": 86,
+     "y": 72
+    },
+    {
+     "id": "away-6421",
+     "providerId": 6421,
+     "name": "v. Ewijk",
+     "num": 27,
+     "pos": "RWB",
+     "role": "MID",
+     "x": 72,
+     "y": 10
+    },
+    {
+     "id": "away-3844",
+     "providerId": 3844,
+     "name": "Gboho",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 75,
+     "y": 40
+    },
+    {
+     "id": "away-6075",
+     "providerId": 6075,
+     "name": "Hamer",
+     "num": 38,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 75,
+     "y": 60
     },
     {
      "id": "away-4708",
@@ -195,59 +215,39 @@
      "name": "Mfuni",
      "num": 12,
      "pos": "LWB",
-     "role": "DEF",
-     "x": 78,
-     "y": 88
-    },
-    {
-     "id": "away-16696",
-     "providerId": 16696,
-     "name": "Yirenkyi",
-     "num": 8,
-     "pos": "RCM",
-     "role": "MID",
-     "x": 70,
-     "y": 32
-    },
-    {
-     "id": "away-6075",
-     "providerId": 6075,
-     "name": "Hamer",
-     "num": 38,
-     "pos": "CM",
      "role": "MID",
      "x": 72,
-     "y": 50
+     "y": 90
     },
     {
-     "id": "away-6425",
-     "providerId": 6425,
-     "name": "Torp",
-     "num": 29,
-     "pos": "LCM",
-     "role": "MID",
-     "x": 70,
-     "y": 68
-    },
-    {
-     "id": "away-6427",
-     "providerId": 6427,
-     "name": "Rudoni",
-     "num": 5,
-     "pos": "RS",
+     "id": "away-480",
+     "providerId": 480,
+     "name": "Onyeka",
+     "num": null,
+     "pos": "RAM",
      "role": "FWD",
-     "x": 58,
-     "y": 40
+     "x": 62,
+     "y": 34
+    },
+    {
+     "id": "away-1396",
+     "providerId": 1396,
+     "name": "Cherif",
+     "num": null,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 62,
+     "y": 66
     },
     {
      "id": "away-6887",
      "providerId": 6887,
      "name": "Thomas-Asante",
      "num": 23,
-     "pos": "LS",
+     "pos": "ST",
      "role": "FWD",
-     "x": 58,
-     "y": 60
+     "x": 55,
+     "y": 50
     }
    ],
    "bench": []
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-19T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-19T15:59:40.981Z"
+ "fetchedAt": "2026-12-19T17:27:17.053Z"
 }

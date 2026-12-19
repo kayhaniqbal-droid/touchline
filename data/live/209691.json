@@ -6,7 +6,7 @@
   "home": 0,
   "away": 0
  },
- "lineupsConfirmed": false,
+ "lineupsConfirmed": true,
  "teams": {
   "home": {
    "code": "LIV",
@@ -28,10 +28,10 @@
      "y": 50
     },
     {
-     "id": "home-336",
-     "providerId": 336,
-     "name": "Kerkez",
-     "num": 6,
+     "id": "home-3661",
+     "providerId": 3661,
+     "name": "Araújo",
+     "num": 33,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
@@ -48,20 +48,20 @@
      "y": 63
     },
     {
-     "id": "home-3661",
-     "providerId": 3661,
-     "name": "Araújo",
-     "num": 33,
+     "id": "home-336",
+     "providerId": 336,
+     "name": "Kerkez",
+     "num": 6,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-323",
-     "providerId": 323,
-     "name": "Gomez",
-     "num": 2,
+     "id": "home-340",
+     "providerId": 340,
+     "name": "Nyoni",
+     "num": 42,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
@@ -98,10 +98,10 @@
      "y": 84
     },
     {
-     "id": "home-2668",
-     "providerId": 2668,
-     "name": "Muñoz",
-     "num": 23,
+     "id": "home-331",
+     "providerId": 331,
+     "name": "Gakpo",
+     "num": 18,
      "pos": "AM",
      "role": "MID",
      "x": 34,
@@ -136,7 +136,7 @@
    "nick": "Spurs",
    "providerId": 9,
    "coach": null,
-   "formation": "4-2-3-1",
+   "formation": "4-3-3",
    "derivedShape": true,
    "players": [
     {
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-326",
-     "providerId": 326,
-     "name": "Robertson",
-     "num": 3,
+     "id": "away-719",
+     "providerId": 719,
+     "name": "Porro",
+     "num": 23,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -180,64 +180,54 @@
      "y": 63
     },
     {
-     "id": "away-719",
-     "providerId": 719,
-     "name": "Porro",
-     "num": 23,
+     "id": "away-326",
+     "providerId": 326,
+     "name": "Robertson",
+     "num": 3,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
-     "id": "away-732",
-     "providerId": 732,
-     "name": "Gray",
-     "num": 14,
-     "pos": "RDM",
+     "id": "away-704",
+     "providerId": 704,
+     "name": "Tonali",
+     "num": 16,
+     "pos": "DM",
      "role": "MID",
      "x": 75,
-     "y": 38
-    },
-    {
-     "id": "away-723",
-     "providerId": 723,
-     "name": "Bentancur",
-     "num": 30,
-     "pos": "LDM",
-     "role": "MID",
-     "x": 75,
-     "y": 62
+     "y": 50
     },
     {
      "id": "away-30733",
      "providerId": 30733,
      "name": "Maddison",
      "num": 10,
-     "pos": "RW",
+     "pos": "RCM",
      "role": "MID",
-     "x": 65,
-     "y": 16
+     "x": 68,
+     "y": 32
+    },
+    {
+     "id": "away-1643",
+     "providerId": 1643,
+     "name": "Fernandes",
+     "num": 18,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 68,
+     "y": 68
     },
     {
      "id": "away-725",
      "providerId": 725,
      "name": "Kudus",
      "num": 20,
-     "pos": "AM",
-     "role": "MID",
-     "x": 66,
-     "y": 50
-    },
-    {
-     "id": "away-731",
-     "providerId": 731,
-     "name": "Tel",
-     "num": 11,
-     "pos": "LW",
-     "role": "MID",
-     "x": 65,
-     "y": 84
+     "pos": "RW",
+     "role": "FWD",
+     "x": 57,
+     "y": 16
     },
     {
      "id": "away-4923",
@@ -246,8 +236,18 @@
      "num": 19,
      "pos": "ST",
      "role": "FWD",
-     "x": 55,
+     "x": 54,
      "y": 50
+    },
+    {
+     "id": "away-731",
+     "providerId": 731,
+     "name": "Tel",
+     "num": 11,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 57,
+     "y": 84
     }
    ],
    "bench": []
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-19T17:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-19T15:59:34.741Z"
+ "fetchedAt": "2026-12-19T17:27:14.459Z"
 }
