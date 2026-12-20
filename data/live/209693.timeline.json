@@ -1,6 +1,6 @@
 {
  "fixtureId": 209693,
- "title": "Nottingham Forest 2–0 Everton",
+ "title": "Nottingham Forest 2–1 Everton",
  "lineupStatus": "confirmed",
  "phases": [
   {
@@ -22,54 +22,54 @@
      "y": 50
     },
     {
-     "id": "away-805",
-     "name": "Tarkowski",
-     "num": 6,
+     "id": "away-806",
+     "name": "O'Brien",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
      "y": 15
     },
     {
-     "id": "away-8798",
-     "name": "Branthwaite",
-     "num": 4,
+     "id": "away-805",
+     "name": "Tarkowski",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 87,
      "y": 37
     },
     {
-     "id": "away-807",
-     "name": "Mykolenko",
-     "num": 16,
+     "id": "away-8798",
+     "name": "Branthwaite",
+     "num": 4,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
      "y": 63
     },
     {
-     "id": "away-806",
-     "name": "O'Brien",
-     "num": null,
+     "id": "away-807",
+     "name": "Mykolenko",
+     "num": 16,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
-     "id": "away-4825",
-     "name": "Armstrong",
-     "num": null,
+     "id": "away-804",
+     "name": "Garner",
+     "num": 37,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-804",
-     "name": "Garner",
-     "num": 37,
+     "id": "away-4825",
+     "name": "Armstrong",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
@@ -141,36 +141,36 @@
      "y": 72
     },
     {
-     "id": "home-1228",
-     "name": "Diomande",
-     "num": 2,
+     "id": "home-544",
+     "name": "Milenković",
+     "num": 31,
      "pos": "CB",
      "role": "DEF",
      "x": 12,
      "y": 50
     },
     {
-     "id": "home-544",
-     "name": "Milenković",
-     "num": 31,
+     "id": "home-1228",
+     "name": "Diomande",
+     "num": 2,
      "pos": "LCB",
      "role": "DEF",
      "x": 14,
      "y": 28
     },
     {
-     "id": "home-2871",
-     "name": "Netz",
-     "num": 25,
+     "id": "home-426",
+     "name": "Muñoz",
+     "num": 27,
      "pos": "RWB",
      "role": "MID",
      "x": 28,
      "y": 90
     },
     {
-     "id": "home-426",
-     "name": "Muñoz",
-     "num": 27,
+     "id": "home-2892",
+     "name": "Schlager",
+     "num": 21,
      "pos": "RCM",
      "role": "MID",
      "x": 25,
@@ -186,9 +186,9 @@
      "y": 40
     },
     {
-     "id": "home-2892",
-     "name": "Schlager",
-     "num": 21,
+     "id": "home-2871",
+     "name": "Netz",
+     "num": 25,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
@@ -219,6 +219,446 @@
      "pos": "ST",
      "role": "FWD",
      "x": 45,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-77-like-for-like",
+   "minute": 77,
+   "side": "home",
+   "name": "77' Forest freshen it up",
+   "note": "Hudson Odoi on for Ndoye on 77', same job.",
+   "ruleId": "like-for-like",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "id": "home-542",
+     "name": "Sels",
+     "num": 26,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-557",
+     "name": "Jair",
+     "num": 23,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 72
+    },
+    {
+     "id": "home-544",
+     "name": "Milenković",
+     "num": 31,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 12,
+     "y": 50
+    },
+    {
+     "id": "home-1228",
+     "name": "Diomande",
+     "num": 2,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 28
+    },
+    {
+     "id": "home-426",
+     "name": "Muñoz",
+     "num": 27,
+     "pos": "RWB",
+     "role": "MID",
+     "x": 28,
+     "y": 90
+    },
+    {
+     "id": "home-2892",
+     "name": "Schlager",
+     "num": 21,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 25,
+     "y": 60
+    },
+    {
+     "id": "home-547",
+     "name": "Sangaré",
+     "num": 6,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 25,
+     "y": 40
+    },
+    {
+     "id": "home-2871",
+     "name": "Netz",
+     "num": 25,
+     "pos": "LWB",
+     "role": "MID",
+     "x": 28,
+     "y": 10
+    },
+    {
+     "id": "home-553",
+     "name": "Hudson Odoi",
+     "num": null,
+     "pos": "RAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 66
+    },
+    {
+     "id": "home-550",
+     "name": "Gibbs-White",
+     "num": 10,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 34
+    },
+    {
+     "id": "home-552",
+     "name": "Jesus",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-78-like-for-like",
+   "minute": 78,
+   "side": "home",
+   "name": "78' Forest freshen it up",
+   "note": "Yates on for Schlager on 78', same job.",
+   "ruleId": "like-for-like",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "id": "home-542",
+     "name": "Sels",
+     "num": 26,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-557",
+     "name": "Jair",
+     "num": 23,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 72
+    },
+    {
+     "id": "home-544",
+     "name": "Milenković",
+     "num": 31,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 12,
+     "y": 50
+    },
+    {
+     "id": "home-1228",
+     "name": "Diomande",
+     "num": 2,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 28
+    },
+    {
+     "id": "home-426",
+     "name": "Muñoz",
+     "num": 27,
+     "pos": "RWB",
+     "role": "MID",
+     "x": 28,
+     "y": 90
+    },
+    {
+     "id": "home-554",
+     "name": "Yates",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 25,
+     "y": 60
+    },
+    {
+     "id": "home-547",
+     "name": "Sangaré",
+     "num": 6,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 25,
+     "y": 40
+    },
+    {
+     "id": "home-2871",
+     "name": "Netz",
+     "num": 25,
+     "pos": "LWB",
+     "role": "MID",
+     "x": 28,
+     "y": 10
+    },
+    {
+     "id": "home-553",
+     "name": "Hudson Odoi",
+     "num": null,
+     "pos": "RAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 66
+    },
+    {
+     "id": "home-550",
+     "name": "Gibbs-White",
+     "num": 10,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 34
+    },
+    {
+     "id": "home-552",
+     "name": "Jesus",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-84-like-for-like",
+   "minute": 84,
+   "side": "home",
+   "name": "84' Forest freshen it up",
+   "note": "Williams on for Netz on 84', same job.",
+   "ruleId": "like-for-like",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "id": "home-542",
+     "name": "Sels",
+     "num": 26,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-557",
+     "name": "Jair",
+     "num": 23,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 72
+    },
+    {
+     "id": "home-544",
+     "name": "Milenković",
+     "num": 31,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 12,
+     "y": 50
+    },
+    {
+     "id": "home-1228",
+     "name": "Diomande",
+     "num": 2,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 28
+    },
+    {
+     "id": "home-426",
+     "name": "Muñoz",
+     "num": 27,
+     "pos": "RWB",
+     "role": "MID",
+     "x": 28,
+     "y": 90
+    },
+    {
+     "id": "home-554",
+     "name": "Yates",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 25,
+     "y": 60
+    },
+    {
+     "id": "home-547",
+     "name": "Sangaré",
+     "num": 6,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 25,
+     "y": 40
+    },
+    {
+     "id": "home-546",
+     "name": "Williams",
+     "num": null,
+     "pos": "LWB",
+     "role": "MID",
+     "x": 28,
+     "y": 10
+    },
+    {
+     "id": "home-553",
+     "name": "Hudson Odoi",
+     "num": null,
+     "pos": "RAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 66
+    },
+    {
+     "id": "home-550",
+     "name": "Gibbs-White",
+     "num": 10,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 34
+    },
+    {
+     "id": "home-552",
+     "name": "Jesus",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-away-84-like-for-like",
+   "minute": 84,
+   "side": "away",
+   "name": "84' Everton freshen it up",
+   "note": "Johnson on for Mykolenko on 84', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-803",
+     "name": "Pickford",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-806",
+     "name": "O'Brien",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-805",
+     "name": "Tarkowski",
+     "num": 6,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-8798",
+     "name": "Branthwaite",
+     "num": 4,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-727",
+     "name": "Johnson",
+     "num": null,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-804",
+     "name": "Garner",
+     "num": 37,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-4825",
+     "name": "Armstrong",
+     "num": null,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-812",
+     "name": "Grealish",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-809",
+     "name": "Dewsbury-Hall",
+     "num": 8,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-3659",
+     "name": "George",
+     "num": 19,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-813",
+     "name": "Barry",
+     "num": 11,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
      "y": 50
     }
    ]

@@ -1,10 +1,10 @@
 {
  "fixtureId": 209693,
- "minute": 69,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 2,
-  "away": 0
+  "away": 1
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -38,40 +38,40 @@
      "y": 72
     },
     {
-     "id": "home-1228",
-     "providerId": 1228,
-     "name": "Diomande",
-     "num": 2,
+     "id": "home-544",
+     "providerId": 544,
+     "name": "Milenković",
+     "num": 31,
      "pos": "CB",
      "role": "DEF",
      "x": 12,
      "y": 50
     },
     {
-     "id": "home-544",
-     "providerId": 544,
-     "name": "Milenković",
-     "num": 31,
+     "id": "home-1228",
+     "providerId": 1228,
+     "name": "Diomande",
+     "num": 2,
      "pos": "LCB",
      "role": "DEF",
      "x": 14,
      "y": 28
     },
     {
-     "id": "home-2871",
-     "providerId": 2871,
-     "name": "Netz",
-     "num": 25,
+     "id": "home-426",
+     "providerId": 426,
+     "name": "Muñoz",
+     "num": 27,
      "pos": "RWB",
      "role": "MID",
      "x": 28,
      "y": 90
     },
     {
-     "id": "home-426",
-     "providerId": 426,
-     "name": "Muñoz",
-     "num": 27,
+     "id": "home-554",
+     "providerId": 554,
+     "name": "Yates",
+     "num": null,
      "pos": "RCM",
      "role": "MID",
      "x": 25,
@@ -88,20 +88,20 @@
      "y": 40
     },
     {
-     "id": "home-2892",
-     "providerId": 2892,
-     "name": "Schlager",
-     "num": 21,
+     "id": "home-546",
+     "providerId": 546,
+     "name": "Williams",
+     "num": null,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
      "y": 10
     },
     {
-     "id": "home-551",
-     "providerId": 551,
-     "name": "Ndoye",
-     "num": 14,
+     "id": "home-553",
+     "providerId": 553,
+     "name": "Hudson Odoi",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 38,
@@ -150,39 +150,39 @@
      "y": 50
     },
     {
-     "id": "away-805",
-     "providerId": 805,
-     "name": "Tarkowski",
-     "num": 6,
+     "id": "away-806",
+     "providerId": 806,
+     "name": "O'Brien",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
      "y": 15
     },
     {
-     "id": "away-8798",
-     "providerId": 8798,
-     "name": "Branthwaite",
-     "num": 4,
+     "id": "away-805",
+     "providerId": 805,
+     "name": "Tarkowski",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 87,
      "y": 37
     },
     {
-     "id": "away-807",
-     "providerId": 807,
-     "name": "Mykolenko",
-     "num": 16,
+     "id": "away-8798",
+     "providerId": 8798,
+     "name": "Branthwaite",
+     "num": 4,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
      "y": 63
     },
     {
-     "id": "away-806",
-     "providerId": 806,
-     "name": "O'Brien",
+     "id": "away-727",
+     "providerId": 727,
+     "name": "Johnson",
      "num": null,
      "pos": "LB",
      "role": "DEF",
@@ -190,20 +190,20 @@
      "y": 85
     },
     {
-     "id": "away-4825",
-     "providerId": 4825,
-     "name": "Armstrong",
-     "num": null,
+     "id": "away-804",
+     "providerId": 804,
+     "name": "Garner",
+     "num": 37,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-804",
-     "providerId": 804,
-     "name": "Garner",
-     "num": 37,
+     "id": "away-4825",
+     "providerId": 4825,
+     "name": "Armstrong",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-20T14:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-20T15:33:57.463Z"
+ "fetchedAt": "2026-12-20T16:16:24.000Z"
 }

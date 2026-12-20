@@ -1,9 +1,9 @@
 {
  "fixtureId": 209694,
- "minute": 73,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
-  "home": 1,
+  "home": 2,
   "away": 2
  },
  "lineupsConfirmed": true,
@@ -78,10 +78,10 @@
      "y": 62
     },
     {
-     "id": "home-1446",
-     "providerId": 1446,
-     "name": "Meunier",
-     "num": 12,
+     "id": "home-23785",
+     "providerId": 23785,
+     "name": "Angulo",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -98,10 +98,10 @@
      "y": 84
     },
     {
-     "id": "home-4743",
-     "providerId": 4743,
-     "name": "Diarra",
-     "num": 19,
+     "id": "home-12176",
+     "providerId": 12176,
+     "name": "Bi",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 34,
@@ -170,10 +170,10 @@
      "y": 50
     },
     {
-     "id": "away-1708",
-     "providerId": 1708,
-     "name": "Chilwell",
-     "num": 33,
+     "id": "away-3748",
+     "providerId": 3748,
+     "name": "Khalaili",
+     "num": null,
      "pos": "LCB",
      "role": "DEF",
      "x": 86,
@@ -230,20 +230,20 @@
      "y": 34
     },
     {
-     "id": "away-431",
-     "providerId": 431,
-     "name": "Pino",
-     "num": 10,
+     "id": "away-509",
+     "providerId": 509,
+     "name": "Guessand",
+     "num": null,
      "pos": "LAM",
      "role": "FWD",
      "x": 62,
      "y": 66
     },
     {
-     "id": "away-432",
-     "providerId": 432,
-     "name": "Mateta",
-     "num": 14,
+     "id": "away-434",
+     "providerId": 434,
+     "name": "Nketiah",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-20T14:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-20T15:33:57.145Z"
+ "fetchedAt": "2026-12-20T16:16:23.048Z"
 }
