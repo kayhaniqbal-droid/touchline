@@ -1,7 +1,7 @@
 {
  "fixtureId": 209689,
  "minute": 0,
- "status": "cancelled",
+ "status": "postponed",
  "goals": {
   "home": 0,
   "away": 0
@@ -14,14 +14,14 @@
    "nick": "Chelsea",
    "providerId": 13,
    "coach": null,
-   "formation": "3-4-2-1",
+   "formation": "4-2-3-1",
    "derivedShape": true,
    "players": [
     {
-     "id": "home-1701",
-     "providerId": 1701,
-     "name": "Penders",
-     "num": 39,
+     "id": "home-1629",
+     "providerId": 1629,
+     "name": "Martínez",
+     "num": 1,
      "pos": "GK",
      "role": "GK",
      "x": 4,
@@ -32,96 +32,96 @@
      "providerId": 907,
      "name": "Chavarría",
      "num": 29,
-     "pos": "RCB",
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
-    },
-    {
-     "id": "home-424",
-     "providerId": 424,
-     "name": "Lacroix",
-     "num": 5,
-     "pos": "CB",
-     "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-22880",
      "providerId": 22880,
      "name": "Colwill",
      "num": 6,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-1344",
+     "providerId": 1344,
+     "name": "Fofana",
+     "num": 3,
      "pos": "LCB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-399",
      "providerId": 399,
      "name": "Acheampong",
      "num": 34,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
     },
     {
-     "id": "home-511",
-     "providerId": 511,
-     "name": "Rogers",
-     "num": 17,
-     "pos": "RCM",
+     "id": "home-1345",
+     "providerId": 1345,
+     "name": "Caicedo",
+     "num": 25,
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 62
     },
     {
      "id": "home-4237",
      "providerId": 4237,
      "name": "Lavia",
      "num": 45,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
      "x": 25,
-     "y": 40
-    },
-    {
-     "id": "home-474",
-     "providerId": 474,
-     "name": "Henderson",
-     "num": 14,
-     "pos": "LWB",
-     "role": "MID",
-     "x": 28,
-     "y": 10
+     "y": 38
     },
     {
      "id": "home-395",
      "providerId": 395,
      "name": "Palmer",
      "num": 10,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "pos": "RW",
+     "role": "MID",
+     "x": 35,
+     "y": 84
+    },
+    {
+     "id": "home-511",
+     "providerId": 511,
+     "name": "Rogers",
+     "num": 17,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-394",
      "providerId": 394,
      "name": "Neto",
      "num": 7,
-     "pos": "LAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 34
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
-     "id": "home-390",
-     "providerId": 390,
-     "name": "Pedro",
-     "num": 9,
+     "id": "home-494",
+     "providerId": 494,
+     "name": "Welbeck",
+     "num": 18,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -150,30 +150,30 @@
      "y": 50
     },
     {
-     "id": "away-505",
-     "providerId": 505,
-     "name": "Torres",
-     "num": 14,
+     "id": "away-506",
+     "providerId": 506,
+     "name": "Maatsen",
+     "num": 22,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
      "y": 15
     },
     {
-     "id": "away-519",
-     "providerId": 519,
-     "name": "Lindelöf",
-     "num": 3,
+     "id": "away-505",
+     "providerId": 505,
+     "name": "Torres",
+     "num": 14,
      "pos": "RCB",
      "role": "DEF",
      "x": 87,
      "y": 37
     },
     {
-     "id": "away-4289",
-     "providerId": 4289,
-     "name": "Mings",
-     "num": 5,
+     "id": "away-6402",
+     "providerId": 6402,
+     "name": "Harwood-Bellis",
+     "num": 4,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
@@ -190,20 +190,20 @@
      "y": 85
     },
     {
-     "id": "away-507",
-     "providerId": 507,
-     "name": "Kamara",
-     "num": 8,
+     "id": "away-1178",
+     "providerId": 1178,
+     "name": "Manzambi",
+     "num": 44,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-1630",
-     "providerId": 1630,
-     "name": "Barkley",
-     "num": 6,
+     "id": "away-507",
+     "providerId": 507,
+     "name": "Kamara",
+     "num": 8,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
@@ -253,7 +253,7 @@
    "bench": []
   }
  },
- "kickoff": "2026-10-21T20:00:00+00:00",
+ "kickoff": "2026-12-21T20:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-10-21T18:54:24.410Z"
+ "fetchedAt": "2026-12-20T15:33:55.655Z"
 }

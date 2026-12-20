@@ -1041,7 +1041,7 @@
    "status": "notstarted",
    "home": "ARS",
    "away": "MUN",
-   "confirmed": false
+   "confirmed": true
   },
   "209686": {
    "kickoff": "2026-12-19T15:00:00+00:00",
@@ -1059,14 +1059,14 @@
   },
   "209688": {
    "kickoff": "2026-12-20T14:00:00+00:00",
-   "status": "notstarted",
+   "status": "2nd_half",
    "home": "BHA",
    "away": "IPS",
-   "confirmed": false
+   "confirmed": true
   },
   "209689": {
-   "kickoff": "2026-10-21T20:00:00+00:00",
-   "status": "cancelled",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "postponed",
    "home": "CHE",
    "away": "AVL",
    "confirmed": false
@@ -1094,17 +1094,17 @@
   },
   "209693": {
    "kickoff": "2026-12-20T14:00:00+00:00",
-   "status": "notstarted",
+   "status": "2nd_half",
    "home": "NFO",
    "away": "EVE",
-   "confirmed": false
+   "confirmed": true
   },
   "209694": {
    "kickoff": "2026-12-20T14:00:00+00:00",
-   "status": "notstarted",
+   "status": "2nd_half",
    "home": "SUN",
    "away": "CRY",
-   "confirmed": false
+   "confirmed": true
   },
   "642951": {
    "kickoff": "2026-12-14T20:00:00+00:00",
@@ -1115,5 +1115,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-19T21:54:33.122Z"
+ "updatedAt": "2026-12-20T15:34:01.705Z"
 }
