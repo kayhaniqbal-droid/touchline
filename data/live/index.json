@@ -1038,7 +1038,7 @@
   },
   "209685": {
    "kickoff": "2026-12-20T16:30:00+00:00",
-   "status": "notstarted",
+   "status": "2nd_half",
    "home": "ARS",
    "away": "MUN",
    "confirmed": true
@@ -1115,5 +1115,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-20T16:16:34.038Z"
+ "updatedAt": "2026-12-20T17:36:42.449Z"
 }
