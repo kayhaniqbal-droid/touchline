@@ -1,7 +1,7 @@
 {
  "fixtureId": 209689,
- "minute": 66,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 0,
   "away": 2
@@ -58,10 +58,10 @@
      "y": 37
     },
     {
-     "id": "home-907",
-     "providerId": 907,
-     "name": "Chavarría",
-     "num": 29,
+     "id": "home-3896",
+     "providerId": 3896,
+     "name": "Barco",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-503",
-     "providerId": 503,
-     "name": "Cash",
-     "num": 2,
+     "id": "away-4289",
+     "providerId": 4289,
+     "name": "Mings",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -200,30 +200,40 @@
      "y": 38
     },
     {
-     "id": "away-510",
-     "providerId": 510,
-     "name": "McGinn",
-     "num": 7,
+     "id": "away-2255",
+     "providerId": 2255,
+     "name": "Mbaye",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-1630",
+     "providerId": 1630,
+     "name": "Barkley",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-1178",
-     "providerId": 1178,
-     "name": "Manzambi",
-     "num": 44,
+     "id": "away-517",
+     "providerId": 517,
+     "name": "Buendía",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
      "y": 84
     },
     {
-     "id": "away-2471",
-     "providerId": 2471,
-     "name": "Jackson",
-     "num": 11,
+     "id": "away-1635",
+     "providerId": 1635,
+     "name": "Wan-Bissaka",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -235,5 +245,5 @@
  },
  "kickoff": "2026-12-21T20:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-21T21:26:02.886Z"
+ "fetchedAt": "2026-12-21T22:13:34.487Z"
 }
