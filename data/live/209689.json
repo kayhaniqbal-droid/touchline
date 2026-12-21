@@ -1,10 +1,10 @@
 {
  "fixtureId": 209689,
- "minute": 22,
- "status": "1st_half",
+ "minute": 66,
+ "status": "2nd_half",
  "goals": {
   "home": 0,
-  "away": 1
+  "away": 2
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -28,10 +28,10 @@
      "y": 50
     },
     {
-     "id": "home-393",
-     "providerId": 393,
-     "name": "Gusto",
-     "num": 27,
+     "id": "home-395",
+     "providerId": 395,
+     "name": "Palmer",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
@@ -78,10 +78,10 @@
      "y": 62
     },
     {
-     "id": "home-4237",
-     "providerId": 4237,
-     "name": "Lavia",
-     "num": 45,
+     "id": "home-390",
+     "providerId": 390,
+     "name": "Pedro",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -200,26 +200,6 @@
      "y": 38
     },
     {
-     "id": "away-528",
-     "providerId": 528,
-     "name": "Gomes",
-     "num": 35,
-     "pos": "LDM",
-     "role": "MID",
-     "x": 75,
-     "y": 62
-    },
-    {
-     "id": "away-614",
-     "providerId": 614,
-     "name": "Alysson",
-     "num": 47,
-     "pos": "RW",
-     "role": "MID",
-     "x": 65,
-     "y": 16
-    },
-    {
      "id": "away-510",
      "providerId": 510,
      "name": "McGinn",
@@ -255,5 +235,5 @@
  },
  "kickoff": "2026-12-21T20:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-21T20:22:30.946Z"
+ "fetchedAt": "2026-12-21T21:26:02.886Z"
 }
