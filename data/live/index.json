@@ -1066,10 +1066,10 @@
   },
   "209689": {
    "kickoff": "2026-12-21T20:00:00+00:00",
-   "status": "postponed",
+   "status": "notstarted",
    "home": "CHE",
    "away": "AVL",
-   "confirmed": false
+   "confirmed": true
   },
   "209690": {
    "kickoff": "2026-12-19T15:00:00+00:00",
@@ -1115,5 +1115,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-20T22:08:52.237Z"
+ "updatedAt": "2026-12-21T19:41:11.298Z"
 }
