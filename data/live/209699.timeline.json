@@ -10,7 +10,7 @@
    "name": "46' Fulham change it at the break",
    "note": "Morán and Reed off, Cairney and Palacios on at the break. That is a reset, not a tweak.",
    "ruleId": "halftime-double",
-   "formation": "3-4-2-1",
+   "formation": "4-3-3",
    "players": [
     {
      "id": "home-823",
@@ -25,19 +25,19 @@
      "id": "home-824",
      "name": "Tete",
      "num": 2,
-     "pos": "RCB",
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-2761",
      "name": "Affengruber",
      "num": 22,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
     },
     {
      "id": "home-826",
@@ -45,62 +45,53 @@
      "num": 3,
      "pos": "LCB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-834",
      "name": "Castagne",
      "num": 21,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-842",
      "name": "Cairney",
      "num": null,
-     "pos": "RCM",
+     "pos": "DM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 50
     },
     {
      "id": "home-829",
      "name": "Berge",
      "num": 16,
-     "pos": "LCM",
+     "pos": "RCM",
      "role": "MID",
-     "x": 25,
-     "y": 40
+     "x": 32,
+     "y": 68
     },
     {
      "id": "home-8608",
      "name": "Palacios",
      "num": null,
-     "pos": "LWB",
+     "pos": "LCM",
      "role": "MID",
-     "x": 28,
-     "y": 10
-    },
-    {
-     "id": "home-832",
-     "name": "Iwobi",
-     "num": 17,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "x": 32,
+     "y": 32
     },
     {
      "id": "home-89105",
      "name": "Zepa",
      "num": 35,
-     "pos": "LAM",
+     "pos": "RW",
      "role": "FWD",
-     "x": 38,
-     "y": 34
+     "x": 43,
+     "y": 84
     },
     {
      "id": "home-4095",
@@ -108,8 +99,17 @@
      "num": 9,
      "pos": "ST",
      "role": "FWD",
-     "x": 45,
+     "x": 46,
      "y": 50
+    },
+    {
+     "id": "home-832",
+     "name": "Iwobi",
+     "num": 17,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
     }
    ]
   },
@@ -120,7 +120,7 @@
    "name": "62' Fulham freshen it up",
    "note": "García on for Zepa on 62', same job.",
    "ruleId": "like-for-like",
-   "formation": "3-4-2-1",
+   "formation": "4-3-3",
    "players": [
     {
      "id": "home-823",
@@ -135,19 +135,19 @@
      "id": "home-824",
      "name": "Tete",
      "num": 2,
-     "pos": "RCB",
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-2761",
      "name": "Affengruber",
      "num": 22,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
     },
     {
      "id": "home-826",
@@ -155,62 +155,53 @@
      "num": 3,
      "pos": "LCB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-834",
      "name": "Castagne",
      "num": 21,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-842",
      "name": "Cairney",
      "num": null,
-     "pos": "RCM",
+     "pos": "DM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 50
     },
     {
      "id": "home-829",
      "name": "Berge",
      "num": 16,
-     "pos": "LCM",
+     "pos": "RCM",
      "role": "MID",
-     "x": 25,
-     "y": 40
+     "x": 32,
+     "y": 68
     },
     {
      "id": "home-8608",
      "name": "Palacios",
      "num": null,
-     "pos": "LWB",
+     "pos": "LCM",
      "role": "MID",
-     "x": 28,
-     "y": 10
-    },
-    {
-     "id": "home-832",
-     "name": "Iwobi",
-     "num": 17,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "x": 32,
+     "y": 32
     },
     {
      "id": "home-600",
      "name": "García",
      "num": null,
-     "pos": "LAM",
+     "pos": "RW",
      "role": "FWD",
-     "x": 38,
-     "y": 34
+     "x": 43,
+     "y": 84
     },
     {
      "id": "home-4095",
@@ -218,8 +209,17 @@
      "num": 9,
      "pos": "ST",
      "role": "FWD",
-     "x": 45,
+     "x": 46,
      "y": 50
+    },
+    {
+     "id": "home-832",
+     "name": "Iwobi",
+     "num": 17,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
     }
    ]
   },
@@ -278,9 +278,9 @@
      "y": 85
     },
     {
-     "id": "away-491",
-     "name": "De Cuyper",
-     "num": 29,
+     "id": "away-1614",
+     "name": "Andrés",
+     "num": 14,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
@@ -296,27 +296,27 @@
      "y": 62
     },
     {
-     "id": "away-1614",
-     "name": "Andrés",
-     "num": 14,
+     "id": "away-488",
+     "name": "Gómez",
+     "num": 25,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-488",
-     "name": "Gómez",
-     "num": 25,
+     "id": "away-493",
+     "name": "Hinshelwood",
+     "num": 8,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-493",
-     "name": "Hinshelwood",
-     "num": 8,
+     "id": "away-491",
+     "name": "De Cuyper",
+     "num": 29,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -388,9 +388,9 @@
      "y": 85
     },
     {
-     "id": "away-491",
-     "name": "De Cuyper",
-     "num": 29,
+     "id": "away-1614",
+     "name": "Andrés",
+     "num": 14,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
@@ -406,27 +406,27 @@
      "y": 62
     },
     {
-     "id": "away-1614",
-     "name": "Andrés",
-     "num": 14,
+     "id": "away-3490",
+     "name": "Costinha",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-3490",
-     "name": "Costinha",
-     "num": null,
+     "id": "away-493",
+     "name": "Hinshelwood",
+     "num": 8,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-493",
-     "name": "Hinshelwood",
-     "num": 8,
+     "id": "away-491",
+     "name": "De Cuyper",
+     "num": 29,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -450,7 +450,7 @@
    "name": "77' Fulham freshen it up",
    "note": "Larsson on for Iwobi on 77', same job.",
    "ruleId": "like-for-like",
-   "formation": "3-4-2-1",
+   "formation": "4-3-3",
    "players": [
     {
      "id": "home-823",
@@ -465,19 +465,19 @@
      "id": "home-824",
      "name": "Tete",
      "num": 2,
-     "pos": "RCB",
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-2761",
      "name": "Affengruber",
      "num": 22,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
     },
     {
      "id": "home-826",
@@ -485,62 +485,53 @@
      "num": 3,
      "pos": "LCB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-834",
      "name": "Castagne",
      "num": 21,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-842",
      "name": "Cairney",
      "num": null,
-     "pos": "RCM",
+     "pos": "DM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 50
     },
     {
      "id": "home-829",
      "name": "Berge",
      "num": 16,
-     "pos": "LCM",
+     "pos": "RCM",
      "role": "MID",
-     "x": 25,
-     "y": 40
+     "x": 32,
+     "y": 68
     },
     {
      "id": "home-8608",
      "name": "Palacios",
      "num": null,
-     "pos": "LWB",
+     "pos": "LCM",
      "role": "MID",
-     "x": 28,
-     "y": 10
-    },
-    {
-     "id": "home-3993",
-     "name": "Larsson",
-     "num": null,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "x": 32,
+     "y": 32
     },
     {
      "id": "home-600",
      "name": "García",
      "num": null,
-     "pos": "LAM",
+     "pos": "RW",
      "role": "FWD",
-     "x": 38,
-     "y": 34
+     "x": 43,
+     "y": 84
     },
     {
      "id": "home-4095",
@@ -548,8 +539,17 @@
      "num": 9,
      "pos": "ST",
      "role": "FWD",
-     "x": 45,
+     "x": 46,
      "y": 50
+    },
+    {
+     "id": "home-3993",
+     "name": "Larsson",
+     "num": null,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
     }
    ]
   },
@@ -558,7 +558,7 @@
    "minute": 81,
    "side": "away",
    "name": "81' Brighton make a double change",
-   "note": "Minteh and Wieffer on together for De Cuyper and Andrés on 81'.",
+   "note": "Wieffer and Minteh on together for Andrés and De Cuyper on 81'.",
    "ruleId": "double-change",
    "formation": "4-2-3-1",
    "players": [
@@ -608,8 +608,8 @@
      "y": 85
     },
     {
-     "id": "away-489",
-     "name": "Minteh",
+     "id": "away-483",
+     "name": "Wieffer",
      "num": null,
      "pos": "RDM",
      "role": "MID",
@@ -626,8 +626,8 @@
      "y": 62
     },
     {
-     "id": "away-483",
-     "name": "Wieffer",
+     "id": "away-3490",
+     "name": "Costinha",
      "num": null,
      "pos": "RW",
      "role": "MID",
@@ -635,18 +635,18 @@
      "y": 16
     },
     {
-     "id": "away-3490",
-     "name": "Costinha",
-     "num": null,
+     "id": "away-493",
+     "name": "Hinshelwood",
+     "num": 8,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-493",
-     "name": "Hinshelwood",
-     "num": 8,
+     "id": "away-489",
+     "name": "Minteh",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,

@@ -22,54 +22,54 @@
      "y": 50
     },
     {
-     "id": "home-805",
-     "name": "Tarkowski",
-     "num": 6,
+     "id": "home-806",
+     "name": "O'Brien",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
      "y": 85
     },
     {
-     "id": "home-8798",
-     "name": "Branthwaite",
-     "num": 4,
+     "id": "home-805",
+     "name": "Tarkowski",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 13,
      "y": 63
     },
     {
-     "id": "home-807",
-     "name": "Mykolenko",
-     "num": 16,
+     "id": "home-8798",
+     "name": "Branthwaite",
+     "num": 4,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-806",
-     "name": "O'Brien",
-     "num": null,
+     "id": "home-807",
+     "name": "Mykolenko",
+     "num": 16,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-6327",
-     "name": "Hackney",
-     "num": 30,
+     "id": "home-4825",
+     "name": "Armstrong",
+     "num": 45,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
      "y": 62
     },
     {
-     "id": "home-4825",
-     "name": "Armstrong",
-     "num": 45,
+     "id": "home-6327",
+     "name": "Hackney",
+     "num": 30,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -120,7 +120,7 @@
    "name": "71' Sunderland freshen it up",
    "note": "Isidor on for Tuterov on 71', same job.",
    "ruleId": "like-for-like",
-   "formation": "4-2-3-1",
+   "formation": "5-3-2",
    "players": [
     {
      "id": "away-342",
@@ -132,22 +132,31 @@
      "y": 50
     },
     {
+     "id": "away-347",
+     "name": "Hume",
+     "num": 32,
+     "pos": "RWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 12
+    },
+    {
      "id": "away-343",
      "name": "Mukiele",
      "num": 20,
-     "pos": "RB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 82,
-     "y": 15
+     "x": 84,
+     "y": 30
     },
     {
      "id": "away-721",
      "name": "Danso",
      "num": 4,
-     "pos": "RCB",
+     "pos": "CB",
      "role": "DEF",
-     "x": 87,
-     "y": 37
+     "x": 86,
+     "y": 50
     },
     {
      "id": "away-355",
@@ -155,71 +164,62 @@
      "num": 13,
      "pos": "LCB",
      "role": "DEF",
-     "x": 87,
-     "y": 63
+     "x": 84,
+     "y": 70
     },
     {
      "id": "away-346",
      "name": "Mandava",
      "num": 17,
-     "pos": "LB",
+     "pos": "LWB",
      "role": "DEF",
-     "x": 82,
-     "y": 85
-    },
-    {
-     "id": "away-347",
-     "name": "Hume",
-     "num": 32,
-     "pos": "RDM",
-     "role": "MID",
-     "x": 75,
-     "y": 38
-    },
-    {
-     "id": "away-349",
-     "name": "Sadiki",
-     "num": 27,
-     "pos": "LDM",
-     "role": "MID",
-     "x": 75,
-     "y": 62
-    },
-    {
-     "id": "away-37161",
-     "name": "Ahoka",
-     "num": 29,
-     "pos": "RW",
-     "role": "MID",
-     "x": 65,
-     "y": 16
+     "x": 78,
+     "y": 88
     },
     {
      "id": "away-4743",
      "name": "Diarra",
      "num": 19,
-     "pos": "AM",
+     "pos": "RCM",
      "role": "MID",
-     "x": 66,
+     "x": 70,
+     "y": 32
+    },
+    {
+     "id": "away-37161",
+     "name": "Ahoka",
+     "num": 29,
+     "pos": "CM",
+     "role": "MID",
+     "x": 72,
      "y": 50
     },
     {
-     "id": "away-7347",
-     "name": "Angulo",
-     "num": 10,
-     "pos": "LW",
+     "id": "away-349",
+     "name": "Sadiki",
+     "num": 27,
+     "pos": "LCM",
      "role": "MID",
-     "x": 65,
-     "y": 84
+     "x": 70,
+     "y": 68
     },
     {
      "id": "away-353",
      "name": "Isidor",
      "num": null,
-     "pos": "ST",
+     "pos": "RS",
      "role": "FWD",
-     "x": 55,
-     "y": 50
+     "x": 58,
+     "y": 40
+    },
+    {
+     "id": "away-7347",
+     "name": "Angulo",
+     "num": 10,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 58,
+     "y": 60
     }
    ]
   },
@@ -242,54 +242,54 @@
      "y": 50
     },
     {
-     "id": "home-805",
-     "name": "Tarkowski",
-     "num": 6,
+     "id": "home-806",
+     "name": "O'Brien",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
      "y": 85
     },
     {
-     "id": "home-8798",
-     "name": "Branthwaite",
-     "num": 4,
+     "id": "home-805",
+     "name": "Tarkowski",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 13,
      "y": 63
     },
     {
-     "id": "home-807",
-     "name": "Mykolenko",
-     "num": 16,
+     "id": "home-8798",
+     "name": "Branthwaite",
+     "num": 4,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-806",
-     "name": "O'Brien",
-     "num": null,
+     "id": "home-807",
+     "name": "Mykolenko",
+     "num": 16,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-811",
-     "name": "Alcaraz",
-     "num": null,
+     "id": "home-4825",
+     "name": "Armstrong",
+     "num": 45,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
      "y": 62
     },
     {
-     "id": "home-4825",
-     "name": "Armstrong",
-     "num": 45,
+     "id": "home-811",
+     "name": "Alcaraz",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -340,7 +340,7 @@
    "name": "82' Sunderland freshen it up",
    "note": "Ballard on for Diarra on 82', same job.",
    "ruleId": "like-for-like",
-   "formation": "4-2-3-1",
+   "formation": "5-3-2",
    "players": [
     {
      "id": "away-342",
@@ -352,22 +352,31 @@
      "y": 50
     },
     {
+     "id": "away-347",
+     "name": "Hume",
+     "num": 32,
+     "pos": "RWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 12
+    },
+    {
      "id": "away-343",
      "name": "Mukiele",
      "num": 20,
-     "pos": "RB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 82,
-     "y": 15
+     "x": 84,
+     "y": 30
     },
     {
      "id": "away-721",
      "name": "Danso",
      "num": 4,
-     "pos": "RCB",
+     "pos": "CB",
      "role": "DEF",
-     "x": 87,
-     "y": 37
+     "x": 86,
+     "y": 50
     },
     {
      "id": "away-355",
@@ -375,71 +384,62 @@
      "num": 13,
      "pos": "LCB",
      "role": "DEF",
-     "x": 87,
-     "y": 63
+     "x": 84,
+     "y": 70
     },
     {
      "id": "away-346",
      "name": "Mandava",
      "num": 17,
-     "pos": "LB",
+     "pos": "LWB",
      "role": "DEF",
-     "x": 82,
-     "y": 85
-    },
-    {
-     "id": "away-347",
-     "name": "Hume",
-     "num": 32,
-     "pos": "RDM",
-     "role": "MID",
-     "x": 75,
-     "y": 38
-    },
-    {
-     "id": "away-349",
-     "name": "Sadiki",
-     "num": 27,
-     "pos": "LDM",
-     "role": "MID",
-     "x": 75,
-     "y": 62
-    },
-    {
-     "id": "away-37161",
-     "name": "Ahoka",
-     "num": 29,
-     "pos": "RW",
-     "role": "MID",
-     "x": 65,
-     "y": 16
+     "x": 78,
+     "y": 88
     },
     {
      "id": "away-344",
      "name": "Ballard",
      "num": null,
-     "pos": "AM",
+     "pos": "RCM",
      "role": "MID",
-     "x": 66,
+     "x": 70,
+     "y": 32
+    },
+    {
+     "id": "away-37161",
+     "name": "Ahoka",
+     "num": 29,
+     "pos": "CM",
+     "role": "MID",
+     "x": 72,
      "y": 50
     },
     {
-     "id": "away-7347",
-     "name": "Angulo",
-     "num": 10,
-     "pos": "LW",
+     "id": "away-349",
+     "name": "Sadiki",
+     "num": 27,
+     "pos": "LCM",
      "role": "MID",
-     "x": 65,
-     "y": 84
+     "x": 70,
+     "y": 68
     },
     {
      "id": "away-353",
      "name": "Isidor",
      "num": null,
-     "pos": "ST",
+     "pos": "RS",
      "role": "FWD",
-     "x": 55,
-     "y": 50
+     "x": 58,
+     "y": 40
+    },
+    {
+     "id": "away-7347",
+     "name": "Angulo",
+     "num": 10,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 58,
+     "y": 60
     }
    ]
   }

@@ -1,7 +1,7 @@
 {
  "fixtureId": 209701,
- "minute": 96,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 0,
   "away": 0
@@ -14,7 +14,7 @@
    "nick": "Ipswich",
    "providerId": 200,
    "coach": null,
-   "formation": "3-4-2-1",
+   "formation": "4-2-3-1",
    "derivedShape": true,
    "players": [
     {
@@ -28,94 +28,94 @@
      "y": 50
     },
     {
-     "id": "home-6145",
-     "providerId": 6145,
-     "name": "O'Shea",
-     "num": 26,
-     "pos": "RCB",
+     "id": "home-4004",
+     "providerId": 4004,
+     "name": "Ouattara",
+     "num": 42,
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-4377",
      "providerId": 4377,
      "name": "Diop",
      "num": 6,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-6145",
+     "providerId": 6145,
+     "name": "O'Shea",
+     "num": 26,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-6160",
      "providerId": 6160,
      "name": "Greaves",
      "num": null,
-     "pos": "LCB",
+     "pos": "LB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-6148",
      "providerId": 6148,
      "name": "Matusiwa",
      "num": 5,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
-    },
-    {
-     "id": "home-4004",
-     "providerId": 4004,
-     "name": "Ouattara",
-     "num": 42,
-     "pos": "RCM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 62
     },
     {
      "id": "home-828",
      "providerId": 828,
      "name": "Lukić",
      "num": 23,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
      "x": 25,
-     "y": 40
-    },
-    {
-     "id": "home-1710",
-     "providerId": 1710,
-     "name": "Enciso",
-     "num": null,
-     "pos": "LWB",
-     "role": "MID",
-     "x": 28,
-     "y": 10
+     "y": 38
     },
     {
      "id": "home-3393",
      "providerId": 3393,
      "name": "Maeda",
      "num": null,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "pos": "RW",
+     "role": "MID",
+     "x": 35,
+     "y": 84
+    },
+    {
+     "id": "home-1710",
+     "providerId": 1710,
+     "name": "Enciso",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-6152",
      "providerId": 6152,
      "name": "Philogene-Bidace",
      "num": null,
-     "pos": "LAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 34
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-6161",
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-26T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T16:56:27.195Z"
+ "fetchedAt": "2026-12-26T17:55:31.065Z"
 }

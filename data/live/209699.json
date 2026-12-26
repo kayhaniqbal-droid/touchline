@@ -14,7 +14,7 @@
    "nick": "Fulham",
    "providerId": 6,
    "coach": null,
-   "formation": "3-4-2-1",
+   "formation": "4-3-3",
    "derivedShape": true,
    "players": [
     {
@@ -32,20 +32,20 @@
      "providerId": 824,
      "name": "Tete",
      "num": 2,
-     "pos": "RCB",
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-2761",
      "providerId": 2761,
      "name": "Affengruber",
      "num": 22,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
     },
     {
      "id": "home-826",
@@ -54,68 +54,58 @@
      "num": 3,
      "pos": "LCB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-834",
      "providerId": 834,
      "name": "Castagne",
      "num": 21,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-842",
      "providerId": 842,
      "name": "Cairney",
      "num": null,
-     "pos": "RCM",
+     "pos": "DM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 50
     },
     {
      "id": "home-829",
      "providerId": 829,
      "name": "Berge",
      "num": 16,
-     "pos": "LCM",
+     "pos": "RCM",
      "role": "MID",
-     "x": 25,
-     "y": 40
+     "x": 32,
+     "y": 68
     },
     {
      "id": "home-8608",
      "providerId": 8608,
      "name": "Palacios",
      "num": null,
-     "pos": "LWB",
+     "pos": "LCM",
      "role": "MID",
-     "x": 28,
-     "y": 10
-    },
-    {
-     "id": "home-3993",
-     "providerId": 3993,
-     "name": "Larsson",
-     "num": null,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "x": 32,
+     "y": 32
     },
     {
      "id": "home-600",
      "providerId": 600,
      "name": "García",
      "num": null,
-     "pos": "LAM",
+     "pos": "RW",
      "role": "FWD",
-     "x": 38,
-     "y": 34
+     "x": 43,
+     "y": 84
     },
     {
      "id": "home-4095",
@@ -124,8 +114,18 @@
      "num": 9,
      "pos": "ST",
      "role": "FWD",
-     "x": 45,
+     "x": 46,
      "y": 50
+    },
+    {
+     "id": "home-3993",
+     "providerId": 3993,
+     "name": "Larsson",
+     "num": null,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
     }
    ],
    "bench": []
@@ -190,9 +190,9 @@
      "y": 85
     },
     {
-     "id": "away-489",
-     "providerId": 489,
-     "name": "Minteh",
+     "id": "away-483",
+     "providerId": 483,
+     "name": "Wieffer",
      "num": null,
      "pos": "RDM",
      "role": "MID",
@@ -210,9 +210,9 @@
      "y": 62
     },
     {
-     "id": "away-483",
-     "providerId": 483,
-     "name": "Wieffer",
+     "id": "away-3490",
+     "providerId": 3490,
+     "name": "Costinha",
      "num": null,
      "pos": "RW",
      "role": "MID",
@@ -220,20 +220,20 @@
      "y": 16
     },
     {
-     "id": "away-3490",
-     "providerId": 3490,
-     "name": "Costinha",
-     "num": null,
+     "id": "away-493",
+     "providerId": 493,
+     "name": "Hinshelwood",
+     "num": 8,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-493",
-     "providerId": 493,
-     "name": "Hinshelwood",
-     "num": 8,
+     "id": "away-489",
+     "providerId": 489,
+     "name": "Minteh",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-26T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T16:56:27.590Z"
+ "fetchedAt": "2026-12-26T17:55:33.760Z"
 }

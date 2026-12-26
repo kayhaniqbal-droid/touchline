@@ -14,7 +14,7 @@
    "nick": "Spurs",
    "providerId": 9,
    "coach": null,
-   "formation": "4-3-3",
+   "formation": "4-2-3-1",
    "derivedShape": true,
    "players": [
     {
@@ -72,30 +72,20 @@
      "providerId": 772,
      "name": "Gallagher",
      "num": null,
-     "pos": "DM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 50
-    },
-    {
-     "id": "home-726",
-     "providerId": 726,
-     "name": "Bergvall",
-     "num": null,
-     "pos": "RCM",
-     "role": "MID",
-     "x": 32,
-     "y": 68
+     "y": 62
     },
     {
      "id": "home-1643",
      "providerId": 1643,
      "name": "Fernandes",
      "num": 18,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
-     "x": 32,
-     "y": 32
+     "x": 25,
+     "y": 38
     },
     {
      "id": "home-24019",
@@ -103,29 +93,39 @@
      "name": "Kulusevski",
      "num": null,
      "pos": "RW",
-     "role": "FWD",
-     "x": 43,
+     "role": "MID",
+     "x": 35,
      "y": 84
+    },
+    {
+     "id": "home-726",
+     "providerId": 726,
+     "name": "Bergvall",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-731",
      "providerId": 731,
      "name": "Tel",
      "num": null,
-     "pos": "ST",
-     "role": "FWD",
-     "x": 46,
-     "y": 50
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-4923",
      "providerId": 4923,
      "name": "Solanke",
      "num": 19,
-     "pos": "LW",
+     "pos": "ST",
      "role": "FWD",
-     "x": 43,
-     "y": 16
+     "x": 45,
+     "y": 50
     }
    ],
    "bench": []
@@ -210,30 +210,30 @@
      "y": 62
     },
     {
-     "id": "away-663",
-     "providerId": 663,
-     "name": "Rayan",
-     "num": 37,
+     "id": "away-794",
+     "providerId": 794,
+     "name": "Tavernier",
+     "num": 16,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-790",
-     "providerId": 790,
-     "name": "Adli",
-     "num": null,
+     "id": "away-663",
+     "providerId": 663,
+     "name": "Rayan",
+     "num": 37,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-794",
-     "providerId": 794,
-     "name": "Tavernier",
-     "num": 16,
+     "id": "away-790",
+     "providerId": 790,
+     "name": "Adli",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-26T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T16:56:26.143Z"
+ "fetchedAt": "2026-12-26T17:55:30.199Z"
 }

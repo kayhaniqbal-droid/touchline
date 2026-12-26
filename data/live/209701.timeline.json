@@ -120,7 +120,7 @@
    "name": "66' Ipswich freshen it up",
    "note": "Maeda on for Issahaku on 66', same job.",
    "ruleId": "like-for-like",
-   "formation": "3-4-2-1",
+   "formation": "4-2-3-1",
    "players": [
     {
      "id": "home-6143",
@@ -132,85 +132,85 @@
      "y": 50
     },
     {
-     "id": "home-6145",
-     "name": "O'Shea",
-     "num": 26,
-     "pos": "RCB",
+     "id": "home-4004",
+     "name": "Ouattara",
+     "num": 42,
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-4377",
      "name": "Diop",
      "num": 6,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-6145",
+     "name": "O'Shea",
+     "num": 26,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-6147",
      "name": "Davis",
      "num": 3,
-     "pos": "LCB",
+     "pos": "LB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-6148",
      "name": "Matusiwa",
      "num": 5,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
-    },
-    {
-     "id": "home-4004",
-     "name": "Ouattara",
-     "num": 42,
-     "pos": "RCM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 62
     },
     {
      "id": "home-828",
      "name": "Lukić",
      "num": 23,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
      "x": 25,
-     "y": 40
-    },
-    {
-     "id": "home-409",
-     "name": "Luís",
-     "num": 12,
-     "pos": "LWB",
-     "role": "MID",
-     "x": 28,
-     "y": 10
+     "y": 38
     },
     {
      "id": "home-3393",
      "name": "Maeda",
      "num": null,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "pos": "RW",
+     "role": "MID",
+     "x": 35,
+     "y": 84
+    },
+    {
+     "id": "home-409",
+     "name": "Luís",
+     "num": 12,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-6155",
      "name": "Clarke",
      "num": 47,
-     "pos": "LAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 34
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-411",
@@ -230,7 +230,7 @@
    "name": "67' Ipswich make a double change",
    "note": "Enciso and Akpom on together for Luís and Flemming on 67'.",
    "ruleId": "double-change",
-   "formation": "3-4-2-1",
+   "formation": "4-2-3-1",
    "players": [
     {
      "id": "home-6143",
@@ -242,85 +242,85 @@
      "y": 50
     },
     {
-     "id": "home-6145",
-     "name": "O'Shea",
-     "num": 26,
-     "pos": "RCB",
+     "id": "home-4004",
+     "name": "Ouattara",
+     "num": 42,
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-4377",
      "name": "Diop",
      "num": 6,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-6145",
+     "name": "O'Shea",
+     "num": 26,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-6147",
      "name": "Davis",
      "num": 3,
-     "pos": "LCB",
+     "pos": "LB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-6148",
      "name": "Matusiwa",
      "num": 5,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
-    },
-    {
-     "id": "home-4004",
-     "name": "Ouattara",
-     "num": 42,
-     "pos": "RCM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 62
     },
     {
      "id": "home-828",
      "name": "Lukić",
      "num": 23,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
      "x": 25,
-     "y": 40
-    },
-    {
-     "id": "home-1710",
-     "name": "Enciso",
-     "num": null,
-     "pos": "LWB",
-     "role": "MID",
-     "x": 28,
-     "y": 10
+     "y": 38
     },
     {
      "id": "home-3393",
      "name": "Maeda",
      "num": null,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "pos": "RW",
+     "role": "MID",
+     "x": 35,
+     "y": 84
+    },
+    {
+     "id": "home-1710",
+     "name": "Enciso",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-6155",
      "name": "Clarke",
      "num": 47,
-     "pos": "LAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 34
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-6161",
@@ -450,7 +450,7 @@
    "name": "78' Ipswich freshen it up",
    "note": "Philogene-Bidace on for Clarke on 78', same job.",
    "ruleId": "like-for-like",
-   "formation": "3-4-2-1",
+   "formation": "4-2-3-1",
    "players": [
     {
      "id": "home-6143",
@@ -462,85 +462,85 @@
      "y": 50
     },
     {
-     "id": "home-6145",
-     "name": "O'Shea",
-     "num": 26,
-     "pos": "RCB",
+     "id": "home-4004",
+     "name": "Ouattara",
+     "num": 42,
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-4377",
      "name": "Diop",
      "num": 6,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-6145",
+     "name": "O'Shea",
+     "num": 26,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-6147",
      "name": "Davis",
      "num": 3,
-     "pos": "LCB",
+     "pos": "LB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-6148",
      "name": "Matusiwa",
      "num": 5,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
-    },
-    {
-     "id": "home-4004",
-     "name": "Ouattara",
-     "num": 42,
-     "pos": "RCM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 62
     },
     {
      "id": "home-828",
      "name": "Lukić",
      "num": 23,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
      "x": 25,
-     "y": 40
-    },
-    {
-     "id": "home-1710",
-     "name": "Enciso",
-     "num": null,
-     "pos": "LWB",
-     "role": "MID",
-     "x": 28,
-     "y": 10
+     "y": 38
     },
     {
      "id": "home-3393",
      "name": "Maeda",
      "num": null,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "pos": "RW",
+     "role": "MID",
+     "x": 35,
+     "y": 84
+    },
+    {
+     "id": "home-1710",
+     "name": "Enciso",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-6152",
      "name": "Philogene-Bidace",
      "num": null,
-     "pos": "LAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 34
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-6161",
@@ -560,7 +560,7 @@
    "name": "87' Ipswich freshen it up",
    "note": "Greaves on for Davis on 87', same job.",
    "ruleId": "like-for-like",
-   "formation": "3-4-2-1",
+   "formation": "4-2-3-1",
    "players": [
     {
      "id": "home-6143",
@@ -572,85 +572,85 @@
      "y": 50
     },
     {
-     "id": "home-6145",
-     "name": "O'Shea",
-     "num": 26,
-     "pos": "RCB",
+     "id": "home-4004",
+     "name": "Ouattara",
+     "num": 42,
+     "pos": "RB",
      "role": "DEF",
-     "x": 14,
-     "y": 72
+     "x": 18,
+     "y": 85
     },
     {
      "id": "home-4377",
      "name": "Diop",
      "num": 6,
-     "pos": "CB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 12,
-     "y": 50
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-6145",
+     "name": "O'Shea",
+     "num": 26,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-6160",
      "name": "Greaves",
      "num": null,
-     "pos": "LCB",
+     "pos": "LB",
      "role": "DEF",
-     "x": 14,
-     "y": 28
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-6148",
      "name": "Matusiwa",
      "num": 5,
-     "pos": "RWB",
-     "role": "MID",
-     "x": 28,
-     "y": 90
-    },
-    {
-     "id": "home-4004",
-     "name": "Ouattara",
-     "num": 42,
-     "pos": "RCM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 60
+     "y": 62
     },
     {
      "id": "home-828",
      "name": "Lukić",
      "num": 23,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
      "x": 25,
-     "y": 40
-    },
-    {
-     "id": "home-1710",
-     "name": "Enciso",
-     "num": null,
-     "pos": "LWB",
-     "role": "MID",
-     "x": 28,
-     "y": 10
+     "y": 38
     },
     {
      "id": "home-3393",
      "name": "Maeda",
      "num": null,
-     "pos": "RAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 66
+     "pos": "RW",
+     "role": "MID",
+     "x": 35,
+     "y": 84
+    },
+    {
+     "id": "home-1710",
+     "name": "Enciso",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-6152",
      "name": "Philogene-Bidace",
      "num": null,
-     "pos": "LAM",
-     "role": "FWD",
-     "x": 38,
-     "y": 34
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-6161",

@@ -76,27 +76,27 @@
      "y": 62
     },
     {
-     "id": "away-663",
-     "name": "Rayan",
-     "num": 37,
+     "id": "away-794",
+     "name": "Tavernier",
+     "num": 16,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-790",
-     "name": "Adli",
-     "num": null,
+     "id": "away-663",
+     "name": "Rayan",
+     "num": 37,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-794",
-     "name": "Tavernier",
-     "num": 16,
+     "id": "away-790",
+     "name": "Adli",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -186,27 +186,27 @@
      "y": 62
     },
     {
-     "id": "away-663",
-     "name": "Rayan",
-     "num": 37,
+     "id": "away-794",
+     "name": "Tavernier",
+     "num": 16,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-790",
-     "name": "Adli",
-     "num": null,
+     "id": "away-663",
+     "name": "Rayan",
+     "num": 37,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-794",
-     "name": "Tavernier",
-     "num": 16,
+     "id": "away-790",
+     "name": "Adli",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -230,7 +230,7 @@
    "name": "74' Spurs make a double change",
    "note": "Bergvall and Tel on together for Maddison and Williams-Barnett on 74'.",
    "ruleId": "double-change",
-   "formation": "4-3-3",
+   "formation": "4-2-3-1",
    "players": [
     {
      "id": "home-734",
@@ -281,55 +281,55 @@
      "id": "home-704",
      "name": "Tonali",
      "num": 16,
-     "pos": "DM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 50
-    },
-    {
-     "id": "home-726",
-     "name": "Bergvall",
-     "num": null,
-     "pos": "RCM",
-     "role": "MID",
-     "x": 32,
-     "y": 68
+     "y": 62
     },
     {
      "id": "home-1643",
      "name": "Fernandes",
      "num": 18,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
-     "x": 32,
-     "y": 32
+     "x": 25,
+     "y": 38
     },
     {
      "id": "home-725",
      "name": "Kudus",
      "num": 20,
      "pos": "RW",
-     "role": "FWD",
-     "x": 43,
+     "role": "MID",
+     "x": 35,
      "y": 84
+    },
+    {
+     "id": "home-726",
+     "name": "Bergvall",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-731",
      "name": "Tel",
      "num": null,
-     "pos": "ST",
-     "role": "FWD",
-     "x": 46,
-     "y": 50
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-4923",
      "name": "Solanke",
      "num": 19,
-     "pos": "LW",
+     "pos": "ST",
      "role": "FWD",
-     "x": 43,
-     "y": 16
+     "x": 45,
+     "y": 50
     }
    ]
   },
@@ -406,27 +406,27 @@
      "y": 62
     },
     {
-     "id": "away-663",
-     "name": "Rayan",
-     "num": 37,
+     "id": "away-794",
+     "name": "Tavernier",
+     "num": 16,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-790",
-     "name": "Adli",
-     "num": null,
+     "id": "away-663",
+     "name": "Rayan",
+     "num": 37,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-794",
-     "name": "Tavernier",
-     "num": 16,
+     "id": "away-790",
+     "name": "Adli",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -450,7 +450,7 @@
    "name": "81' Spurs freshen it up",
    "note": "Kulusevski on for Kudus on 81', same job.",
    "ruleId": "like-for-like",
-   "formation": "4-3-3",
+   "formation": "4-2-3-1",
    "players": [
     {
      "id": "home-734",
@@ -501,55 +501,55 @@
      "id": "home-704",
      "name": "Tonali",
      "num": 16,
-     "pos": "DM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 50
-    },
-    {
-     "id": "home-726",
-     "name": "Bergvall",
-     "num": null,
-     "pos": "RCM",
-     "role": "MID",
-     "x": 32,
-     "y": 68
+     "y": 62
     },
     {
      "id": "home-1643",
      "name": "Fernandes",
      "num": 18,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
-     "x": 32,
-     "y": 32
+     "x": 25,
+     "y": 38
     },
     {
      "id": "home-24019",
      "name": "Kulusevski",
      "num": null,
      "pos": "RW",
-     "role": "FWD",
-     "x": 43,
+     "role": "MID",
+     "x": 35,
      "y": 84
+    },
+    {
+     "id": "home-726",
+     "name": "Bergvall",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-731",
      "name": "Tel",
      "num": null,
-     "pos": "ST",
-     "role": "FWD",
-     "x": 46,
-     "y": 50
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-4923",
      "name": "Solanke",
      "num": 19,
-     "pos": "LW",
+     "pos": "ST",
      "role": "FWD",
-     "x": 43,
-     "y": 16
+     "x": 45,
+     "y": 50
     }
    ]
   },
@@ -626,27 +626,27 @@
      "y": 62
     },
     {
-     "id": "away-663",
-     "name": "Rayan",
-     "num": 37,
+     "id": "away-794",
+     "name": "Tavernier",
+     "num": 16,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-790",
-     "name": "Adli",
-     "num": null,
+     "id": "away-663",
+     "name": "Rayan",
+     "num": 37,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-794",
-     "name": "Tavernier",
-     "num": 16,
+     "id": "away-790",
+     "name": "Adli",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -670,7 +670,7 @@
    "name": "93' Spurs make a double change",
    "note": "Gray and Gallagher on together for Porro and Tonali on 93'.",
    "ruleId": "double-change",
-   "formation": "4-3-3",
+   "formation": "4-2-3-1",
    "players": [
     {
      "id": "home-734",
@@ -721,55 +721,55 @@
      "id": "home-772",
      "name": "Gallagher",
      "num": null,
-     "pos": "DM",
+     "pos": "RDM",
      "role": "MID",
      "x": 25,
-     "y": 50
-    },
-    {
-     "id": "home-726",
-     "name": "Bergvall",
-     "num": null,
-     "pos": "RCM",
-     "role": "MID",
-     "x": 32,
-     "y": 68
+     "y": 62
     },
     {
      "id": "home-1643",
      "name": "Fernandes",
      "num": 18,
-     "pos": "LCM",
+     "pos": "LDM",
      "role": "MID",
-     "x": 32,
-     "y": 32
+     "x": 25,
+     "y": 38
     },
     {
      "id": "home-24019",
      "name": "Kulusevski",
      "num": null,
      "pos": "RW",
-     "role": "FWD",
-     "x": 43,
+     "role": "MID",
+     "x": 35,
      "y": 84
+    },
+    {
+     "id": "home-726",
+     "name": "Bergvall",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
     },
     {
      "id": "home-731",
      "name": "Tel",
      "num": null,
-     "pos": "ST",
-     "role": "FWD",
-     "x": 46,
-     "y": 50
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-4923",
      "name": "Solanke",
      "num": 19,
-     "pos": "LW",
+     "pos": "ST",
      "role": "FWD",
-     "x": 43,
-     "y": 16
+     "x": 45,
+     "y": 50
     }
    ]
   }
