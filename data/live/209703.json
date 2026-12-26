@@ -1,10 +1,10 @@
 {
  "fixtureId": 209703,
- "minute": 28,
- "status": "1st_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
-  "home": 0,
-  "away": 1
+  "home": 1,
+  "away": 2
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -14,7 +14,7 @@
    "nick": "Newcastle",
    "providerId": 4,
    "coach": null,
-   "formation": "4-2-3-1",
+   "formation": "4-1-4-1",
    "derivedShape": true,
    "players": [
     {
@@ -28,53 +28,73 @@
      "y": 50
     },
     {
-     "id": "home-700",
-     "providerId": 700,
-     "name": "Thiaw",
-     "num": 12,
+     "id": "home-703",
+     "providerId": 703,
+     "name": "Miley",
+     "num": 67,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
      "y": 85
     },
     {
-     "id": "home-701",
-     "providerId": 701,
-     "name": "Burn",
-     "num": 33,
+     "id": "home-712",
+     "providerId": 712,
+     "name": "Schär",
+     "num": null,
      "pos": "RCB",
      "role": "DEF",
      "x": 13,
      "y": 63
     },
     {
-     "id": "home-702",
-     "providerId": 702,
-     "name": "Hall",
-     "num": 3,
+     "id": "home-701",
+     "providerId": 701,
+     "name": "Burn",
+     "num": 33,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-703",
-     "providerId": 703,
-     "name": "Miley",
-     "num": 67,
+     "id": "home-702",
+     "providerId": 702,
+     "name": "Hall",
+     "num": 3,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-849",
-     "providerId": 849,
-     "name": "González",
-     "num": 6,
-     "pos": "RDM",
+     "id": "home-2052",
+     "providerId": 2052,
+     "name": "Dedić",
+     "num": null,
+     "pos": "DM",
      "role": "MID",
-     "x": 25,
+     "x": 23,
+     "y": 50
+    },
+    {
+     "id": "home-710",
+     "providerId": 710,
+     "name": "Elanga",
+     "num": null,
+     "pos": "RM",
+     "role": "MID",
+     "x": 33,
+     "y": 86
+    },
+    {
+     "id": "home-715",
+     "providerId": 715,
+     "name": "Willock",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 31,
      "y": 62
     },
     {
@@ -82,40 +102,20 @@
      "providerId": 716,
      "name": "Ramsey",
      "num": 41,
-     "pos": "LDM",
+     "pos": "LCM",
      "role": "MID",
-     "x": 25,
+     "x": 31,
      "y": 38
     },
     {
-     "id": "home-706",
-     "providerId": 706,
-     "name": "Murphy",
-     "num": 23,
-     "pos": "RW",
+     "id": "home-4279",
+     "providerId": 4279,
+     "name": "Osula",
+     "num": null,
+     "pos": "LM",
      "role": "MID",
-     "x": 35,
-     "y": 84
-    },
-    {
-     "id": "home-705",
-     "providerId": 705,
-     "name": "Joelinton",
-     "num": 7,
-     "pos": "AM",
-     "role": "MID",
-     "x": 34,
-     "y": 50
-    },
-    {
-     "id": "home-708",
-     "providerId": 708,
-     "name": "Barnes",
-     "num": 11,
-     "pos": "LW",
-     "role": "MID",
-     "x": 35,
-     "y": 16
+     "x": 33,
+     "y": 14
     },
     {
      "id": "home-1464",
@@ -124,7 +124,7 @@
      "num": 20,
      "pos": "ST",
      "role": "FWD",
-     "x": 45,
+     "x": 43,
      "y": 50
     }
    ],
@@ -190,50 +190,50 @@
      "y": 85
     },
     {
-     "id": "away-548",
-     "providerId": 548,
-     "name": "Anderson",
-     "num": 5,
+     "id": "away-1451",
+     "providerId": 1451,
+     "name": "Bouaddi",
+     "num": 32,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-1451",
-     "providerId": 1451,
-     "name": "Bouaddi",
-     "num": 32,
+     "id": "away-548",
+     "providerId": 548,
+     "name": "Anderson",
+     "num": 5,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
      "y": 62
     },
     {
-     "id": "away-792",
-     "providerId": 792,
-     "name": "Semenyo",
-     "num": 42,
+     "id": "away-810",
+     "providerId": 810,
+     "name": "Ndiaye",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-387",
-     "providerId": 387,
-     "name": "Fernández",
-     "num": 17,
+     "id": "away-847",
+     "providerId": 847,
+     "name": "O’Reilly",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-853",
-     "providerId": 853,
-     "name": "Doku",
-     "num": 11,
+     "id": "away-856",
+     "providerId": 856,
+     "name": "Cherki",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-26T20:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T20:29:40.632Z"
+ "fetchedAt": "2026-12-26T22:38:01.848Z"
 }

@@ -1,7 +1,668 @@
 {
  "fixtureId": 209703,
- "title": "Newcastle United 0–1 Manchester City",
+ "title": "Newcastle United 1–2 Manchester City",
  "lineupStatus": "confirmed",
- "phases": [],
+ "phases": [
+  {
+   "id": "shift-away-63-like-for-like",
+   "minute": 63,
+   "side": "away",
+   "name": "63' Man City freshen it up",
+   "note": "Ndiaye on for Semenyo on 63', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-843",
+     "name": "Donnarumma",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-860",
+     "name": "Khusanov",
+     "num": 45,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-845",
+     "name": "Dias",
+     "num": 3,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-425",
+     "name": "Guéhi",
+     "num": 6,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-846",
+     "name": "Gvardiol",
+     "num": 24,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-1451",
+     "name": "Bouaddi",
+     "num": 32,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-548",
+     "name": "Anderson",
+     "num": 5,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-810",
+     "name": "Ndiaye",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-387",
+     "name": "Fernández",
+     "num": 17,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-853",
+     "name": "Doku",
+     "num": 11,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-852",
+     "name": "Haaland",
+     "num": 9,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-away-64-like-for-like",
+   "minute": 64,
+   "side": "away",
+   "name": "64' Man City freshen it up",
+   "note": "O’Reilly on for Fernández on 64', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-843",
+     "name": "Donnarumma",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-860",
+     "name": "Khusanov",
+     "num": 45,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-845",
+     "name": "Dias",
+     "num": 3,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-425",
+     "name": "Guéhi",
+     "num": 6,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-846",
+     "name": "Gvardiol",
+     "num": 24,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-1451",
+     "name": "Bouaddi",
+     "num": 32,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-548",
+     "name": "Anderson",
+     "num": 5,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-810",
+     "name": "Ndiaye",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-847",
+     "name": "O’Reilly",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-853",
+     "name": "Doku",
+     "num": 11,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-852",
+     "name": "Haaland",
+     "num": 9,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-72-like-for-like",
+   "minute": 72,
+   "side": "home",
+   "name": "72' Newcastle freshen it up",
+   "note": "Schär on for Thiaw on 72', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-1-4-1",
+   "players": [
+    {
+     "id": "home-883",
+     "name": "Horníček",
+     "num": 21,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-703",
+     "name": "Miley",
+     "num": 67,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-712",
+     "name": "Schär",
+     "num": null,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-701",
+     "name": "Burn",
+     "num": 33,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-702",
+     "name": "Hall",
+     "num": 3,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-849",
+     "name": "González",
+     "num": 6,
+     "pos": "DM",
+     "role": "MID",
+     "x": 23,
+     "y": 50
+    },
+    {
+     "id": "home-706",
+     "name": "Murphy",
+     "num": 23,
+     "pos": "RM",
+     "role": "MID",
+     "x": 33,
+     "y": 86
+    },
+    {
+     "id": "home-705",
+     "name": "Joelinton",
+     "num": 7,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 31,
+     "y": 62
+    },
+    {
+     "id": "home-716",
+     "name": "Ramsey",
+     "num": 41,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 31,
+     "y": 38
+    },
+    {
+     "id": "home-708",
+     "name": "Barnes",
+     "num": 11,
+     "pos": "LM",
+     "role": "MID",
+     "x": 33,
+     "y": 14
+    },
+    {
+     "id": "home-1464",
+     "name": "Fernández-Pardo",
+     "num": 20,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 43,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-73-double-change",
+   "minute": 73,
+   "side": "home",
+   "name": "73' Newcastle make a double change",
+   "note": "Dedić, Elanga and Willock on together for González, Murphy and Joelinton on 73'.",
+   "ruleId": "double-change",
+   "formation": "4-1-4-1",
+   "players": [
+    {
+     "id": "home-883",
+     "name": "Horníček",
+     "num": 21,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-703",
+     "name": "Miley",
+     "num": 67,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-712",
+     "name": "Schär",
+     "num": null,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-701",
+     "name": "Burn",
+     "num": 33,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-702",
+     "name": "Hall",
+     "num": 3,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-2052",
+     "name": "Dedić",
+     "num": null,
+     "pos": "DM",
+     "role": "MID",
+     "x": 23,
+     "y": 50
+    },
+    {
+     "id": "home-710",
+     "name": "Elanga",
+     "num": null,
+     "pos": "RM",
+     "role": "MID",
+     "x": 33,
+     "y": 86
+    },
+    {
+     "id": "home-715",
+     "name": "Willock",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 31,
+     "y": 62
+    },
+    {
+     "id": "home-716",
+     "name": "Ramsey",
+     "num": 41,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 31,
+     "y": 38
+    },
+    {
+     "id": "home-708",
+     "name": "Barnes",
+     "num": 11,
+     "pos": "LM",
+     "role": "MID",
+     "x": 33,
+     "y": 14
+    },
+    {
+     "id": "home-1464",
+     "name": "Fernández-Pardo",
+     "num": 20,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 43,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-away-81-like-for-like",
+   "minute": 81,
+   "side": "away",
+   "name": "81' Man City freshen it up",
+   "note": "Cherki on for Doku on 81', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "away-843",
+     "name": "Donnarumma",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-860",
+     "name": "Khusanov",
+     "num": 45,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-845",
+     "name": "Dias",
+     "num": 3,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-425",
+     "name": "Guéhi",
+     "num": 6,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-846",
+     "name": "Gvardiol",
+     "num": 24,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-1451",
+     "name": "Bouaddi",
+     "num": 32,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "id": "away-548",
+     "name": "Anderson",
+     "num": 5,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 75,
+     "y": 62
+    },
+    {
+     "id": "away-810",
+     "name": "Ndiaye",
+     "num": null,
+     "pos": "RW",
+     "role": "MID",
+     "x": 65,
+     "y": 16
+    },
+    {
+     "id": "away-847",
+     "name": "O’Reilly",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "away-856",
+     "name": "Cherki",
+     "num": null,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
+    },
+    {
+     "id": "away-852",
+     "name": "Haaland",
+     "num": 9,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 55,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-85-like-for-like",
+   "minute": 85,
+   "side": "home",
+   "name": "85' Newcastle freshen it up",
+   "note": "Osula on for Barnes on 85', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-1-4-1",
+   "players": [
+    {
+     "id": "home-883",
+     "name": "Horníček",
+     "num": 21,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-703",
+     "name": "Miley",
+     "num": 67,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-712",
+     "name": "Schär",
+     "num": null,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-701",
+     "name": "Burn",
+     "num": 33,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-702",
+     "name": "Hall",
+     "num": 3,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-2052",
+     "name": "Dedić",
+     "num": null,
+     "pos": "DM",
+     "role": "MID",
+     "x": 23,
+     "y": 50
+    },
+    {
+     "id": "home-710",
+     "name": "Elanga",
+     "num": null,
+     "pos": "RM",
+     "role": "MID",
+     "x": 33,
+     "y": 86
+    },
+    {
+     "id": "home-715",
+     "name": "Willock",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 31,
+     "y": 62
+    },
+    {
+     "id": "home-716",
+     "name": "Ramsey",
+     "num": 41,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 31,
+     "y": 38
+    },
+    {
+     "id": "home-4279",
+     "name": "Osula",
+     "num": null,
+     "pos": "LM",
+     "role": "MID",
+     "x": 33,
+     "y": 14
+    },
+    {
+     "id": "home-1464",
+     "name": "Fernández-Pardo",
+     "num": 20,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 43,
+     "y": 50
+    }
+   ]
+  }
+ ],
  "shifts": []
 }
