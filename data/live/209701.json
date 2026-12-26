@@ -1,7 +1,7 @@
 {
  "fixtureId": 209701,
- "minute": 45,
- "status": "halftime",
+ "minute": 96,
+ "status": "2nd_half",
  "goals": {
   "home": 0,
   "away": 0
@@ -48,10 +48,10 @@
      "y": 50
     },
     {
-     "id": "home-6147",
-     "providerId": 6147,
-     "name": "Davis",
-     "num": 3,
+     "id": "home-6160",
+     "providerId": 6160,
+     "name": "Greaves",
+     "num": null,
      "pos": "LCB",
      "role": "DEF",
      "x": 14,
@@ -88,40 +88,40 @@
      "y": 40
     },
     {
-     "id": "home-409",
-     "providerId": 409,
-     "name": "Luís",
-     "num": 12,
+     "id": "home-1710",
+     "providerId": 1710,
+     "name": "Enciso",
+     "num": null,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
      "y": 10
     },
     {
-     "id": "home-6131",
-     "providerId": 6131,
-     "name": "Issahaku",
-     "num": 7,
+     "id": "home-3393",
+     "providerId": 3393,
+     "name": "Maeda",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 38,
      "y": 66
     },
     {
-     "id": "home-6155",
-     "providerId": 6155,
-     "name": "Clarke",
-     "num": 47,
+     "id": "home-6152",
+     "providerId": 6152,
+     "name": "Philogene-Bidace",
+     "num": null,
      "pos": "LAM",
      "role": "FWD",
      "x": 38,
      "y": 34
     },
     {
-     "id": "home-411",
-     "providerId": 411,
-     "name": "Flemming",
-     "num": 9,
+     "id": "home-6161",
+     "providerId": 6161,
+     "name": "Akpom",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -180,20 +180,20 @@
      "y": 63
     },
     {
-     "id": "away-477",
-     "providerId": 477,
-     "name": "Lewis-Potter",
-     "num": 23,
+     "id": "away-1638",
+     "providerId": 1638,
+     "name": "Diouf",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
-     "id": "away-468",
-     "providerId": 468,
-     "name": "Yarmoliuk",
-     "num": 6,
+     "id": "away-1411",
+     "providerId": 1411,
+     "name": "Sangare",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
@@ -210,30 +210,30 @@
      "y": 62
     },
     {
-     "id": "away-471",
-     "providerId": 471,
-     "name": "Ouattara",
-     "num": 11,
+     "id": "away-472",
+     "providerId": 472,
+     "name": "Schade",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-475",
-     "providerId": 475,
-     "name": "Damsgaard",
-     "num": 24,
+     "id": "away-470",
+     "providerId": 470,
+     "name": "Jensen",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-410",
-     "providerId": 410,
-     "name": "Anthony",
-     "num": 19,
+     "id": "away-5650",
+     "providerId": 5650,
+     "name": "Gustavo Nunes",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-26T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T16:02:44.758Z"
+ "fetchedAt": "2026-12-26T16:56:27.195Z"
 }

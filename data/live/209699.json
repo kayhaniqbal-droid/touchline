@@ -1,10 +1,10 @@
 {
  "fixtureId": 209699,
- "minute": 45,
- "status": "halftime",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 0,
-  "away": 1
+  "away": 4
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -68,10 +68,10 @@
      "y": 90
     },
     {
-     "id": "home-12258",
-     "providerId": 12258,
-     "name": "Morán",
-     "num": 20,
+     "id": "home-842",
+     "providerId": 842,
+     "name": "Cairney",
+     "num": null,
      "pos": "RCM",
      "role": "MID",
      "x": 25,
@@ -88,30 +88,30 @@
      "y": 40
     },
     {
-     "id": "home-841",
-     "providerId": 841,
-     "name": "Reed",
-     "num": 6,
+     "id": "home-8608",
+     "providerId": 8608,
+     "name": "Palacios",
+     "num": null,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
      "y": 10
     },
     {
-     "id": "home-832",
-     "providerId": 832,
-     "name": "Iwobi",
-     "num": 17,
+     "id": "home-3993",
+     "providerId": 3993,
+     "name": "Larsson",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 38,
      "y": 66
     },
     {
-     "id": "home-89105",
-     "providerId": 89105,
-     "name": "Zepa",
-     "num": 35,
+     "id": "home-600",
+     "providerId": 600,
+     "name": "García",
+     "num": null,
      "pos": "LAM",
      "role": "FWD",
      "x": 38,
@@ -180,20 +180,20 @@
      "y": 63
     },
     {
-     "id": "away-498",
-     "providerId": 498,
-     "name": "Boscagli",
-     "num": 21,
+     "id": "away-3202",
+     "providerId": 3202,
+     "name": "Hadjam",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
-     "id": "away-491",
-     "providerId": 491,
-     "name": "De Cuyper",
-     "num": 29,
+     "id": "away-489",
+     "providerId": 489,
+     "name": "Minteh",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
@@ -210,20 +210,20 @@
      "y": 62
     },
     {
-     "id": "away-1614",
-     "providerId": 1614,
-     "name": "Andrés",
-     "num": 14,
+     "id": "away-483",
+     "providerId": 483,
+     "name": "Wieffer",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-488",
-     "providerId": 488,
-     "name": "Gómez",
-     "num": 25,
+     "id": "away-3490",
+     "providerId": 3490,
+     "name": "Costinha",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
@@ -240,10 +240,10 @@
      "y": 84
     },
     {
-     "id": "away-495",
-     "providerId": 495,
-     "name": "Kostoulas",
-     "num": 19,
+     "id": "away-1632",
+     "providerId": 1632,
+     "name": "Ayari",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-26T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T16:02:49.380Z"
+ "fetchedAt": "2026-12-26T16:56:27.590Z"
 }

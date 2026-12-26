@@ -1,10 +1,10 @@
 {
  "fixtureId": 209698,
- "minute": 45,
- "status": "halftime",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 0,
-  "away": 1
+  "away": 2
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -58,20 +58,20 @@
      "y": 37
     },
     {
-     "id": "home-4094",
-     "providerId": 4094,
-     "name": "Röhl",
-     "num": 34,
+     "id": "home-806",
+     "providerId": 806,
+     "name": "O'Brien",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-6327",
-     "providerId": 6327,
-     "name": "Hackney",
-     "num": 30,
+     "id": "home-811",
+     "providerId": 811,
+     "name": "Alcaraz",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
@@ -88,10 +88,10 @@
      "y": 38
     },
     {
-     "id": "home-822",
-     "providerId": 822,
-     "name": "Dibling",
-     "num": 20,
+     "id": "home-3659",
+     "providerId": 3659,
+     "name": "George",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 35,
@@ -220,10 +220,10 @@
      "y": 16
     },
     {
-     "id": "away-4743",
-     "providerId": 4743,
-     "name": "Diarra",
-     "num": 19,
+     "id": "away-344",
+     "providerId": 344,
+     "name": "Ballard",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
@@ -240,10 +240,10 @@
      "y": 84
     },
     {
-     "id": "away-8389",
-     "providerId": 8389,
-     "name": "Tuterov",
-     "num": 57,
+     "id": "away-353",
+     "providerId": 353,
+     "name": "Isidor",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-26T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T16:02:50.621Z"
+ "fetchedAt": "2026-12-26T16:56:29.542Z"
 }
