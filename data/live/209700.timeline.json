@@ -10,7 +10,7 @@
    "name": "54' Hull freshen it up",
    "note": "McNair on for Mendy on 54', same job.",
    "ruleId": "like-for-like",
-   "formation": "5-4-1",
+   "formation": "4-3-3",
    "players": [
     {
      "id": "home-3476",
@@ -22,67 +22,58 @@
      "y": 50
     },
     {
+     "id": "home-3923",
+     "name": "Norton-Cuffy",
+     "num": 18,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
      "id": "home-6706",
      "name": "Ajayi",
      "num": 6,
-     "pos": "RWB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 21,
-     "y": 88
+     "x": 13,
+     "y": 63
     },
     {
      "id": "home-6184",
      "name": "Egan",
      "num": 15,
-     "pos": "RCB",
+     "pos": "LCB",
      "role": "DEF",
-     "x": 15,
-     "y": 70
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-8874",
      "name": "McNair",
      "num": null,
-     "pos": "CB",
+     "pos": "LB",
      "role": "DEF",
-     "x": 13,
-     "y": 50
-    },
-    {
-     "id": "home-3923",
-     "name": "Norton-Cuffy",
-     "num": 18,
-     "pos": "LCB",
-     "role": "DEF",
-     "x": 15,
-     "y": 30
-    },
-    {
-     "id": "home-4189",
-     "name": "Gourna-Douath",
-     "num": 29,
-     "pos": "LWB",
-     "role": "DEF",
-     "x": 21,
-     "y": 12
-    },
-    {
-     "id": "home-6187",
-     "name": "Belloumi",
-     "num": 10,
-     "pos": "RM",
-     "role": "MID",
-     "x": 29,
-     "y": 86
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-6189",
      "name": "Crooks",
      "num": 25,
+     "pos": "DM",
+     "role": "MID",
+     "x": 25,
+     "y": 50
+    },
+    {
+     "id": "home-4189",
+     "name": "Gourna-Douath",
+     "num": 29,
      "pos": "RCM",
      "role": "MID",
-     "x": 27,
-     "y": 60
+     "x": 32,
+     "y": 68
     },
     {
      "id": "home-6188",
@@ -90,17 +81,17 @@
      "num": 27,
      "pos": "LCM",
      "role": "MID",
-     "x": 27,
-     "y": 40
+     "x": 32,
+     "y": 32
     },
     {
-     "id": "home-6055",
-     "name": "Thomas",
-     "num": 7,
-     "pos": "LM",
-     "role": "MID",
-     "x": 29,
-     "y": 14
+     "id": "home-6187",
+     "name": "Belloumi",
+     "num": 10,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 43,
+     "y": 84
     },
     {
      "id": "home-2425",
@@ -108,8 +99,127 @@
      "num": 28,
      "pos": "ST",
      "role": "FWD",
-     "x": 41,
+     "x": 46,
      "y": 50
+    },
+    {
+     "id": "home-6055",
+     "name": "Thomas",
+     "num": 7,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
+    }
+   ]
+  },
+  {
+   "id": "shift-away-71-like-for-like",
+   "minute": 71,
+   "side": "away",
+   "name": "71' Liverpool freshen it up",
+   "note": "Wirtz on for Frimpong on 71', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "id": "away-322",
+     "name": "Alisson",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-330",
+     "name": "Wirtz",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-323",
+     "name": "Gomez",
+     "num": 2,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-2803",
+     "name": "Jacquet",
+     "num": 5,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-336",
+     "name": "Kerkez",
+     "num": 6,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-329",
+     "name": "Szoboszlai",
+     "num": 8,
+     "pos": "DM",
+     "role": "MID",
+     "x": 75,
+     "y": 50
+    },
+    {
+     "id": "away-340",
+     "name": "Nyoni",
+     "num": 42,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 68,
+     "y": 32
+    },
+    {
+     "id": "away-328",
+     "name": "Mac Allister",
+     "num": 10,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 68,
+     "y": 68
+    },
+    {
+     "id": "away-341",
+     "name": "Ngumoha",
+     "num": 73,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 57,
+     "y": 16
+    },
+    {
+     "id": "away-332",
+     "name": "Isak",
+     "num": 9,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "id": "away-2668",
+     "name": "Muñoz",
+     "num": 23,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 57,
+     "y": 84
     }
    ]
   },
@@ -120,7 +230,7 @@
    "name": "72' Hull make a double change",
    "note": "Hjertø-Dahl and Cho on together for Crooks and Ansah on 72'.",
    "ruleId": "double-change",
-   "formation": "5-4-1",
+   "formation": "4-3-3",
    "players": [
     {
      "id": "home-3476",
@@ -132,67 +242,58 @@
      "y": 50
     },
     {
+     "id": "home-3923",
+     "name": "Norton-Cuffy",
+     "num": 18,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
      "id": "home-6706",
      "name": "Ajayi",
      "num": 6,
-     "pos": "RWB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 21,
-     "y": 88
+     "x": 13,
+     "y": 63
     },
     {
      "id": "home-6184",
      "name": "Egan",
      "num": 15,
-     "pos": "RCB",
+     "pos": "LCB",
      "role": "DEF",
-     "x": 15,
-     "y": 70
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-8874",
      "name": "McNair",
      "num": null,
-     "pos": "CB",
+     "pos": "LB",
      "role": "DEF",
-     "x": 13,
-     "y": 50
-    },
-    {
-     "id": "home-3923",
-     "name": "Norton-Cuffy",
-     "num": 18,
-     "pos": "LCB",
-     "role": "DEF",
-     "x": 15,
-     "y": 30
-    },
-    {
-     "id": "home-4189",
-     "name": "Gourna-Douath",
-     "num": 29,
-     "pos": "LWB",
-     "role": "DEF",
-     "x": 21,
-     "y": 12
-    },
-    {
-     "id": "home-6187",
-     "name": "Belloumi",
-     "num": 10,
-     "pos": "RM",
-     "role": "MID",
-     "x": 29,
-     "y": 86
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-50187",
      "name": "Hjertø-Dahl",
      "num": null,
+     "pos": "DM",
+     "role": "MID",
+     "x": 25,
+     "y": 50
+    },
+    {
+     "id": "home-4189",
+     "name": "Gourna-Douath",
+     "num": 29,
      "pos": "RCM",
      "role": "MID",
-     "x": 27,
-     "y": 60
+     "x": 32,
+     "y": 68
     },
     {
      "id": "home-6188",
@@ -200,17 +301,17 @@
      "num": 27,
      "pos": "LCM",
      "role": "MID",
-     "x": 27,
-     "y": 40
+     "x": 32,
+     "y": 32
     },
     {
-     "id": "home-6055",
-     "name": "Thomas",
-     "num": 7,
-     "pos": "LM",
-     "role": "MID",
-     "x": 29,
-     "y": 14
+     "id": "home-6187",
+     "name": "Belloumi",
+     "num": 10,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 43,
+     "y": 84
     },
     {
      "id": "home-1494",
@@ -218,8 +319,457 @@
      "num": null,
      "pos": "ST",
      "role": "FWD",
-     "x": 41,
+     "x": 46,
      "y": 50
+    },
+    {
+     "id": "home-6055",
+     "name": "Thomas",
+     "num": 7,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
+    }
+   ]
+  },
+  {
+   "id": "shift-away-82-like-for-like",
+   "minute": 82,
+   "side": "away",
+   "name": "82' Liverpool freshen it up",
+   "note": "Chiesa on for Ngumoha on 82', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "id": "away-322",
+     "name": "Alisson",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-330",
+     "name": "Wirtz",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-323",
+     "name": "Gomez",
+     "num": 2,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-2803",
+     "name": "Jacquet",
+     "num": 5,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-336",
+     "name": "Kerkez",
+     "num": 6,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-329",
+     "name": "Szoboszlai",
+     "num": 8,
+     "pos": "DM",
+     "role": "MID",
+     "x": 75,
+     "y": 50
+    },
+    {
+     "id": "away-340",
+     "name": "Nyoni",
+     "num": 42,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 68,
+     "y": 32
+    },
+    {
+     "id": "away-328",
+     "name": "Mac Allister",
+     "num": 10,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 68,
+     "y": 68
+    },
+    {
+     "id": "away-337",
+     "name": "Chiesa",
+     "num": null,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 57,
+     "y": 16
+    },
+    {
+     "id": "away-332",
+     "name": "Isak",
+     "num": 9,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "id": "away-2668",
+     "name": "Muñoz",
+     "num": 23,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 57,
+     "y": 84
+    }
+   ]
+  },
+  {
+   "id": "shift-away-83-like-for-like",
+   "minute": 83,
+   "side": "away",
+   "name": "83' Liverpool freshen it up",
+   "note": "Tsimikas on for Kerkez on 83', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "id": "away-322",
+     "name": "Alisson",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-330",
+     "name": "Wirtz",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-323",
+     "name": "Gomez",
+     "num": 2,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-2803",
+     "name": "Jacquet",
+     "num": 5,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-1077",
+     "name": "Tsimikas",
+     "num": null,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-329",
+     "name": "Szoboszlai",
+     "num": 8,
+     "pos": "DM",
+     "role": "MID",
+     "x": 75,
+     "y": 50
+    },
+    {
+     "id": "away-340",
+     "name": "Nyoni",
+     "num": 42,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 68,
+     "y": 32
+    },
+    {
+     "id": "away-328",
+     "name": "Mac Allister",
+     "num": 10,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 68,
+     "y": 68
+    },
+    {
+     "id": "away-337",
+     "name": "Chiesa",
+     "num": null,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 57,
+     "y": 16
+    },
+    {
+     "id": "away-332",
+     "name": "Isak",
+     "num": 9,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "id": "away-2668",
+     "name": "Muñoz",
+     "num": 23,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 57,
+     "y": 84
+    }
+   ]
+  },
+  {
+   "id": "shift-home-87-double-change",
+   "minute": 87,
+   "side": "home",
+   "name": "87' Hull make a double change",
+   "note": "Mouzakitis and Gelhardt on together for Slater and Belloumi on 87'.",
+   "ruleId": "double-change",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "id": "home-3476",
+     "name": "Tzolakis",
+     "num": 19,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-3923",
+     "name": "Norton-Cuffy",
+     "num": 18,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-6706",
+     "name": "Ajayi",
+     "num": 6,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-6184",
+     "name": "Egan",
+     "num": 15,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-8874",
+     "name": "McNair",
+     "num": null,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-50187",
+     "name": "Hjertø-Dahl",
+     "num": null,
+     "pos": "DM",
+     "role": "MID",
+     "x": 25,
+     "y": 50
+    },
+    {
+     "id": "home-4189",
+     "name": "Gourna-Douath",
+     "num": 29,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 32,
+     "y": 68
+    },
+    {
+     "id": "home-3482",
+     "name": "Mouzakitis",
+     "num": null,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 32,
+     "y": 32
+    },
+    {
+     "id": "home-6803",
+     "name": "Gelhardt",
+     "num": null,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 43,
+     "y": 84
+    },
+    {
+     "id": "home-1494",
+     "name": "Cho",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "id": "home-6055",
+     "name": "Thomas",
+     "num": 7,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
+    }
+   ]
+  },
+  {
+   "id": "shift-away-89-like-for-like",
+   "minute": 89,
+   "side": "away",
+   "name": "89' Liverpool freshen it up",
+   "note": "Koumas on for Muñoz on 89', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "id": "away-322",
+     "name": "Alisson",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-330",
+     "name": "Wirtz",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 82,
+     "y": 15
+    },
+    {
+     "id": "away-323",
+     "name": "Gomez",
+     "num": 2,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 37
+    },
+    {
+     "id": "away-2803",
+     "name": "Jacquet",
+     "num": 5,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 87,
+     "y": 63
+    },
+    {
+     "id": "away-1077",
+     "name": "Tsimikas",
+     "num": null,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 82,
+     "y": 85
+    },
+    {
+     "id": "away-329",
+     "name": "Szoboszlai",
+     "num": 8,
+     "pos": "DM",
+     "role": "MID",
+     "x": 75,
+     "y": 50
+    },
+    {
+     "id": "away-340",
+     "name": "Nyoni",
+     "num": 42,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 68,
+     "y": 32
+    },
+    {
+     "id": "away-328",
+     "name": "Mac Allister",
+     "num": 10,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 68,
+     "y": 68
+    },
+    {
+     "id": "away-337",
+     "name": "Chiesa",
+     "num": null,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 57,
+     "y": 16
+    },
+    {
+     "id": "away-332",
+     "name": "Isak",
+     "num": 9,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "id": "away-6098",
+     "name": "Koumas",
+     "num": null,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 57,
+     "y": 84
     }
    ]
   }

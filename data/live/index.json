@@ -1143,7 +1143,7 @@
   },
   "209700": {
    "kickoff": "2026-12-26T17:30:00+00:00",
-   "status": "2nd_half",
+   "status": "FT",
    "home": "HUL",
    "away": "LIV",
    "confirmed": true
@@ -1164,7 +1164,7 @@
   },
   "209703": {
    "kickoff": "2026-12-26T20:00:00+00:00",
-   "status": "notstarted",
+   "status": "1st_half",
    "home": "NEW",
    "away": "MCI",
    "confirmed": true
@@ -1185,5 +1185,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-26T19:05:55.711Z"
+ "updatedAt": "2026-12-26T20:29:49.136Z"
 }

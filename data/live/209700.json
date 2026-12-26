@@ -1,7 +1,7 @@
 {
  "fixtureId": 209700,
- "minute": 77,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 1,
   "away": 1
@@ -14,7 +14,7 @@
    "nick": "Hull",
    "providerId": 204,
    "coach": null,
-   "formation": "5-4-1",
+   "formation": "4-3-3",
    "derivedShape": true,
    "players": [
     {
@@ -28,94 +28,84 @@
      "y": 50
     },
     {
+     "id": "home-3923",
+     "providerId": 3923,
+     "name": "Norton-Cuffy",
+     "num": 18,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
      "id": "home-6706",
      "providerId": 6706,
      "name": "Ajayi",
      "num": 6,
-     "pos": "RWB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 21,
-     "y": 88
+     "x": 13,
+     "y": 63
     },
     {
      "id": "home-6184",
      "providerId": 6184,
      "name": "Egan",
      "num": 15,
-     "pos": "RCB",
+     "pos": "LCB",
      "role": "DEF",
-     "x": 15,
-     "y": 70
+     "x": 13,
+     "y": 37
     },
     {
      "id": "home-8874",
      "providerId": 8874,
      "name": "McNair",
      "num": null,
-     "pos": "CB",
+     "pos": "LB",
      "role": "DEF",
-     "x": 13,
-     "y": 50
-    },
-    {
-     "id": "home-3923",
-     "providerId": 3923,
-     "name": "Norton-Cuffy",
-     "num": 18,
-     "pos": "LCB",
-     "role": "DEF",
-     "x": 15,
-     "y": 30
-    },
-    {
-     "id": "home-4189",
-     "providerId": 4189,
-     "name": "Gourna-Douath",
-     "num": 29,
-     "pos": "LWB",
-     "role": "DEF",
-     "x": 21,
-     "y": 12
-    },
-    {
-     "id": "home-6187",
-     "providerId": 6187,
-     "name": "Belloumi",
-     "num": 10,
-     "pos": "RM",
-     "role": "MID",
-     "x": 29,
-     "y": 86
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-50187",
      "providerId": 50187,
      "name": "Hjertø-Dahl",
      "num": null,
+     "pos": "DM",
+     "role": "MID",
+     "x": 25,
+     "y": 50
+    },
+    {
+     "id": "home-4189",
+     "providerId": 4189,
+     "name": "Gourna-Douath",
+     "num": 29,
      "pos": "RCM",
      "role": "MID",
-     "x": 27,
-     "y": 60
+     "x": 32,
+     "y": 68
     },
     {
-     "id": "home-6188",
-     "providerId": 6188,
-     "name": "Slater",
-     "num": 27,
+     "id": "home-3482",
+     "providerId": 3482,
+     "name": "Mouzakitis",
+     "num": null,
      "pos": "LCM",
      "role": "MID",
-     "x": 27,
-     "y": 40
+     "x": 32,
+     "y": 32
     },
     {
-     "id": "home-6055",
-     "providerId": 6055,
-     "name": "Thomas",
-     "num": 7,
-     "pos": "LM",
-     "role": "MID",
-     "x": 29,
-     "y": 14
+     "id": "home-6803",
+     "providerId": 6803,
+     "name": "Gelhardt",
+     "num": null,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 43,
+     "y": 84
     },
     {
      "id": "home-1494",
@@ -124,8 +114,18 @@
      "num": null,
      "pos": "ST",
      "role": "FWD",
-     "x": 41,
+     "x": 46,
      "y": 50
+    },
+    {
+     "id": "home-6055",
+     "providerId": 6055,
+     "name": "Thomas",
+     "num": 7,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
     }
    ],
    "bench": []
@@ -136,7 +136,7 @@
    "nick": "Liverpool",
    "providerId": 1,
    "coach": null,
-   "formation": "4-2-3-1",
+   "formation": "4-3-3",
    "derivedShape": true,
    "players": [
     {
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-2803",
-     "providerId": 2803,
-     "name": "Jacquet",
-     "num": 5,
+     "id": "away-330",
+     "providerId": 330,
+     "name": "Wirtz",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -170,74 +170,64 @@
      "y": 37
     },
     {
-     "id": "away-336",
-     "providerId": 336,
-     "name": "Kerkez",
-     "num": 6,
+     "id": "away-2803",
+     "providerId": 2803,
+     "name": "Jacquet",
+     "num": 5,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
      "y": 63
     },
     {
-     "id": "away-329",
-     "providerId": 329,
-     "name": "Szoboszlai",
-     "num": 8,
+     "id": "away-1077",
+     "providerId": 1077,
+     "name": "Tsimikas",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
-     "id": "away-328",
-     "providerId": 328,
-     "name": "Mac Allister",
-     "num": 10,
-     "pos": "RDM",
+     "id": "away-329",
+     "providerId": 329,
+     "name": "Szoboszlai",
+     "num": 8,
+     "pos": "DM",
      "role": "MID",
      "x": 75,
-     "y": 38
+     "y": 50
     },
     {
      "id": "away-340",
      "providerId": 340,
      "name": "Nyoni",
      "num": 42,
-     "pos": "LDM",
+     "pos": "RCM",
      "role": "MID",
-     "x": 75,
-     "y": 62
+     "x": 68,
+     "y": 32
     },
     {
-     "id": "away-2668",
-     "providerId": 2668,
-     "name": "Muñoz",
-     "num": 23,
+     "id": "away-328",
+     "providerId": 328,
+     "name": "Mac Allister",
+     "num": 10,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 68,
+     "y": 68
+    },
+    {
+     "id": "away-337",
+     "providerId": 337,
+     "name": "Chiesa",
+     "num": null,
      "pos": "RW",
-     "role": "MID",
-     "x": 65,
+     "role": "FWD",
+     "x": 57,
      "y": 16
-    },
-    {
-     "id": "away-341",
-     "providerId": 341,
-     "name": "Ngumoha",
-     "num": 73,
-     "pos": "AM",
-     "role": "MID",
-     "x": 66,
-     "y": 50
-    },
-    {
-     "id": "away-2261",
-     "providerId": 2261,
-     "name": "Barcola",
-     "num": 29,
-     "pos": "LW",
-     "role": "MID",
-     "x": 65,
-     "y": 84
     },
     {
      "id": "away-332",
@@ -246,8 +236,18 @@
      "num": 9,
      "pos": "ST",
      "role": "FWD",
-     "x": 55,
+     "x": 54,
      "y": 50
+    },
+    {
+     "id": "away-6098",
+     "providerId": 6098,
+     "name": "Koumas",
+     "num": null,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 57,
+     "y": 84
     }
    ],
    "bench": []
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-26T17:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T19:05:47.582Z"
+ "fetchedAt": "2026-12-26T20:29:41.843Z"
 }
