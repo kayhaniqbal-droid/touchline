@@ -1122,7 +1122,7 @@
   },
   "209697": {
    "kickoff": "2026-12-27T19:00:00+00:00",
-   "status": "1st_half",
+   "status": "FT",
    "home": "CRY",
    "away": "ARS",
    "confirmed": true
@@ -1185,5 +1185,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-27T19:08:34.283Z"
+ "updatedAt": "2026-12-27T21:04:04.108Z"
 }
