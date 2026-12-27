@@ -1,9 +1,9 @@
 {
  "fixtureId": 209702,
- "minute": 45,
- "status": "halftime",
+ "minute": 92,
+ "status": "2nd_half",
  "goals": {
-  "home": 0,
+  "home": 2,
   "away": 0
  },
  "lineupsConfirmed": true,
@@ -28,10 +28,10 @@
      "y": 50
     },
     {
-     "id": "home-1799",
-     "providerId": 1799,
-     "name": "Mazraoui",
-     "num": 3,
+     "id": "home-1804",
+     "providerId": 1804,
+     "name": "Heaven",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
@@ -58,20 +58,20 @@
      "y": 37
     },
     {
-     "id": "home-1801",
-     "providerId": 1801,
-     "name": "Dorgu",
-     "num": 13,
+     "id": "home-1795",
+     "providerId": 1795,
+     "name": "Dalot",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-514",
-     "providerId": 514,
-     "name": "Tielemans",
-     "num": 18,
+     "id": "home-1798",
+     "providerId": 1798,
+     "name": "Zirkzee",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
@@ -108,20 +108,20 @@
      "y": 50
     },
     {
-     "id": "home-1796",
-     "providerId": 1796,
-     "name": "Mbeumo",
-     "num": 19,
+     "id": "home-388",
+     "providerId": 388,
+     "name": "Santos",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-750",
-     "providerId": 750,
-     "name": "Rashford",
-     "num": 9,
+     "id": "home-1807",
+     "providerId": 1807,
+     "name": "Lacey",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-557",
-     "providerId": 557,
-     "name": "Jair",
-     "num": 23,
+     "id": "away-544",
+     "providerId": 544,
+     "name": "Milenković",
+     "num": null,
      "pos": "RCB",
      "role": "DEF",
      "x": 86,
@@ -190,10 +190,10 @@
      "y": 10
     },
     {
-     "id": "away-426",
-     "providerId": 426,
-     "name": "Muñoz",
-     "num": 27,
+     "id": "away-546",
+     "providerId": 546,
+     "name": "Williams",
+     "num": null,
      "pos": "RCM",
      "role": "MID",
      "x": 75,
@@ -210,20 +210,20 @@
      "y": 60
     },
     {
-     "id": "away-2892",
-     "providerId": 2892,
-     "name": "Schlager",
-     "num": 21,
+     "id": "away-560",
+     "providerId": 560,
+     "name": "McAtee",
+     "num": null,
      "pos": "LWB",
      "role": "MID",
      "x": 72,
      "y": 90
     },
     {
-     "id": "away-551",
-     "providerId": 551,
-     "name": "Ndoye",
-     "num": 14,
+     "id": "away-552",
+     "providerId": 552,
+     "name": "Jesus",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 62,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-27T16:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-27T17:27:54.344Z"
+ "fetchedAt": "2026-12-27T18:20:21.822Z"
 }
