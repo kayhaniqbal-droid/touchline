@@ -1,12 +1,12 @@
 {
  "fixtureId": 209702,
- "minute": 0,
- "status": "notstarted",
+ "minute": 17,
+ "status": "1st_half",
  "goals": {
   "home": 0,
   "away": 0
  },
- "lineupsConfirmed": false,
+ "lineupsConfirmed": true,
  "teams": {
   "home": {
    "code": "MUN",
@@ -28,10 +28,10 @@
      "y": 50
     },
     {
-     "id": "home-1791",
-     "providerId": 1791,
-     "name": "Shaw",
-     "num": 23,
+     "id": "home-1799",
+     "providerId": 1799,
+     "name": "Mazraoui",
+     "num": 3,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
@@ -48,40 +48,40 @@
      "y": 63
     },
     {
-     "id": "home-1800",
-     "providerId": 1800,
-     "name": "Martínez",
-     "num": 6,
+     "id": "home-1791",
+     "providerId": 1791,
+     "name": "Shaw",
+     "num": 23,
      "pos": "LCB",
      "role": "DEF",
      "x": 13,
      "y": 37
     },
     {
-     "id": "home-1795",
-     "providerId": 1795,
-     "name": "Dalot",
-     "num": 2,
+     "id": "home-1801",
+     "providerId": 1801,
+     "name": "Dorgu",
+     "num": 13,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-1802",
-     "providerId": 1802,
-     "name": "Mainoo",
-     "num": 37,
+     "id": "home-514",
+     "providerId": 514,
+     "name": "Tielemans",
+     "num": 18,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
      "y": 62
     },
     {
-     "id": "home-514",
-     "providerId": 514,
-     "name": "Tielemans",
-     "num": 18,
+     "id": "home-1802",
+     "providerId": 1802,
+     "name": "Mainoo",
+     "num": 37,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
@@ -98,10 +98,10 @@
      "y": 84
     },
     {
-     "id": "home-750",
-     "providerId": 750,
-     "name": "Rashford",
-     "num": 9,
+     "id": "home-1797",
+     "providerId": 1797,
+     "name": "Mount",
+     "num": 7,
      "pos": "AM",
      "role": "MID",
      "x": 34,
@@ -118,10 +118,10 @@
      "y": 16
     },
     {
-     "id": "home-1798",
-     "providerId": 1798,
-     "name": "Zirkzee",
-     "num": 11,
+     "id": "home-750",
+     "providerId": 750,
+     "name": "Rashford",
+     "num": 9,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -150,20 +150,20 @@
      "y": 50
     },
     {
-     "id": "away-546",
-     "providerId": 546,
-     "name": "Williams",
-     "num": 3,
+     "id": "away-557",
+     "providerId": 557,
+     "name": "Jair",
+     "num": 23,
      "pos": "RCB",
      "role": "DEF",
      "x": 86,
      "y": 28
     },
     {
-     "id": "away-557",
-     "providerId": 557,
-     "name": "Jair",
-     "num": 23,
+     "id": "away-1228",
+     "providerId": 1228,
+     "name": "Diomande",
+     "num": 2,
      "pos": "CB",
      "role": "DEF",
      "x": 88,
@@ -180,40 +180,40 @@
      "y": 72
     },
     {
-     "id": "away-4788",
-     "providerId": 4788,
-     "name": "Aina",
-     "num": 34,
+     "id": "away-2871",
+     "providerId": 2871,
+     "name": "Netz",
+     "num": 25,
      "pos": "RWB",
      "role": "MID",
      "x": 72,
      "y": 10
     },
     {
-     "id": "away-550",
-     "providerId": 550,
-     "name": "Gibbs-White",
-     "num": 10,
+     "id": "away-426",
+     "providerId": 426,
+     "name": "Muñoz",
+     "num": 27,
      "pos": "RCM",
      "role": "MID",
      "x": 75,
      "y": 40
     },
     {
-     "id": "away-2892",
-     "providerId": 2892,
-     "name": "Schlager",
-     "num": 21,
+     "id": "away-547",
+     "providerId": 547,
+     "name": "Sangaré",
+     "num": 6,
      "pos": "LCM",
      "role": "MID",
      "x": 75,
      "y": 60
     },
     {
-     "id": "away-554",
-     "providerId": 554,
-     "name": "Yates",
-     "num": 22,
+     "id": "away-2892",
+     "providerId": 2892,
+     "name": "Schlager",
+     "num": 21,
      "pos": "LWB",
      "role": "MID",
      "x": 72,
@@ -230,10 +230,10 @@
      "y": 34
     },
     {
-     "id": "away-426",
-     "providerId": 426,
-     "name": "Muñoz",
-     "num": 27,
+     "id": "away-550",
+     "providerId": 550,
+     "name": "Gibbs-White",
+     "num": 10,
      "pos": "LAM",
      "role": "FWD",
      "x": 62,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-27T16:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-26T22:37:57.608Z"
+ "fetchedAt": "2026-12-27T16:48:57.606Z"
 }
