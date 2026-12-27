@@ -1,7 +1,7 @@
 {
  "fixtureId": 209702,
- "minute": 92,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 2,
   "away": 0
@@ -88,30 +88,30 @@
      "y": 38
     },
     {
-     "id": "home-1794",
-     "providerId": 1794,
-     "name": "Fernandes",
-     "num": 8,
+     "id": "home-388",
+     "providerId": 388,
+     "name": "Santos",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-1797",
-     "providerId": 1797,
-     "name": "Mount",
-     "num": 7,
+     "id": "home-1794",
+     "providerId": 1794,
+     "name": "Fernandes",
+     "num": 8,
      "pos": "AM",
      "role": "MID",
      "x": 34,
      "y": 50
     },
     {
-     "id": "home-388",
-     "providerId": 388,
-     "name": "Santos",
-     "num": null,
+     "id": "home-1797",
+     "providerId": 1797,
+     "name": "Mount",
+     "num": 7,
      "pos": "LW",
      "role": "MID",
      "x": 35,
@@ -180,40 +180,40 @@
      "y": 72
     },
     {
-     "id": "away-2871",
-     "providerId": 2871,
-     "name": "Netz",
-     "num": 25,
+     "id": "away-546",
+     "providerId": 546,
+     "name": "Williams",
+     "num": null,
      "pos": "RWB",
      "role": "MID",
      "x": 72,
      "y": 10
     },
     {
-     "id": "away-546",
-     "providerId": 546,
-     "name": "Williams",
-     "num": null,
+     "id": "away-547",
+     "providerId": 547,
+     "name": "Sangaré",
+     "num": 6,
      "pos": "RCM",
      "role": "MID",
      "x": 75,
      "y": 40
     },
     {
-     "id": "away-547",
-     "providerId": 547,
-     "name": "Sangaré",
-     "num": 6,
+     "id": "away-560",
+     "providerId": 560,
+     "name": "McAtee",
+     "num": null,
      "pos": "LCM",
      "role": "MID",
      "x": 75,
      "y": 60
     },
     {
-     "id": "away-560",
-     "providerId": 560,
-     "name": "McAtee",
-     "num": null,
+     "id": "away-2871",
+     "providerId": 2871,
+     "name": "Netz",
+     "num": 25,
      "pos": "LWB",
      "role": "MID",
      "x": 72,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-27T16:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-27T18:20:21.822Z"
+ "fetchedAt": "2026-12-27T19:08:22.476Z"
 }
