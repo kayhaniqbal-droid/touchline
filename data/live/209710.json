@@ -6,7 +6,7 @@
   "home": 0,
   "away": 0
  },
- "lineupsConfirmed": false,
+ "lineupsConfirmed": true,
  "teams": {
   "home": {
    "code": "HUL",
@@ -14,7 +14,7 @@
    "nick": "Hull",
    "providerId": 204,
    "coach": null,
-   "formation": "5-4-1",
+   "formation": "4-3-3",
    "derivedShape": true,
    "players": [
     {
@@ -28,104 +28,104 @@
      "y": 50
     },
     {
+     "id": "home-8874",
+     "providerId": 8874,
+     "name": "McNair",
+     "num": 17,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
      "id": "home-6706",
      "providerId": 6706,
      "name": "Ajayi",
      "num": 6,
-     "pos": "RWB",
+     "pos": "RCB",
      "role": "DEF",
-     "x": 21,
-     "y": 88
+     "x": 13,
+     "y": 63
     },
     {
      "id": "home-6184",
      "providerId": 6184,
      "name": "Egan",
      "num": 15,
-     "pos": "RCB",
-     "role": "DEF",
-     "x": 15,
-     "y": 70
-    },
-    {
-     "id": "home-906",
-     "providerId": 906,
-     "name": "Mendy",
-     "num": 32,
-     "pos": "CB",
-     "role": "DEF",
-     "x": 13,
-     "y": 50
-    },
-    {
-     "id": "home-6055",
-     "providerId": 6055,
-     "name": "Thomas",
-     "num": 7,
      "pos": "LCB",
      "role": "DEF",
-     "x": 15,
-     "y": 30
+     "x": 13,
+     "y": 37
     },
     {
-     "id": "home-6187",
-     "providerId": 6187,
-     "name": "Belloumi",
-     "num": 10,
-     "pos": "LWB",
+     "id": "home-6186",
+     "providerId": 6186,
+     "name": "Giles",
+     "num": 3,
+     "pos": "LB",
      "role": "DEF",
-     "x": 21,
-     "y": 12
+     "x": 18,
+     "y": 15
     },
     {
      "id": "home-6189",
      "providerId": 6189,
      "name": "Crooks",
      "num": 25,
-     "pos": "RM",
+     "pos": "DM",
      "role": "MID",
-     "x": 29,
-     "y": 86
+     "x": 25,
+     "y": 50
+    },
+    {
+     "id": "home-6803",
+     "providerId": 6803,
+     "name": "Gelhardt",
+     "num": 11,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 32,
+     "y": 68
     },
     {
      "id": "home-6188",
      "providerId": 6188,
      "name": "Slater",
      "num": 27,
-     "pos": "RCM",
-     "role": "MID",
-     "x": 27,
-     "y": 60
-    },
-    {
-     "id": "home-50187",
-     "providerId": 50187,
-     "name": "Hjertø-Dahl",
-     "num": 14,
      "pos": "LCM",
      "role": "MID",
-     "x": 27,
-     "y": 40
+     "x": 32,
+     "y": 32
     },
     {
-     "id": "home-1494",
-     "providerId": 1494,
-     "name": "Cho",
-     "num": 50,
-     "pos": "LM",
-     "role": "MID",
-     "x": 29,
-     "y": 14
+     "id": "home-6187",
+     "providerId": 6187,
+     "name": "Belloumi",
+     "num": 10,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 43,
+     "y": 84
+    },
+    {
+     "id": "home-6055",
+     "providerId": 6055,
+     "name": "Thomas",
+     "num": 7,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 46,
+     "y": 50
     },
     {
      "id": "home-2425",
      "providerId": 2425,
      "name": "Ansah",
      "num": 28,
-     "pos": "ST",
+     "pos": "LW",
      "role": "FWD",
-     "x": 41,
-     "y": 50
+     "x": 43,
+     "y": 16
     }
    ],
    "bench": []
@@ -150,30 +150,30 @@
      "y": 50
     },
     {
-     "id": "away-1488",
-     "providerId": 1488,
-     "name": "Bard",
-     "num": 26,
+     "id": "away-363",
+     "providerId": 363,
+     "name": "Rodon",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 86,
      "y": 28
     },
     {
-     "id": "away-2846",
-     "providerId": 2846,
-     "name": "Muharemović",
-     "num": 5,
+     "id": "away-2869",
+     "providerId": 2869,
+     "name": "Elvedi",
+     "num": 30,
      "pos": "CB",
      "role": "DEF",
      "x": 88,
      "y": 50
     },
     {
-     "id": "away-2869",
-     "providerId": 2869,
-     "name": "Elvedi",
-     "num": 30,
+     "id": "away-2846",
+     "providerId": 2846,
+     "name": "Muharemović",
+     "num": 5,
      "pos": "LCB",
      "role": "DEF",
      "x": 86,
@@ -220,10 +220,10 @@
      "y": 90
     },
     {
-     "id": "away-830",
-     "providerId": 830,
-     "name": "Wilson",
-     "num": 10,
+     "id": "away-3859",
+     "providerId": 3859,
+     "name": "Longstaff",
+     "num": 8,
      "pos": "RAM",
      "role": "FWD",
      "x": 62,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-29T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-29T17:44:39.879Z"
+ "fetchedAt": "2026-12-29T18:59:24.448Z"
 }
