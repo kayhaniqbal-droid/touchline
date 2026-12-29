@@ -1,7 +1,7 @@
 {
  "fixtureId": 209708,
- "minute": 57,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 0,
   "away": 0
@@ -68,10 +68,10 @@
      "y": 15
     },
     {
-     "id": "home-4825",
-     "providerId": 4825,
-     "name": "Armstrong",
-     "num": 45,
+     "id": "home-6327",
+     "providerId": 6327,
+     "name": "Hackney",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 25,
@@ -88,40 +88,40 @@
      "y": 38
     },
     {
-     "id": "home-809",
-     "providerId": 809,
-     "name": "Dewsbury-Hall",
-     "num": 8,
+     "id": "home-4094",
+     "providerId": 4094,
+     "name": "Röhl",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-3659",
-     "providerId": 3659,
-     "name": "George",
-     "num": 19,
+     "id": "home-809",
+     "providerId": 809,
+     "name": "Dewsbury-Hall",
+     "num": 8,
      "pos": "AM",
      "role": "MID",
      "x": 34,
      "y": 50
     },
     {
-     "id": "home-727",
-     "providerId": 727,
-     "name": "Johnson",
-     "num": 22,
+     "id": "home-3659",
+     "providerId": 3659,
+     "name": "George",
+     "num": 19,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-811",
-     "providerId": 811,
-     "name": "Alcaraz",
-     "num": 24,
+     "id": "home-813",
+     "providerId": 813,
+     "name": "Barry",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -136,7 +136,7 @@
    "nick": "Man City",
    "providerId": 12,
    "coach": null,
-   "formation": "4-3-3",
+   "formation": "4-2-3-1",
    "derivedShape": true,
    "players": [
     {
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-844",
-     "providerId": 844,
-     "name": "Nunes",
-     "num": 27,
+     "id": "away-860",
+     "providerId": 860,
+     "name": "Khusanov",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -194,60 +194,60 @@
      "providerId": 1451,
      "name": "Bouaddi",
      "num": 32,
-     "pos": "DM",
+     "pos": "RDM",
      "role": "MID",
      "x": 75,
-     "y": 50
+     "y": 38
     },
     {
      "id": "away-548",
      "providerId": 548,
      "name": "Anderson",
      "num": 5,
-     "pos": "RCM",
+     "pos": "LDM",
      "role": "MID",
-     "x": 68,
-     "y": 32
+     "x": 75,
+     "y": 62
     },
     {
      "id": "away-792",
      "providerId": 792,
      "name": "Semenyo",
      "num": 42,
-     "pos": "LCM",
-     "role": "MID",
-     "x": 68,
-     "y": 68
-    },
-    {
-     "id": "away-856",
-     "providerId": 856,
-     "name": "Cherki",
-     "num": 10,
      "pos": "RW",
-     "role": "FWD",
-     "x": 57,
+     "role": "MID",
+     "x": 65,
      "y": 16
     },
     {
-     "id": "away-853",
-     "providerId": 853,
-     "name": "Doku",
-     "num": 11,
-     "pos": "ST",
-     "role": "FWD",
-     "x": 54,
+     "id": "away-387",
+     "providerId": 387,
+     "name": "Fernández",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 66,
      "y": 50
+    },
+    {
+     "id": "away-810",
+     "providerId": 810,
+     "name": "Ndiaye",
+     "num": null,
+     "pos": "LW",
+     "role": "MID",
+     "x": 65,
+     "y": 84
     },
     {
      "id": "away-852",
      "providerId": 852,
      "name": "Haaland",
      "num": 9,
-     "pos": "LW",
+     "pos": "ST",
      "role": "FWD",
-     "x": 57,
-     "y": 84
+     "x": 55,
+     "y": 50
     }
    ],
    "bench": []
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-29T20:15:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-29T21:32:41.425Z"
+ "fetchedAt": "2026-12-29T22:26:29.008Z"
 }
