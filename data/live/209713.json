@@ -160,20 +160,20 @@
      "y": 28
     },
     {
-     "id": "away-557",
-     "providerId": 557,
-     "name": "Jair",
-     "num": 23,
+     "id": "away-2913",
+     "providerId": 2913,
+     "name": "Murillo",
+     "num": 5,
      "pos": "CB",
      "role": "DEF",
      "x": 88,
      "y": 50
     },
     {
-     "id": "away-2913",
-     "providerId": 2913,
-     "name": "Murillo",
-     "num": 5,
+     "id": "away-544",
+     "providerId": 544,
+     "name": "Milenković",
+     "num": 31,
      "pos": "LCB",
      "role": "DEF",
      "x": 86,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-29T02:11:55.017Z"
+ "fetchedAt": "2026-12-29T17:44:34.801Z"
 }
