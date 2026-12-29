@@ -1,7 +1,7 @@
 {
  "fixtureId": 209714,
- "minute": 49,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 1,
   "away": 1
@@ -14,7 +14,7 @@
    "nick": "Spurs",
    "providerId": 9,
    "coach": null,
-   "formation": "4-3-3",
+   "formation": "4-2-3-1",
    "derivedShape": true,
    "players": [
     {
@@ -28,10 +28,10 @@
      "y": 50
     },
     {
-     "id": "home-719",
-     "providerId": 719,
-     "name": "Porro",
-     "num": 23,
+     "id": "home-732",
+     "providerId": 732,
+     "name": "Gray",
+     "num": 14,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
@@ -58,74 +58,74 @@
      "y": 37
     },
     {
-     "id": "home-326",
-     "providerId": 326,
-     "name": "Robertson",
-     "num": 3,
+     "id": "home-2370",
+     "providerId": 2370,
+     "name": "Senesi",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
      "y": 15
     },
     {
-     "id": "home-1643",
-     "providerId": 1643,
-     "name": "Fernandes",
-     "num": 18,
-     "pos": "DM",
-     "role": "MID",
-     "x": 25,
-     "y": 50
-    },
-    {
      "id": "home-723",
      "providerId": 723,
      "name": "Bentancur",
      "num": null,
-     "pos": "RCM",
+     "pos": "RDM",
      "role": "MID",
-     "x": 32,
-     "y": 68
+     "x": 25,
+     "y": 62
     },
     {
-     "id": "home-726",
-     "providerId": 726,
-     "name": "Bergvall",
-     "num": 15,
-     "pos": "LCM",
+     "id": "home-1643",
+     "providerId": 1643,
+     "name": "Fernandes",
+     "num": 18,
+     "pos": "LDM",
      "role": "MID",
-     "x": 32,
-     "y": 32
+     "x": 25,
+     "y": 38
     },
     {
-     "id": "home-732",
-     "providerId": 732,
-     "name": "Gray",
-     "num": 14,
+     "id": "home-719",
+     "providerId": 719,
+     "name": "Porro",
+     "num": 23,
      "pos": "RW",
-     "role": "FWD",
-     "x": 43,
+     "role": "MID",
+     "x": 35,
      "y": 84
     },
     {
-     "id": "home-862",
-     "providerId": 862,
-     "name": "Marmoush",
-     "num": 22,
-     "pos": "ST",
-     "role": "FWD",
-     "x": 46,
+     "id": "home-30733",
+     "providerId": 30733,
+     "name": "Maddison",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
      "y": 50
     },
     {
-     "id": "home-731",
-     "providerId": 731,
-     "name": "Tel",
-     "num": 11,
+     "id": "home-3474",
+     "providerId": 3474,
+     "name": "Williams-Barnett",
+     "num": null,
      "pos": "LW",
-     "role": "FWD",
-     "x": 43,
+     "role": "MID",
+     "x": 35,
      "y": 16
+    },
+    {
+     "id": "home-4923",
+     "providerId": 4923,
+     "name": "Solanke",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
     }
    ],
    "bench": []
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-486",
-     "providerId": 486,
-     "name": "Kadıoğlu",
-     "num": 24,
+     "id": "away-3490",
+     "providerId": 3490,
+     "name": "Costinha",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -190,60 +190,60 @@
      "y": 85
     },
     {
-     "id": "away-491",
-     "providerId": 491,
-     "name": "De Cuyper",
-     "num": 29,
+     "id": "away-2173",
+     "providerId": 2173,
+     "name": "Groß",
+     "num": 13,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-2173",
-     "providerId": 2173,
-     "name": "Groß",
-     "num": 13,
+     "id": "away-1614",
+     "providerId": 1614,
+     "name": "Andrés",
+     "num": 14,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
      "y": 62
     },
     {
-     "id": "away-1614",
-     "providerId": 1614,
-     "name": "Andrés",
-     "num": 14,
+     "id": "away-489",
+     "providerId": 489,
+     "name": "Minteh",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-488",
-     "providerId": 488,
-     "name": "Gómez",
-     "num": 25,
+     "id": "away-1632",
+     "providerId": 1632,
+     "name": "Ayari",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-493",
-     "providerId": 493,
-     "name": "Hinshelwood",
-     "num": 8,
+     "id": "away-483",
+     "providerId": 483,
+     "name": "Wieffer",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
      "y": 84
     },
     {
-     "id": "away-495",
-     "providerId": 495,
-     "name": "Kostoulas",
-     "num": 19,
+     "id": "away-1633",
+     "providerId": 1633,
+     "name": "Rutter",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-29T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-29T20:37:04.198Z"
+ "fetchedAt": "2026-12-29T21:32:42.384Z"
 }
