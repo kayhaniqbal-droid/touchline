@@ -180,20 +180,20 @@
      "y": 63
     },
     {
-     "id": "away-453",
-     "providerId": 453,
-     "name": "Timber",
-     "num": 12,
+     "id": "away-443",
+     "providerId": 443,
+     "name": "White",
+     "num": 4,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
-     "id": "away-443",
-     "providerId": 443,
-     "name": "White",
-     "num": 4,
+     "id": "away-445",
+     "providerId": 445,
+     "name": "Hincapié",
+     "num": 5,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-29T18:59:20.806Z"
+ "fetchedAt": "2026-12-29T20:37:02.197Z"
 }

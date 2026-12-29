@@ -88,40 +88,40 @@
      "y": 38
     },
     {
-     "id": "home-1796",
-     "providerId": 1796,
-     "name": "Mbeumo",
-     "num": 19,
+     "id": "home-1802",
+     "providerId": 1802,
+     "name": "Mainoo",
+     "num": 37,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-4119",
-     "providerId": 4119,
-     "name": "Cunha",
-     "num": 10,
+     "id": "home-1796",
+     "providerId": 1796,
+     "name": "Mbeumo",
+     "num": 19,
      "pos": "AM",
      "role": "MID",
      "x": 34,
      "y": 50
     },
     {
-     "id": "home-1798",
-     "providerId": 1798,
-     "name": "Zirkzee",
-     "num": 11,
+     "id": "home-750",
+     "providerId": 750,
+     "name": "Rashford",
+     "num": 9,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-750",
-     "providerId": 750,
-     "name": "Rashford",
-     "num": 9,
+     "id": "home-1798",
+     "providerId": 1798,
+     "name": "Zirkzee",
+     "num": 11,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-29T18:59:20.038Z"
+ "fetchedAt": "2026-12-29T20:37:01.577Z"
 }

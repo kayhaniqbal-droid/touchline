@@ -1,7 +1,118 @@
 {
  "fixtureId": 209710,
- "title": "Hull City 0–0 Leeds United",
+ "title": "Hull City 0–3 Leeds United",
  "lineupStatus": "confirmed",
- "phases": [],
+ "phases": [
+  {
+   "id": "shift-home-46-halftime-double",
+   "minute": 46,
+   "side": "home",
+   "name": "46' Hull change it at the break",
+   "note": "Thomas and Ansah off, Hughes and Cho on at the break. That is a reset, not a tweak.",
+   "ruleId": "halftime-double",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "id": "home-3476",
+     "name": "Tzolakis",
+     "num": 19,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-8874",
+     "name": "McNair",
+     "num": 17,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-6706",
+     "name": "Ajayi",
+     "num": 6,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-6184",
+     "name": "Egan",
+     "num": 15,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-6186",
+     "name": "Giles",
+     "num": 3,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-6189",
+     "name": "Crooks",
+     "num": 25,
+     "pos": "DM",
+     "role": "MID",
+     "x": 25,
+     "y": 50
+    },
+    {
+     "id": "home-6803",
+     "name": "Gelhardt",
+     "num": 11,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 32,
+     "y": 68
+    },
+    {
+     "id": "home-6188",
+     "name": "Slater",
+     "num": 27,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 32,
+     "y": 32
+    },
+    {
+     "id": "home-6187",
+     "name": "Belloumi",
+     "num": 10,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 43,
+     "y": 84
+    },
+    {
+     "id": "home-6185",
+     "name": "Hughes",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "id": "home-1494",
+     "name": "Cho",
+     "num": null,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
+    }
+   ]
+  }
+ ],
  "shifts": []
 }

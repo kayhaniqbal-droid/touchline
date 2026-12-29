@@ -1,7 +1,118 @@
 {
  "fixtureId": 209714,
- "title": "Tottenham Hotspur 0–0 Brighton & Hove Albion",
+ "title": "Tottenham Hotspur 1–1 Brighton & Hove Albion",
  "lineupStatus": "confirmed",
- "phases": [],
+ "phases": [
+  {
+   "id": "shift-home-46-like-for-like",
+   "minute": 46,
+   "side": "home",
+   "name": "46' Spurs freshen it up",
+   "note": "Bentancur on for Gallagher on 46', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "id": "home-734",
+     "name": "Kinský",
+     "num": 31,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-719",
+     "name": "Porro",
+     "num": 23,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-484",
+     "name": "van Hecke",
+     "num": 6,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-736",
+     "name": "van de Ven",
+     "num": 37,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-326",
+     "name": "Robertson",
+     "num": 3,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-1643",
+     "name": "Fernandes",
+     "num": 18,
+     "pos": "DM",
+     "role": "MID",
+     "x": 25,
+     "y": 50
+    },
+    {
+     "id": "home-723",
+     "name": "Bentancur",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 32,
+     "y": 68
+    },
+    {
+     "id": "home-726",
+     "name": "Bergvall",
+     "num": 15,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 32,
+     "y": 32
+    },
+    {
+     "id": "home-732",
+     "name": "Gray",
+     "num": 14,
+     "pos": "RW",
+     "role": "FWD",
+     "x": 43,
+     "y": 84
+    },
+    {
+     "id": "home-862",
+     "name": "Marmoush",
+     "num": 22,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "id": "home-731",
+     "name": "Tel",
+     "num": 11,
+     "pos": "LW",
+     "role": "FWD",
+     "x": 43,
+     "y": 16
+    }
+   ]
+  }
+ ],
  "shifts": []
 }

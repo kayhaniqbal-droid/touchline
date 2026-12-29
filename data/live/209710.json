@@ -1,10 +1,10 @@
 {
  "fixtureId": 209710,
- "minute": 0,
- "status": "notstarted",
+ "minute": 46,
+ "status": "2nd_half",
  "goals": {
   "home": 0,
-  "away": 0
+  "away": 3
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -108,20 +108,20 @@
      "y": 84
     },
     {
-     "id": "home-6055",
-     "providerId": 6055,
-     "name": "Thomas",
-     "num": 7,
+     "id": "home-6185",
+     "providerId": 6185,
+     "name": "Hughes",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 46,
      "y": 50
     },
     {
-     "id": "home-2425",
-     "providerId": 2425,
-     "name": "Ansah",
-     "num": 28,
+     "id": "home-1494",
+     "providerId": 1494,
+     "name": "Cho",
+     "num": null,
      "pos": "LW",
      "role": "FWD",
      "x": 43,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-29T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-29T18:59:24.448Z"
+ "fetchedAt": "2026-12-29T20:37:04.454Z"
 }
