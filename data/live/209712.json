@@ -1,9 +1,9 @@
 {
  "fixtureId": 209712,
- "minute": 0,
- "status": "notstarted",
+ "minute": 31,
+ "status": "1st_half",
  "goals": {
-  "home": 0,
+  "home": 1,
   "away": 0
  },
  "lineupsConfirmed": true,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T18:38:25.604Z"
+ "fetchedAt": "2026-12-30T20:02:04.725Z"
 }

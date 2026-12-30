@@ -1,9 +1,9 @@
 {
  "fixtureId": 209713,
- "minute": 0,
- "status": "notstarted",
+ "minute": 30,
+ "status": "1st_half",
  "goals": {
-  "home": 0,
+  "home": 2,
   "away": 0
  },
  "lineupsConfirmed": true,
@@ -220,10 +220,10 @@
      "y": 90
     },
     {
-     "id": "away-551",
-     "providerId": 551,
-     "name": "Ndoye",
-     "num": 14,
+     "id": "away-552",
+     "providerId": 552,
+     "name": "Jesus",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 62,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T18:38:25.026Z"
+ "fetchedAt": "2026-12-30T20:02:04.126Z"
 }
