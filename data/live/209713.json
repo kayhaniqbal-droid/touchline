@@ -1,10 +1,10 @@
 {
  "fixtureId": 209713,
- "minute": 30,
- "status": "1st_half",
+ "minute": 62,
+ "status": "2nd_half",
  "goals": {
   "home": 2,
-  "away": 0
+  "away": 2
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -78,30 +78,30 @@
      "y": 62
     },
     {
-     "id": "home-716",
-     "providerId": 716,
-     "name": "Ramsey",
-     "num": 41,
+     "id": "home-3618",
+     "providerId": 3618,
+     "name": "Bamba",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
      "y": 38
     },
     {
-     "id": "home-706",
-     "providerId": 706,
-     "name": "Murphy",
-     "num": 23,
+     "id": "home-710",
+     "providerId": 710,
+     "name": "Elanga",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-715",
-     "providerId": 715,
-     "name": "Willock",
-     "num": 28,
+     "id": "home-705",
+     "providerId": 705,
+     "name": "Joelinton",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 34,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T20:02:04.126Z"
+ "fetchedAt": "2026-12-30T20:53:03.099Z"
 }

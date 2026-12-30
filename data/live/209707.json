@@ -1,7 +1,7 @@
 {
  "fixtureId": 209707,
- "minute": 31,
- "status": "1st_half",
+ "minute": 58,
+ "status": "2nd_half",
  "goals": {
   "home": 0,
   "away": 0
@@ -160,10 +160,10 @@
      "y": 15
     },
     {
-     "id": "away-799",
-     "providerId": 799,
-     "name": "Hill",
-     "num": 5,
+     "id": "away-786",
+     "providerId": 786,
+     "name": "Diakité",
+     "num": null,
      "pos": "RCB",
      "role": "DEF",
      "x": 87,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T20:02:06.279Z"
+ "fetchedAt": "2026-12-30T20:53:04.510Z"
 }
