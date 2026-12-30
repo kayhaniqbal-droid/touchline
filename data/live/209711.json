@@ -180,10 +180,10 @@
      "y": 63
     },
     {
-     "id": "away-2202",
-     "providerId": 2202,
-     "name": "Palestra",
-     "num": 2,
+     "id": "away-393",
+     "providerId": 393,
+     "name": "Gusto",
+     "num": 27,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
@@ -220,20 +220,20 @@
      "y": 16
     },
     {
-     "id": "away-4237",
-     "providerId": 4237,
-     "name": "Lavia",
-     "num": 45,
+     "id": "away-395",
+     "providerId": 395,
+     "name": "Palmer",
+     "num": 10,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-395",
-     "providerId": 395,
-     "name": "Palmer",
-     "num": 10,
+     "id": "away-4237",
+     "providerId": 4237,
+     "name": "Lavia",
+     "num": 45,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T20:15:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T00:08:15.996Z"
+ "fetchedAt": "2026-12-30T17:28:22.506Z"
 }

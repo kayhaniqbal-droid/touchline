@@ -200,20 +200,20 @@
      "y": 40
     },
     {
-     "id": "away-2892",
-     "providerId": 2892,
-     "name": "Schlager",
-     "num": 21,
+     "id": "away-554",
+     "providerId": 554,
+     "name": "Yates",
+     "num": 22,
      "pos": "LCM",
      "role": "MID",
      "x": 75,
      "y": 60
     },
     {
-     "id": "away-554",
-     "providerId": 554,
-     "name": "Yates",
-     "num": 22,
+     "id": "away-547",
+     "providerId": 547,
+     "name": "Sangaré",
+     "num": 6,
      "pos": "LWB",
      "role": "MID",
      "x": 72,
@@ -230,20 +230,20 @@
      "y": 34
     },
     {
-     "id": "away-426",
-     "providerId": 426,
-     "name": "Muñoz",
-     "num": 27,
+     "id": "away-392",
+     "providerId": 392,
+     "name": "Delap",
+     "num": 19,
      "pos": "LAM",
      "role": "FWD",
      "x": 62,
      "y": 66
     },
     {
-     "id": "away-392",
-     "providerId": 392,
-     "name": "Delap",
-     "num": 19,
+     "id": "away-552",
+     "providerId": 552,
+     "name": "Jesus",
+     "num": 11,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T00:08:17.371Z"
+ "fetchedAt": "2026-12-30T17:28:23.449Z"
 }
