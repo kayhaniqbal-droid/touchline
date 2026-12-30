@@ -1,10 +1,10 @@
 {
  "fixtureId": 209706,
- "minute": 62,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 1,
-  "away": 2
+  "away": 3
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -14,7 +14,7 @@
    "nick": "Coventry",
    "providerId": 203,
    "coach": null,
-   "formation": "4-3-3",
+   "formation": "4-2-3-1",
    "derivedShape": true,
    "players": [
     {
@@ -68,34 +68,14 @@
      "y": 15
     },
     {
-     "id": "home-6427",
-     "providerId": 6427,
-     "name": "Rudoni",
-     "num": 5,
-     "pos": "DM",
+     "id": "home-6425",
+     "providerId": 6425,
+     "name": "Torp",
+     "num": null,
+     "pos": "LDM",
      "role": "MID",
      "x": 25,
-     "y": 50
-    },
-    {
-     "id": "home-6426",
-     "providerId": 6426,
-     "name": "Grimes",
-     "num": 6,
-     "pos": "RCM",
-     "role": "MID",
-     "x": 32,
-     "y": 68
-    },
-    {
-     "id": "home-480",
-     "providerId": 480,
-     "name": "Onyeka",
-     "num": 16,
-     "pos": "LCM",
-     "role": "MID",
-     "x": 32,
-     "y": 32
+     "y": 38
     },
     {
      "id": "home-6689",
@@ -103,29 +83,39 @@
      "name": "Sakamoto",
      "num": 7,
      "pos": "RW",
-     "role": "FWD",
-     "x": 43,
+     "role": "MID",
+     "x": 35,
      "y": 84
     },
     {
-     "id": "home-6887",
-     "providerId": 6887,
-     "name": "Thomas-Asante",
-     "num": 23,
-     "pos": "ST",
-     "role": "FWD",
-     "x": 46,
+     "id": "home-6075",
+     "providerId": 6075,
+     "name": "Hamer",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
      "y": 50
     },
     {
-     "id": "home-3844",
-     "providerId": 3844,
-     "name": "Gboho",
-     "num": 34,
+     "id": "home-6435",
+     "providerId": 6435,
+     "name": "Simms",
+     "num": null,
      "pos": "LW",
-     "role": "FWD",
-     "x": 43,
+     "role": "MID",
+     "x": 35,
      "y": 16
+    },
+    {
+     "id": "home-6429",
+     "providerId": 6429,
+     "name": "Ephron",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
     }
    ],
    "bench": []
@@ -160,40 +150,40 @@
      "y": 15
     },
     {
-     "id": "away-466",
-     "providerId": 466,
-     "name": "van den Berg",
-     "num": 4,
+     "id": "away-464",
+     "providerId": 464,
+     "name": "Ajer",
+     "num": 20,
      "pos": "RCB",
      "role": "DEF",
      "x": 87,
      "y": 37
     },
     {
-     "id": "away-464",
-     "providerId": 464,
-     "name": "Ajer",
-     "num": 20,
+     "id": "away-466",
+     "providerId": 466,
+     "name": "van den Berg",
+     "num": 4,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
      "y": 63
     },
     {
-     "id": "away-477",
-     "providerId": 477,
-     "name": "Lewis-Potter",
-     "num": 23,
+     "id": "away-1638",
+     "providerId": 1638,
+     "name": "Diouf",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
-     "id": "away-468",
-     "providerId": 468,
-     "name": "Yarmoliuk",
-     "num": 6,
+     "id": "away-1411",
+     "providerId": 1411,
+     "name": "Sangare",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
@@ -210,20 +200,20 @@
      "y": 62
     },
     {
-     "id": "away-410",
-     "providerId": 410,
-     "name": "Anthony",
-     "num": 19,
+     "id": "away-471",
+     "providerId": 471,
+     "name": "Ouattara",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-475",
-     "providerId": 475,
-     "name": "Damsgaard",
-     "num": 24,
+     "id": "away-4022",
+     "providerId": 4022,
+     "name": "Carvalho",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
@@ -255,5 +245,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T20:53:04.897Z"
+ "fetchedAt": "2026-12-30T22:30:53.918Z"
 }

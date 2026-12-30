@@ -1,10 +1,10 @@
 {
  "fixtureId": 209707,
- "minute": 58,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 0,
-  "away": 0
+  "away": 2
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -58,30 +58,30 @@
      "y": 28
     },
     {
-     "id": "home-3748",
-     "providerId": 3748,
-     "name": "Khalaili",
-     "num": 25,
+     "id": "home-9385",
+     "providerId": 9385,
+     "name": "Gozo",
+     "num": null,
      "pos": "RWB",
      "role": "MID",
      "x": 28,
      "y": 90
     },
     {
-     "id": "home-427",
-     "providerId": 427,
-     "name": "Wharton",
-     "num": 20,
+     "id": "home-430",
+     "providerId": 430,
+     "name": "Kamada",
+     "num": 18,
      "pos": "RCM",
      "role": "MID",
      "x": 25,
      "y": 60
     },
     {
-     "id": "home-430",
-     "providerId": 430,
-     "name": "Kamada",
-     "num": 18,
+     "id": "home-435",
+     "providerId": 435,
+     "name": "Hughes",
+     "num": null,
      "pos": "LCM",
      "role": "MID",
      "x": 25,
@@ -91,17 +91,17 @@
      "id": "home-429",
      "providerId": 429,
      "name": "Mitchell",
-     "num": 3,
+     "num": null,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
      "y": 10
     },
     {
-     "id": "home-3252",
-     "providerId": 3252,
-     "name": "Osorio",
-     "num": 24,
+     "id": "home-509",
+     "providerId": 509,
+     "name": "Guessand",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 38,
@@ -118,10 +118,10 @@
      "y": 34
     },
     {
-     "id": "home-531",
-     "providerId": 531,
-     "name": "Larsen",
-     "num": 22,
+     "id": "home-434",
+     "providerId": 434,
+     "name": "Nketiah",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -200,30 +200,30 @@
      "y": 38
     },
     {
-     "id": "away-3900",
-     "providerId": 3900,
-     "name": "Christie",
-     "num": 10,
+     "id": "away-789",
+     "providerId": 789,
+     "name": "Scott",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
      "y": 62
     },
     {
-     "id": "away-663",
-     "providerId": 663,
-     "name": "Rayan",
-     "num": 37,
+     "id": "away-2372",
+     "providerId": 2372,
+     "name": "Brooks",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-793",
-     "providerId": 793,
-     "name": "Kroupi",
-     "num": 22,
+     "id": "away-794",
+     "providerId": 794,
+     "name": "Tavernier",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
@@ -240,10 +240,10 @@
      "y": 84
     },
     {
-     "id": "away-795",
-     "providerId": 795,
-     "name": "Evanilson",
-     "num": 9,
+     "id": "away-2767",
+     "providerId": 2767,
+     "name": "Rodriguez",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T20:53:04.510Z"
+ "fetchedAt": "2026-12-30T22:30:53.384Z"
 }

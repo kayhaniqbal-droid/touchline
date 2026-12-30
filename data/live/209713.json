@@ -1,7 +1,7 @@
 {
  "fixtureId": 209713,
- "minute": 62,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 2,
   "away": 2
@@ -28,20 +28,20 @@
      "y": 50
     },
     {
-     "id": "home-700",
-     "providerId": 700,
-     "name": "Thiaw",
-     "num": 12,
+     "id": "home-703",
+     "providerId": 703,
+     "name": "Miley",
+     "num": 67,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
      "y": 85
     },
     {
-     "id": "home-701",
-     "providerId": 701,
-     "name": "Burn",
-     "num": 33,
+     "id": "home-700",
+     "providerId": 700,
+     "name": "Thiaw",
+     "num": 12,
      "pos": "RCB",
      "role": "DEF",
      "x": 13,
@@ -52,16 +52,6 @@
      "providerId": 702,
      "name": "Hall",
      "num": 3,
-     "pos": "LCB",
-     "role": "DEF",
-     "x": 13,
-     "y": 37
-    },
-    {
-     "id": "home-703",
-     "providerId": 703,
-     "name": "Miley",
-     "num": 67,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
@@ -108,20 +98,20 @@
      "y": 50
     },
     {
-     "id": "home-708",
-     "providerId": 708,
-     "name": "Barnes",
-     "num": 11,
+     "id": "home-3696",
+     "providerId": 3696,
+     "name": "Botman",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-1464",
-     "providerId": 1464,
-     "name": "Fernández-Pardo",
-     "num": 20,
+     "id": "home-4279",
+     "providerId": 4279,
+     "name": "Osula",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -150,20 +140,20 @@
      "y": 50
     },
     {
-     "id": "away-544",
-     "providerId": 544,
-     "name": "Milenković",
-     "num": 31,
+     "id": "away-557",
+     "providerId": 557,
+     "name": "Jair",
+     "num": 23,
      "pos": "RCB",
      "role": "DEF",
      "x": 86,
      "y": 28
     },
     {
-     "id": "away-557",
-     "providerId": 557,
-     "name": "Jair",
-     "num": 23,
+     "id": "away-544",
+     "providerId": 544,
+     "name": "Milenković",
+     "num": 31,
      "pos": "CB",
      "role": "DEF",
      "x": 88,
@@ -190,30 +180,30 @@
      "y": 10
     },
     {
-     "id": "away-2871",
-     "providerId": 2871,
-     "name": "Netz",
-     "num": 25,
+     "id": "away-554",
+     "providerId": 554,
+     "name": "Yates",
+     "num": null,
      "pos": "RCM",
      "role": "MID",
      "x": 75,
      "y": 40
     },
     {
-     "id": "away-560",
-     "providerId": 560,
-     "name": "McAtee",
-     "num": 24,
+     "id": "away-2892",
+     "providerId": 2892,
+     "name": "Schlager",
+     "num": null,
      "pos": "LCM",
      "role": "MID",
      "x": 75,
      "y": 60
     },
     {
-     "id": "away-547",
-     "providerId": 547,
-     "name": "Sangaré",
-     "num": 6,
+     "id": "away-4788",
+     "providerId": 4788,
+     "name": "Aina",
+     "num": null,
      "pos": "LWB",
      "role": "MID",
      "x": 72,
@@ -255,5 +245,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T20:53:03.099Z"
+ "fetchedAt": "2026-12-30T22:30:51.703Z"
 }

@@ -1,7 +1,7 @@
 {
  "fixtureId": 209709,
- "minute": 64,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 1,
   "away": 2
@@ -14,7 +14,7 @@
    "nick": "Fulham",
    "providerId": 6,
    "coach": null,
-   "formation": "4-4-2",
+   "formation": "4-2-3-1",
    "derivedShape": true,
    "players": [
     {
@@ -28,10 +28,10 @@
      "y": 50
     },
     {
-     "id": "home-824",
-     "providerId": 824,
-     "name": "Tete",
-     "num": 2,
+     "id": "home-838",
+     "providerId": 838,
+     "name": "Kevin",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 18,
@@ -68,64 +68,64 @@
      "y": 15
     },
     {
-     "id": "home-842",
-     "providerId": 842,
-     "name": "Cairney",
-     "num": 10,
-     "pos": "RM",
-     "role": "MID",
-     "x": 32,
-     "y": 86
-    },
-    {
-     "id": "home-6969",
-     "providerId": 6969,
-     "name": "Charles",
-     "num": 19,
-     "pos": "RCM",
-     "role": "MID",
-     "x": 28,
-     "y": 60
-    },
-    {
      "id": "home-829",
      "providerId": 829,
      "name": "Berge",
      "num": 16,
-     "pos": "LCM",
+     "pos": "RDM",
      "role": "MID",
-     "x": 28,
-     "y": 40
+     "x": 25,
+     "y": 62
+    },
+    {
+     "id": "home-3993",
+     "providerId": 3993,
+     "name": "Larsson",
+     "num": null,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 25,
+     "y": 38
     },
     {
      "id": "home-834",
      "providerId": 834,
      "name": "Castagne",
      "num": 21,
-     "pos": "LM",
+     "pos": "RW",
      "role": "MID",
-     "x": 32,
-     "y": 14
+     "x": 35,
+     "y": 84
     },
     {
-     "id": "home-832",
-     "providerId": 832,
-     "name": "Iwobi",
-     "num": 17,
-     "pos": "RS",
-     "role": "FWD",
-     "x": 43,
-     "y": 60
+     "id": "home-600",
+     "providerId": 600,
+     "name": "García",
+     "num": null,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
+    },
+    {
+     "id": "home-831",
+     "providerId": 831,
+     "name": "Smith Rowe",
+     "num": null,
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
     },
     {
      "id": "home-4095",
      "providerId": 4095,
      "name": "Muniz",
      "num": 9,
-     "pos": "LS",
+     "pos": "ST",
      "role": "FWD",
-     "x": 43,
-     "y": 40
+     "x": 45,
+     "y": 50
     }
    ],
    "bench": []
@@ -190,10 +190,10 @@
      "y": 85
     },
     {
-     "id": "away-449",
-     "providerId": 449,
-     "name": "Rice",
-     "num": 41,
+     "id": "away-448",
+     "providerId": 448,
+     "name": "Zubimendi",
+     "num": null,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
@@ -210,40 +210,40 @@
      "y": 62
     },
     {
-     "id": "away-450",
-     "providerId": 450,
-     "name": "Madueke",
-     "num": 20,
+     "id": "away-3840",
+     "providerId": 3840,
+     "name": "Dowman",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
      "y": 16
     },
     {
-     "id": "away-447",
-     "providerId": 447,
-     "name": "Ødegaard",
-     "num": 8,
+     "id": "away-504",
+     "providerId": 504,
+     "name": "Konsa",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-3543",
-     "providerId": 3543,
-     "name": "Tzolis",
-     "num": 17,
+     "id": "away-454",
+     "providerId": 454,
+     "name": "Eze",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 65,
      "y": 84
     },
     {
-     "id": "away-4941",
-     "providerId": 4941,
-     "name": "Havertz",
-     "num": 29,
+     "id": "away-456",
+     "providerId": 456,
+     "name": "Gyökeres",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-30T20:53:04.058Z"
+ "fetchedAt": "2026-12-30T22:30:52.830Z"
 }
