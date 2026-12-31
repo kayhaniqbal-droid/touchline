@@ -1,6 +1,6 @@
 {
  "fixtureId": 209707,
- "minute": 90,
+ "minute": 95,
  "status": "FT",
  "goals": {
   "home": 0,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2026-12-30T19:30:00+00:00",
  "venue": null,
- "fetchedAt": "2026-12-31T00:20:38.944Z"
+ "fetchedAt": "2026-12-31T17:43:31.595Z"
 }
