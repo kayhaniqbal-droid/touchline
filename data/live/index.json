@@ -1246,6 +1246,13 @@
    "away": "BHA",
    "confirmed": true
   },
+  "209720": {
+   "kickoff": "2027-01-01T20:00:00+00:00",
+   "status": "notstarted",
+   "home": "LEE",
+   "away": "EVE",
+   "confirmed": false
+  },
   "642951": {
    "kickoff": "2026-12-14T20:00:00+00:00",
    "status": "FT",
@@ -1255,5 +1262,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-30T22:30:55.650Z"
+ "updatedAt": "2026-12-31T00:20:39.217Z"
 }
