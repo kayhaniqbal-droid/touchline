@@ -1,9 +1,9 @@
 {
  "fixtureId": 209720,
- "minute": 0,
- "status": "notstarted",
+ "minute": 38,
+ "status": "1st_half",
  "goals": {
-  "home": 0,
+  "home": 2,
   "away": 0
  },
  "lineupsConfirmed": true,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2027-01-01T20:00:00+00:00",
  "venue": null,
- "fetchedAt": "2027-01-01T18:57:42.312Z"
+ "fetchedAt": "2027-01-01T20:39:51.864Z"
 }
