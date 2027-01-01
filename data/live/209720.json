@@ -1,10 +1,10 @@
 {
  "fixtureId": 209720,
- "minute": 66,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 3,
-  "away": 0
+  "away": 1
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -58,10 +58,10 @@
      "y": 28
     },
     {
-     "id": "home-366",
-     "providerId": 366,
-     "name": "Bogle",
-     "num": 2,
+     "id": "home-372",
+     "providerId": 372,
+     "name": "Nmecha",
+     "num": null,
      "pos": "RWB",
      "role": "MID",
      "x": 28,
@@ -78,40 +78,40 @@
      "y": 60
     },
     {
-     "id": "home-367",
-     "providerId": 367,
-     "name": "Tanaka",
-     "num": 22,
+     "id": "home-2366",
+     "providerId": 2366,
+     "name": "James",
+     "num": null,
      "pos": "LCM",
      "role": "MID",
      "x": 25,
      "y": 40
     },
     {
-     "id": "home-370",
-     "providerId": 370,
-     "name": "Gudmundsson",
-     "num": 3,
+     "id": "home-363",
+     "providerId": 363,
+     "name": "Rodon",
+     "num": null,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
      "y": 10
     },
     {
-     "id": "home-3859",
-     "providerId": 3859,
-     "name": "Longstaff",
-     "num": 8,
+     "id": "home-369",
+     "providerId": 369,
+     "name": "Stach",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 38,
      "y": 66
     },
     {
-     "id": "home-374",
-     "providerId": 374,
-     "name": "Okafor",
-     "num": 19,
+     "id": "home-830",
+     "providerId": 830,
+     "name": "Wilson",
+     "num": null,
      "pos": "LAM",
      "role": "FWD",
      "x": 38,
@@ -220,20 +220,20 @@
      "y": 16
     },
     {
-     "id": "away-811",
-     "providerId": 811,
-     "name": "Alcaraz",
-     "num": 24,
+     "id": "away-3659",
+     "providerId": 3659,
+     "name": "George",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 66,
      "y": 50
     },
     {
-     "id": "away-809",
-     "providerId": 809,
-     "name": "Dewsbury-Hall",
-     "num": 8,
+     "id": "away-811",
+     "providerId": 811,
+     "name": "Alcaraz",
+     "num": 24,
      "pos": "LW",
      "role": "MID",
      "x": 65,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2027-01-01T20:00:00+00:00",
  "venue": null,
- "fetchedAt": "2027-01-01T21:27:52.567Z"
+ "fetchedAt": "2027-01-01T22:28:26.786Z"
 }
