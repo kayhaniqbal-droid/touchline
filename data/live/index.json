@@ -1276,7 +1276,7 @@
   },
   "209720": {
    "kickoff": "2027-01-01T20:00:00+00:00",
-   "status": "1st_half",
+   "status": "2nd_half",
    "home": "LEE",
    "away": "EVE",
    "confirmed": true
@@ -1311,5 +1311,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2027-01-01T20:39:51.882Z"
+ "updatedAt": "2027-01-01T21:27:52.568Z"
 }

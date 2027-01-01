@@ -1,9 +1,9 @@
 {
  "fixtureId": 209720,
- "minute": 38,
- "status": "1st_half",
+ "minute": 66,
+ "status": "2nd_half",
  "goals": {
-  "home": 2,
+  "home": 3,
   "away": 0
  },
  "lineupsConfirmed": true,
@@ -170,10 +170,10 @@
      "y": 37
     },
     {
-     "id": "away-8798",
-     "providerId": 8798,
-     "name": "Branthwaite",
-     "num": 4,
+     "id": "away-2134",
+     "providerId": 2134,
+     "name": "Keane",
+     "num": null,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
@@ -210,10 +210,10 @@
      "y": 62
     },
     {
-     "id": "away-4094",
-     "providerId": 4094,
-     "name": "Röhl",
-     "num": 34,
+     "id": "away-812",
+     "providerId": 812,
+     "name": "Grealish",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 65,
@@ -240,10 +240,10 @@
      "y": 84
     },
     {
-     "id": "away-727",
-     "providerId": 727,
-     "name": "Johnson",
-     "num": 22,
+     "id": "away-813",
+     "providerId": 813,
+     "name": "Barry",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 55,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2027-01-01T20:00:00+00:00",
  "venue": null,
- "fetchedAt": "2027-01-01T20:39:51.864Z"
+ "fetchedAt": "2027-01-01T21:27:52.567Z"
 }
