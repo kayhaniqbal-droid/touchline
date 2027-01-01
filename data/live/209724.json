@@ -1,0 +1,259 @@
+{
+ "fixtureId": 209724,
+ "minute": 0,
+ "status": "notstarted",
+ "goals": {
+  "home": 0,
+  "away": 0
+ },
+ "lineupsConfirmed": false,
+ "teams": {
+  "home": {
+   "code": "SUN",
+   "name": "Sunderland",
+   "nick": "Sunderland",
+   "providerId": 7,
+   "coach": null,
+   "formation": "4-2-3-1",
+   "derivedShape": true,
+   "players": [
+    {
+     "id": "home-342",
+     "providerId": 342,
+     "name": "Roefs",
+     "num": 22,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-346",
+     "providerId": 346,
+     "name": "Mandava",
+     "num": 17,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-355",
+     "providerId": 355,
+     "name": "O'Nien",
+     "num": 13,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-721",
+     "providerId": 721,
+     "name": "Danso",
+     "num": 4,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-343",
+     "providerId": 343,
+     "name": "Mukiele",
+     "num": 20,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-347",
+     "providerId": 347,
+     "name": "Hume",
+     "num": 32,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 25,
+     "y": 62
+    },
+    {
+     "id": "home-37161",
+     "providerId": 37161,
+     "name": "Ahoka",
+     "num": 29,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 25,
+     "y": 38
+    },
+    {
+     "id": "home-349",
+     "providerId": 349,
+     "name": "Sadiki",
+     "num": 27,
+     "pos": "RW",
+     "role": "MID",
+     "x": 35,
+     "y": 84
+    },
+    {
+     "id": "home-7347",
+     "providerId": 7347,
+     "name": "Angulo",
+     "num": 10,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
+    },
+    {
+     "id": "home-350",
+     "providerId": 350,
+     "name": "Talbi",
+     "num": 7,
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
+    },
+    {
+     "id": "home-353",
+     "providerId": 353,
+     "name": "Isidor",
+     "num": 18,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
+    }
+   ],
+   "bench": []
+  },
+  "away": {
+   "code": "HUL",
+   "name": "Hull City",
+   "nick": "Hull",
+   "providerId": 204,
+   "coach": null,
+   "formation": "5-3-2",
+   "derivedShape": true,
+   "players": [
+    {
+     "id": "away-3476",
+     "providerId": 3476,
+     "name": "Tzolakis",
+     "num": 19,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-6706",
+     "providerId": 6706,
+     "name": "Ajayi",
+     "num": 6,
+     "pos": "RWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 12
+    },
+    {
+     "id": "away-6184",
+     "providerId": 6184,
+     "name": "Egan",
+     "num": 15,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 84,
+     "y": 30
+    },
+    {
+     "id": "away-906",
+     "providerId": 906,
+     "name": "Mendy",
+     "num": 32,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 86,
+     "y": 50
+    },
+    {
+     "id": "away-6055",
+     "providerId": 6055,
+     "name": "Thomas",
+     "num": 7,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 84,
+     "y": 70
+    },
+    {
+     "id": "away-6187",
+     "providerId": 6187,
+     "name": "Belloumi",
+     "num": 10,
+     "pos": "LWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 88
+    },
+    {
+     "id": "away-6188",
+     "providerId": 6188,
+     "name": "Slater",
+     "num": 27,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 70,
+     "y": 32
+    },
+    {
+     "id": "away-4189",
+     "providerId": 4189,
+     "name": "Gourna-Douath",
+     "num": 29,
+     "pos": "CM",
+     "role": "MID",
+     "x": 72,
+     "y": 50
+    },
+    {
+     "id": "away-3482",
+     "providerId": 3482,
+     "name": "Mouzakitis",
+     "num": 36,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 70,
+     "y": 68
+    },
+    {
+     "id": "away-6803",
+     "providerId": 6803,
+     "name": "Gelhardt",
+     "num": 11,
+     "pos": "RS",
+     "role": "FWD",
+     "x": 58,
+     "y": 40
+    },
+    {
+     "id": "away-2425",
+     "providerId": 2425,
+     "name": "Ansah",
+     "num": 28,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 58,
+     "y": 60
+    }
+   ],
+   "bench": []
+  }
+ },
+ "kickoff": "2027-01-02T15:00:00+00:00",
+ "venue": null,
+ "fetchedAt": "2027-01-01T17:57:09.084Z"
+}

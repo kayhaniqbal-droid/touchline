@@ -1246,11 +1246,60 @@
    "away": "BHA",
    "confirmed": true
   },
+  "209715": {
+   "kickoff": "2027-01-02T15:00:00+00:00",
+   "status": "notstarted",
+   "home": "ARS",
+   "away": "IPS",
+   "confirmed": false
+  },
+  "209716": {
+   "kickoff": "2027-01-02T17:30:00+00:00",
+   "status": "notstarted",
+   "home": "BOU",
+   "away": "AVL",
+   "confirmed": false
+  },
+  "209717": {
+   "kickoff": "2027-01-02T15:00:00+00:00",
+   "status": "notstarted",
+   "home": "BRE",
+   "away": "CRY",
+   "confirmed": false
+  },
+  "209718": {
+   "kickoff": "2027-01-02T12:30:00+00:00",
+   "status": "notstarted",
+   "home": "BHA",
+   "away": "MUN",
+   "confirmed": false
+  },
   "209720": {
    "kickoff": "2027-01-01T20:00:00+00:00",
    "status": "notstarted",
    "home": "LEE",
    "away": "EVE",
+   "confirmed": false
+  },
+  "209721": {
+   "kickoff": "2027-01-02T15:00:00+00:00",
+   "status": "notstarted",
+   "home": "LIV",
+   "away": "COV",
+   "confirmed": false
+  },
+  "209723": {
+   "kickoff": "2027-01-02T15:00:00+00:00",
+   "status": "notstarted",
+   "home": "NFO",
+   "away": "FUL",
+   "confirmed": false
+  },
+  "209724": {
+   "kickoff": "2027-01-02T15:00:00+00:00",
+   "status": "notstarted",
+   "home": "SUN",
+   "away": "HUL",
    "confirmed": false
   },
   "642951": {
@@ -1262,5 +1311,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2026-12-31T23:59:53.287Z"
+ "updatedAt": "2027-01-01T17:57:15.097Z"
 }
