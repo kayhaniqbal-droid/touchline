@@ -1,7 +1,7 @@
 {
  "fixtureId": 209723,
- "minute": 88,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 1,
   "away": 0
@@ -28,20 +28,20 @@
      "y": 50
     },
     {
-     "id": "home-1228",
-     "providerId": 1228,
-     "name": "Diomande",
-     "num": 2,
+     "id": "home-557",
+     "providerId": 557,
+     "name": "Jair",
+     "num": 23,
      "pos": "RCB",
      "role": "DEF",
      "x": 14,
      "y": 72
     },
     {
-     "id": "home-557",
-     "providerId": 557,
-     "name": "Jair",
-     "num": 23,
+     "id": "home-1228",
+     "providerId": 1228,
+     "name": "Diomande",
+     "num": 2,
      "pos": "CB",
      "role": "DEF",
      "x": 12,
@@ -68,19 +68,19 @@
      "y": 90
     },
     {
-     "id": "home-2871",
-     "providerId": 2871,
-     "name": "Netz",
-     "num": 25,
+     "id": "home-560",
+     "providerId": 560,
+     "name": "McAtee",
+     "num": null,
      "pos": "RCM",
      "role": "MID",
      "x": 25,
      "y": 60
     },
     {
-     "id": "home-560",
-     "providerId": 560,
-     "name": "McAtee",
+     "id": "home-554",
+     "providerId": 554,
+     "name": "Yates",
      "num": null,
      "pos": "LCM",
      "role": "MID",
@@ -88,29 +88,29 @@
      "y": 40
     },
     {
-     "id": "home-554",
-     "providerId": 554,
-     "name": "Yates",
-     "num": null,
+     "id": "home-2871",
+     "providerId": 2871,
+     "name": "Netz",
+     "num": 25,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
      "y": 10
     },
     {
-     "id": "home-550",
-     "providerId": 550,
-     "name": "Gibbs-White",
-     "num": 10,
+     "id": "home-553",
+     "providerId": 553,
+     "name": "Hudson Odoi",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 38,
      "y": 66
     },
     {
-     "id": "home-553",
-     "providerId": 553,
-     "name": "Hudson Odoi",
+     "id": "home-555",
+     "providerId": 555,
+     "name": "Domínguez",
      "num": null,
      "pos": "LAM",
      "role": "FWD",
@@ -126,7 +126,7 @@
    "nick": "Fulham",
    "providerId": 6,
    "coach": null,
-   "formation": "4-2-3-1",
+   "formation": "3-4-2-1",
    "derivedShape": true,
    "players": [
     {
@@ -140,94 +140,94 @@
      "y": 50
     },
     {
-     "id": "away-89105",
-     "providerId": 89105,
-     "name": "Zepa",
-     "num": null,
-     "pos": "RB",
-     "role": "DEF",
-     "x": 82,
-     "y": 15
-    },
-    {
      "id": "away-2761",
      "providerId": 2761,
      "name": "Affengruber",
      "num": 22,
      "pos": "RCB",
      "role": "DEF",
-     "x": 87,
-     "y": 37
+     "x": 86,
+     "y": 28
     },
     {
      "id": "away-824",
      "providerId": 824,
      "name": "Tete",
      "num": null,
-     "pos": "LCB",
+     "pos": "CB",
      "role": "DEF",
-     "x": 87,
-     "y": 63
+     "x": 88,
+     "y": 50
     },
     {
      "id": "away-826",
      "providerId": 826,
      "name": "Bassey",
      "num": 3,
-     "pos": "LB",
+     "pos": "LCB",
      "role": "DEF",
-     "x": 82,
-     "y": 85
+     "x": 86,
+     "y": 72
     },
     {
-     "id": "away-838",
-     "providerId": 838,
-     "name": "Kevin",
+     "id": "away-89105",
+     "providerId": 89105,
+     "name": "Zepa",
      "num": null,
-     "pos": "RDM",
+     "pos": "RWB",
      "role": "MID",
-     "x": 75,
-     "y": 38
-    },
-    {
-     "id": "away-6969",
-     "providerId": 6969,
-     "name": "Charles",
-     "num": 19,
-     "pos": "LDM",
-     "role": "MID",
-     "x": 75,
-     "y": 62
+     "x": 72,
+     "y": 10
     },
     {
      "id": "away-829",
      "providerId": 829,
      "name": "Berge",
      "num": 16,
-     "pos": "RW",
+     "pos": "RCM",
      "role": "MID",
-     "x": 65,
-     "y": 16
+     "x": 75,
+     "y": 40
     },
     {
-     "id": "away-831",
-     "providerId": 831,
-     "name": "Smith Rowe",
-     "num": null,
-     "pos": "AM",
+     "id": "away-6969",
+     "providerId": 6969,
+     "name": "Charles",
+     "num": 19,
+     "pos": "LCM",
      "role": "MID",
-     "x": 66,
-     "y": 50
+     "x": 75,
+     "y": 60
+    },
+    {
+     "id": "away-838",
+     "providerId": 838,
+     "name": "Kevin",
+     "num": null,
+     "pos": "LWB",
+     "role": "MID",
+     "x": 72,
+     "y": 90
     },
     {
      "id": "away-600",
      "providerId": 600,
      "name": "García",
      "num": null,
-     "pos": "LW",
-     "role": "MID",
-     "x": 65,
-     "y": 84
+     "pos": "RAM",
+     "role": "FWD",
+     "x": 62,
+     "y": 34
+    },
+    {
+     "id": "away-831",
+     "providerId": 831,
+     "name": "Smith Rowe",
+     "num": null,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 62,
+     "y": 66
     },
     {
      "id": "away-4095",
@@ -245,5 +245,5 @@
  },
  "kickoff": "2027-01-02T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2027-01-02T16:47:02.959Z"
+ "fetchedAt": "2027-01-02T17:29:38.710Z"
 }

@@ -1,7 +1,7 @@
 {
  "fixtureId": 209715,
- "minute": 88,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 2,
   "away": 0
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-6160",
-     "providerId": 6160,
-     "name": "Greaves",
-     "num": 24,
+     "id": "away-6145",
+     "providerId": 6145,
+     "name": "O'Shea",
+     "num": 26,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -170,10 +170,10 @@
      "y": 37
     },
     {
-     "id": "away-6145",
-     "providerId": 6145,
-     "name": "O'Shea",
-     "num": 26,
+     "id": "away-6160",
+     "providerId": 6160,
+     "name": "Greaves",
+     "num": 24,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
@@ -190,20 +190,20 @@
      "y": 85
     },
     {
-     "id": "away-6156",
-     "providerId": 6156,
-     "name": "Taylor",
-     "num": null,
+     "id": "away-6148",
+     "providerId": 6148,
+     "name": "Matusiwa",
+     "num": 5,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-6148",
-     "providerId": 6148,
-     "name": "Matusiwa",
-     "num": 5,
+     "id": "away-6156",
+     "providerId": 6156,
+     "name": "Taylor",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2027-01-02T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2027-01-02T16:47:04.618Z"
+ "fetchedAt": "2027-01-02T17:29:41.800Z"
 }

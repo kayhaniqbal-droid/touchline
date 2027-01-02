@@ -1,6 +1,6 @@
 {
  "fixtureId": 209717,
- "title": "Brentford 4–3 Crystal Palace",
+ "title": "Brentford 4–4 Crystal Palace",
  "lineupStatus": "confirmed",
  "phases": [
   {
@@ -22,18 +22,18 @@
      "y": 50
     },
     {
-     "id": "away-8981",
-     "name": "Disasi",
-     "num": 5,
+     "id": "away-423",
+     "name": "Richards",
+     "num": 26,
      "pos": "RCB",
      "role": "DEF",
      "x": 86,
      "y": 28
     },
     {
-     "id": "away-423",
-     "name": "Richards",
-     "num": 26,
+     "id": "away-8981",
+     "name": "Disasi",
+     "num": 5,
      "pos": "CB",
      "role": "DEF",
      "x": 88,
@@ -242,18 +242,18 @@
      "y": 50
     },
     {
-     "id": "away-8981",
-     "name": "Disasi",
-     "num": 5,
+     "id": "away-423",
+     "name": "Richards",
+     "num": 26,
      "pos": "RCB",
      "role": "DEF",
      "x": 86,
      "y": 28
     },
     {
-     "id": "away-423",
-     "name": "Richards",
-     "num": 26,
+     "id": "away-8981",
+     "name": "Disasi",
+     "num": 5,
      "pos": "CB",
      "role": "DEF",
      "x": 88,
@@ -462,18 +462,18 @@
      "y": 50
     },
     {
-     "id": "away-8981",
-     "name": "Disasi",
-     "num": 5,
+     "id": "away-423",
+     "name": "Richards",
+     "num": 26,
      "pos": "RCB",
      "role": "DEF",
      "x": 86,
      "y": 28
     },
     {
-     "id": "away-423",
-     "name": "Richards",
-     "num": 26,
+     "id": "away-8981",
+     "name": "Disasi",
+     "num": 5,
      "pos": "CB",
      "role": "DEF",
      "x": 88,

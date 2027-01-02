@@ -58,9 +58,9 @@
      "y": 90
     },
     {
-     "id": "home-346",
-     "name": "Mandava",
-     "num": 17,
+     "id": "home-1446",
+     "name": "Meunier",
+     "num": null,
      "pos": "RCM",
      "role": "MID",
      "x": 25,
@@ -76,9 +76,9 @@
      "y": 40
     },
     {
-     "id": "home-1446",
-     "name": "Meunier",
-     "num": null,
+     "id": "home-346",
+     "name": "Mandava",
+     "num": 17,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
@@ -132,54 +132,54 @@
      "y": 50
     },
     {
-     "id": "away-6706",
-     "name": "Ajayi",
-     "num": 6,
+     "id": "away-3923",
+     "name": "Norton-Cuffy",
+     "num": 18,
      "pos": "RWB",
      "role": "DEF",
      "x": 78,
      "y": 12
     },
     {
-     "id": "away-6184",
-     "name": "Egan",
-     "num": 15,
+     "id": "away-6706",
+     "name": "Ajayi",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 84,
      "y": 30
     },
     {
-     "id": "away-12179",
-     "name": "Herrington",
-     "num": 22,
+     "id": "away-6184",
+     "name": "Egan",
+     "num": 15,
      "pos": "CB",
      "role": "DEF",
      "x": 86,
      "y": 50
     },
     {
-     "id": "away-6183",
-     "name": "Coyle",
-     "num": 2,
+     "id": "away-12179",
+     "name": "Herrington",
+     "num": 22,
      "pos": "LCB",
      "role": "DEF",
      "x": 84,
      "y": 70
     },
     {
-     "id": "away-3923",
-     "name": "Norton-Cuffy",
-     "num": 18,
+     "id": "away-6183",
+     "name": "Coyle",
+     "num": 2,
      "pos": "LWB",
      "role": "DEF",
      "x": 78,
      "y": 88
     },
     {
-     "id": "away-6189",
-     "name": "Crooks",
-     "num": 25,
+     "id": "away-6188",
+     "name": "Slater",
+     "num": 27,
      "pos": "RCM",
      "role": "MID",
      "x": 70,
@@ -195,27 +195,27 @@
      "y": 50
     },
     {
-     "id": "away-6188",
-     "name": "Slater",
-     "num": 27,
+     "id": "away-6189",
+     "name": "Crooks",
+     "num": 25,
      "pos": "LCM",
      "role": "MID",
      "x": 70,
      "y": 68
     },
     {
-     "id": "away-6055",
-     "name": "Thomas",
-     "num": 7,
+     "id": "away-6187",
+     "name": "Belloumi",
+     "num": null,
      "pos": "RS",
      "role": "FWD",
      "x": 58,
      "y": 40
     },
     {
-     "id": "away-6187",
-     "name": "Belloumi",
-     "num": null,
+     "id": "away-6055",
+     "name": "Thomas",
+     "num": 7,
      "pos": "LS",
      "role": "FWD",
      "x": 58,
@@ -278,9 +278,9 @@
      "y": 90
     },
     {
-     "id": "home-346",
-     "name": "Mandava",
-     "num": 17,
+     "id": "home-1446",
+     "name": "Meunier",
+     "num": null,
      "pos": "RCM",
      "role": "MID",
      "x": 25,
@@ -296,9 +296,9 @@
      "y": 40
     },
     {
-     "id": "home-1446",
-     "name": "Meunier",
-     "num": null,
+     "id": "home-346",
+     "name": "Mandava",
+     "num": 17,
      "pos": "LWB",
      "role": "MID",
      "x": 28,
@@ -352,54 +352,54 @@
      "y": 50
     },
     {
-     "id": "away-6706",
-     "name": "Ajayi",
-     "num": 6,
+     "id": "away-3923",
+     "name": "Norton-Cuffy",
+     "num": 18,
      "pos": "RWB",
      "role": "DEF",
      "x": 78,
      "y": 12
     },
     {
-     "id": "away-6184",
-     "name": "Egan",
-     "num": 15,
+     "id": "away-6706",
+     "name": "Ajayi",
+     "num": 6,
      "pos": "RCB",
      "role": "DEF",
      "x": 84,
      "y": 30
     },
     {
-     "id": "away-12179",
-     "name": "Herrington",
-     "num": 22,
+     "id": "away-6184",
+     "name": "Egan",
+     "num": 15,
      "pos": "CB",
      "role": "DEF",
      "x": 86,
      "y": 50
     },
     {
-     "id": "away-6183",
-     "name": "Coyle",
-     "num": 2,
+     "id": "away-12179",
+     "name": "Herrington",
+     "num": 22,
      "pos": "LCB",
      "role": "DEF",
      "x": 84,
      "y": 70
     },
     {
-     "id": "away-3923",
-     "name": "Norton-Cuffy",
-     "num": 18,
+     "id": "away-6183",
+     "name": "Coyle",
+     "num": 2,
      "pos": "LWB",
      "role": "DEF",
      "x": 78,
      "y": 88
     },
     {
-     "id": "away-6189",
-     "name": "Crooks",
-     "num": 25,
+     "id": "away-6188",
+     "name": "Slater",
+     "num": 27,
      "pos": "RCM",
      "role": "MID",
      "x": 70,
@@ -415,26 +415,136 @@
      "y": 50
     },
     {
-     "id": "away-6188",
-     "name": "Slater",
-     "num": 27,
+     "id": "away-6189",
+     "name": "Crooks",
+     "num": 25,
      "pos": "LCM",
      "role": "MID",
      "x": 70,
      "y": 68
     },
     {
-     "id": "away-6055",
-     "name": "Thomas",
-     "num": 7,
+     "id": "away-6187",
+     "name": "Belloumi",
+     "num": null,
      "pos": "RS",
      "role": "FWD",
      "x": 58,
      "y": 40
     },
     {
+     "id": "away-6055",
+     "name": "Thomas",
+     "num": 7,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 58,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "id": "shift-away-88-like-for-like",
+   "minute": 88,
+   "side": "away",
+   "name": "88' Hull freshen it up",
+   "note": "Ansah on for Thomas on 88', same job.",
+   "ruleId": "like-for-like",
+   "formation": "5-3-2",
+   "players": [
+    {
+     "id": "away-3476",
+     "name": "Tzolakis",
+     "num": 19,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-3923",
+     "name": "Norton-Cuffy",
+     "num": 18,
+     "pos": "RWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 12
+    },
+    {
+     "id": "away-6706",
+     "name": "Ajayi",
+     "num": 6,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 84,
+     "y": 30
+    },
+    {
+     "id": "away-6184",
+     "name": "Egan",
+     "num": 15,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 86,
+     "y": 50
+    },
+    {
+     "id": "away-12179",
+     "name": "Herrington",
+     "num": 22,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 84,
+     "y": 70
+    },
+    {
+     "id": "away-6183",
+     "name": "Coyle",
+     "num": 2,
+     "pos": "LWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 88
+    },
+    {
+     "id": "away-6188",
+     "name": "Slater",
+     "num": 27,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 70,
+     "y": 32
+    },
+    {
+     "id": "away-6197",
+     "name": "Gyabi",
+     "num": null,
+     "pos": "CM",
+     "role": "MID",
+     "x": 72,
+     "y": 50
+    },
+    {
+     "id": "away-6189",
+     "name": "Crooks",
+     "num": 25,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 70,
+     "y": 68
+    },
+    {
      "id": "away-6187",
      "name": "Belloumi",
+     "num": null,
+     "pos": "RS",
+     "role": "FWD",
+     "x": 58,
+     "y": 40
+    },
+    {
+     "id": "away-2425",
+     "name": "Ansah",
      "num": null,
      "pos": "LS",
      "role": "FWD",

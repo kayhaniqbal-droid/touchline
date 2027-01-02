@@ -1,10 +1,10 @@
 {
  "fixtureId": 209717,
- "minute": 88,
- "status": "2nd_half",
+ "minute": 90,
+ "status": "FT",
  "goals": {
   "home": 4,
-  "away": 3
+  "away": 4
  },
  "lineupsConfirmed": true,
  "teams": {
@@ -150,20 +150,20 @@
      "y": 50
     },
     {
-     "id": "away-8981",
-     "providerId": 8981,
-     "name": "Disasi",
-     "num": 5,
+     "id": "away-423",
+     "providerId": 423,
+     "name": "Richards",
+     "num": 26,
      "pos": "RCB",
      "role": "DEF",
      "x": 86,
      "y": 28
     },
     {
-     "id": "away-423",
-     "providerId": 423,
-     "name": "Richards",
-     "num": 26,
+     "id": "away-8981",
+     "providerId": 8981,
+     "name": "Disasi",
+     "num": 5,
      "pos": "CB",
      "role": "DEF",
      "x": 88,
@@ -255,5 +255,5 @@
  },
  "kickoff": "2027-01-02T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2027-01-02T16:47:04.079Z"
+ "fetchedAt": "2027-01-02T17:29:40.695Z"
 }

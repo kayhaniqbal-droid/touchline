@@ -132,9 +132,9 @@
      "y": 50
     },
     {
-     "id": "away-6160",
-     "name": "Greaves",
-     "num": 24,
+     "id": "away-6145",
+     "name": "O'Shea",
+     "num": 26,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -150,9 +150,9 @@
      "y": 37
     },
     {
-     "id": "away-6145",
-     "name": "O'Shea",
-     "num": 26,
+     "id": "away-6160",
+     "name": "Greaves",
+     "num": 24,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
@@ -168,18 +168,18 @@
      "y": 85
     },
     {
-     "id": "away-409",
-     "name": "Luís",
-     "num": 12,
+     "id": "away-6148",
+     "name": "Matusiwa",
+     "num": 5,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-6148",
-     "name": "Matusiwa",
-     "num": 5,
+     "id": "away-409",
+     "name": "Luís",
+     "num": 12,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
@@ -242,9 +242,9 @@
      "y": 50
     },
     {
-     "id": "away-6160",
-     "name": "Greaves",
-     "num": 24,
+     "id": "away-6145",
+     "name": "O'Shea",
+     "num": 26,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -260,9 +260,9 @@
      "y": 37
     },
     {
-     "id": "away-6145",
-     "name": "O'Shea",
-     "num": 26,
+     "id": "away-6160",
+     "name": "Greaves",
+     "num": 24,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
@@ -278,18 +278,18 @@
      "y": 85
     },
     {
-     "id": "away-409",
-     "name": "Luís",
-     "num": 12,
+     "id": "away-6148",
+     "name": "Matusiwa",
+     "num": 5,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-6148",
-     "name": "Matusiwa",
-     "num": 5,
+     "id": "away-409",
+     "name": "Luís",
+     "num": 12,
      "pos": "LDM",
      "role": "MID",
      "x": 75,
@@ -462,9 +462,9 @@
      "y": 50
     },
     {
-     "id": "away-6160",
-     "name": "Greaves",
-     "num": 24,
+     "id": "away-6145",
+     "name": "O'Shea",
+     "num": 26,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -480,9 +480,9 @@
      "y": 37
     },
     {
-     "id": "away-6145",
-     "name": "O'Shea",
-     "num": 26,
+     "id": "away-6160",
+     "name": "Greaves",
+     "num": 24,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
@@ -498,18 +498,18 @@
      "y": 85
     },
     {
-     "id": "away-6156",
-     "name": "Taylor",
-     "num": null,
+     "id": "away-6148",
+     "name": "Matusiwa",
+     "num": 5,
      "pos": "RDM",
      "role": "MID",
      "x": 75,
      "y": 38
     },
     {
-     "id": "away-6148",
-     "name": "Matusiwa",
-     "num": 5,
+     "id": "away-6156",
+     "name": "Taylor",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 75,

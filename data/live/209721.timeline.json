@@ -1,6 +1,6 @@
 {
  "fixtureId": 209721,
- "title": "Liverpool FC 1–1 Coventry City",
+ "title": "Liverpool FC 2–1 Coventry City",
  "lineupStatus": "confirmed",
  "phases": [
   {
@@ -76,18 +76,18 @@
      "y": 38
     },
     {
-     "id": "home-330",
-     "name": "Wirtz",
-     "num": 7,
+     "id": "home-341",
+     "name": "Ngumoha",
+     "num": 73,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-341",
-     "name": "Ngumoha",
-     "num": 73,
+     "id": "home-330",
+     "name": "Wirtz",
+     "num": 7,
      "pos": "AM",
      "role": "MID",
      "x": 34,
@@ -186,18 +186,18 @@
      "y": 38
     },
     {
-     "id": "home-330",
-     "name": "Wirtz",
-     "num": 7,
+     "id": "home-341",
+     "name": "Ngumoha",
+     "num": 73,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-341",
-     "name": "Ngumoha",
-     "num": 73,
+     "id": "home-330",
+     "name": "Wirtz",
+     "num": 7,
      "pos": "AM",
      "role": "MID",
      "x": 34,
@@ -260,9 +260,9 @@
      "y": 50
     },
     {
-     "id": "away-6424",
-     "name": "DaSilva",
-     "num": 3,
+     "id": "away-4708",
+     "name": "Mfuni",
+     "num": 12,
      "pos": "LCB",
      "role": "DEF",
      "x": 86,
@@ -278,45 +278,45 @@
      "y": 10
     },
     {
-     "id": "away-4708",
-     "name": "Mfuni",
-     "num": 12,
+     "id": "away-16696",
+     "name": "Yirenkyi",
+     "num": 8,
      "pos": "RCM",
      "role": "MID",
      "x": 75,
      "y": 40
     },
     {
-     "id": "away-16696",
-     "name": "Yirenkyi",
-     "num": 8,
+     "id": "away-6425",
+     "name": "Torp",
+     "num": 29,
      "pos": "LCM",
      "role": "MID",
      "x": 75,
      "y": 60
     },
     {
-     "id": "away-6689",
-     "name": "Sakamoto",
-     "num": null,
+     "id": "away-6424",
+     "name": "DaSilva",
+     "num": 3,
      "pos": "LWB",
      "role": "MID",
      "x": 72,
      "y": 90
     },
     {
-     "id": "away-6425",
-     "name": "Torp",
-     "num": 29,
+     "id": "away-6427",
+     "name": "Rudoni",
+     "num": 5,
      "pos": "RAM",
      "role": "FWD",
      "x": 62,
      "y": 34
     },
     {
-     "id": "away-6427",
-     "name": "Rudoni",
-     "num": 5,
+     "id": "away-6689",
+     "name": "Sakamoto",
+     "num": null,
      "pos": "LAM",
      "role": "FWD",
      "x": 62,
@@ -370,9 +370,9 @@
      "y": 50
     },
     {
-     "id": "away-6424",
-     "name": "DaSilva",
-     "num": 3,
+     "id": "away-4708",
+     "name": "Mfuni",
+     "num": 12,
      "pos": "LCB",
      "role": "DEF",
      "x": 86,
@@ -388,44 +388,44 @@
      "y": 10
     },
     {
-     "id": "away-4708",
-     "name": "Mfuni",
-     "num": 12,
+     "id": "away-16696",
+     "name": "Yirenkyi",
+     "num": 8,
      "pos": "RCM",
      "role": "MID",
      "x": 75,
      "y": 40
     },
     {
-     "id": "away-16696",
-     "name": "Yirenkyi",
-     "num": 8,
+     "id": "away-6425",
+     "name": "Torp",
+     "num": 29,
      "pos": "LCM",
      "role": "MID",
      "x": 75,
      "y": 60
     },
     {
-     "id": "away-6689",
-     "name": "Sakamoto",
-     "num": null,
+     "id": "away-6424",
+     "name": "DaSilva",
+     "num": 3,
      "pos": "LWB",
      "role": "MID",
      "x": 72,
      "y": 90
     },
     {
-     "id": "away-6425",
-     "name": "Torp",
-     "num": 29,
+     "id": "away-6435",
+     "name": "Simms",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 62,
      "y": 34
     },
     {
-     "id": "away-6435",
-     "name": "Simms",
+     "id": "away-6689",
+     "name": "Sakamoto",
      "num": null,
      "pos": "LAM",
      "role": "FWD",
@@ -516,18 +516,18 @@
      "y": 38
     },
     {
-     "id": "home-330",
-     "name": "Wirtz",
-     "num": 7,
+     "id": "home-341",
+     "name": "Ngumoha",
+     "num": 73,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-341",
-     "name": "Ngumoha",
-     "num": 73,
+     "id": "home-330",
+     "name": "Wirtz",
+     "num": 7,
      "pos": "AM",
      "role": "MID",
      "x": 34,
@@ -537,6 +537,116 @@
      "id": "home-2261",
      "name": "Barcola",
      "num": 29,
+     "pos": "LW",
+     "role": "MID",
+     "x": 35,
+     "y": 16
+    },
+    {
+     "id": "home-2668",
+     "name": "Muñoz",
+     "num": null,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-home-90-like-for-like",
+   "minute": 90,
+   "side": "home",
+   "name": "90' Liverpool freshen it up",
+   "note": "Koumas on for Barcola on 90', same job.",
+   "ruleId": "like-for-like",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "id": "home-322",
+     "name": "Alisson",
+     "num": 1,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-340",
+     "name": "Nyoni",
+     "num": null,
+     "pos": "RB",
+     "role": "DEF",
+     "x": 18,
+     "y": 85
+    },
+    {
+     "id": "home-3661",
+     "name": "Araújo",
+     "num": 33,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 63
+    },
+    {
+     "id": "home-323",
+     "name": "Gomez",
+     "num": null,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 13,
+     "y": 37
+    },
+    {
+     "id": "home-337",
+     "name": "Chiesa",
+     "num": null,
+     "pos": "LB",
+     "role": "DEF",
+     "x": 18,
+     "y": 15
+    },
+    {
+     "id": "home-329",
+     "name": "Szoboszlai",
+     "num": 8,
+     "pos": "RDM",
+     "role": "MID",
+     "x": 25,
+     "y": 62
+    },
+    {
+     "id": "home-328",
+     "name": "Mac Allister",
+     "num": 10,
+     "pos": "LDM",
+     "role": "MID",
+     "x": 25,
+     "y": 38
+    },
+    {
+     "id": "home-341",
+     "name": "Ngumoha",
+     "num": 73,
+     "pos": "RW",
+     "role": "MID",
+     "x": 35,
+     "y": 84
+    },
+    {
+     "id": "home-330",
+     "name": "Wirtz",
+     "num": 7,
+     "pos": "AM",
+     "role": "MID",
+     "x": 34,
+     "y": 50
+    },
+    {
+     "id": "home-6098",
+     "name": "Koumas",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 35,

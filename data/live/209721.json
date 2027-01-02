@@ -1,9 +1,9 @@
 {
  "fixtureId": 209721,
  "minute": 90,
- "status": "2nd_half",
+ "status": "FT",
  "goals": {
-  "home": 1,
+  "home": 2,
   "away": 1
  },
  "lineupsConfirmed": true,
@@ -88,30 +88,30 @@
      "y": 38
     },
     {
-     "id": "home-330",
-     "providerId": 330,
-     "name": "Wirtz",
-     "num": 7,
+     "id": "home-341",
+     "providerId": 341,
+     "name": "Ngumoha",
+     "num": 73,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-341",
-     "providerId": 341,
-     "name": "Ngumoha",
-     "num": 73,
+     "id": "home-330",
+     "providerId": 330,
+     "name": "Wirtz",
+     "num": 7,
      "pos": "AM",
      "role": "MID",
      "x": 34,
      "y": 50
     },
     {
-     "id": "home-2261",
-     "providerId": 2261,
-     "name": "Barcola",
-     "num": 29,
+     "id": "home-6098",
+     "providerId": 6098,
+     "name": "Koumas",
+     "num": null,
      "pos": "LW",
      "role": "MID",
      "x": 35,
@@ -170,10 +170,10 @@
      "y": 50
     },
     {
-     "id": "away-6424",
-     "providerId": 6424,
-     "name": "DaSilva",
-     "num": 3,
+     "id": "away-4708",
+     "providerId": 4708,
+     "name": "Mfuni",
+     "num": 12,
      "pos": "LCB",
      "role": "DEF",
      "x": 86,
@@ -190,49 +190,49 @@
      "y": 10
     },
     {
-     "id": "away-4708",
-     "providerId": 4708,
-     "name": "Mfuni",
-     "num": 12,
+     "id": "away-16696",
+     "providerId": 16696,
+     "name": "Yirenkyi",
+     "num": 8,
      "pos": "RCM",
      "role": "MID",
      "x": 75,
      "y": 40
     },
     {
-     "id": "away-16696",
-     "providerId": 16696,
-     "name": "Yirenkyi",
-     "num": 8,
+     "id": "away-6425",
+     "providerId": 6425,
+     "name": "Torp",
+     "num": 29,
      "pos": "LCM",
      "role": "MID",
      "x": 75,
      "y": 60
     },
     {
-     "id": "away-6689",
-     "providerId": 6689,
-     "name": "Sakamoto",
-     "num": null,
+     "id": "away-6424",
+     "providerId": 6424,
+     "name": "DaSilva",
+     "num": 3,
      "pos": "LWB",
      "role": "MID",
      "x": 72,
      "y": 90
     },
     {
-     "id": "away-6425",
-     "providerId": 6425,
-     "name": "Torp",
-     "num": 29,
+     "id": "away-6435",
+     "providerId": 6435,
+     "name": "Simms",
+     "num": null,
      "pos": "RAM",
      "role": "FWD",
      "x": 62,
      "y": 34
     },
     {
-     "id": "away-6435",
-     "providerId": 6435,
-     "name": "Simms",
+     "id": "away-6689",
+     "providerId": 6689,
+     "name": "Sakamoto",
      "num": null,
      "pos": "LAM",
      "role": "FWD",
@@ -255,5 +255,5 @@
  },
  "kickoff": "2027-01-02T15:00:00+00:00",
  "venue": null,
- "fetchedAt": "2027-01-02T16:47:03.519Z"
+ "fetchedAt": "2027-01-02T17:29:39.564Z"
 }
