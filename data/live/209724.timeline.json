@@ -1,7 +1,448 @@
 {
  "fixtureId": 209724,
- "title": "Sunderland 0–0 Hull City",
- "lineupStatus": "predicted",
- "phases": [],
+ "title": "Sunderland 0–1 Hull City",
+ "lineupStatus": "confirmed",
+ "phases": [
+  {
+   "id": "shift-home-61-like-for-like",
+   "minute": 61,
+   "side": "home",
+   "name": "61' Sunderland freshen it up",
+   "note": "Meunier on for Ahoka on 61', same job.",
+   "ruleId": "like-for-like",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "id": "home-342",
+     "name": "Roefs",
+     "num": 22,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-343",
+     "name": "Mukiele",
+     "num": 20,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 72
+    },
+    {
+     "id": "home-721",
+     "name": "Danso",
+     "num": 4,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 12,
+     "y": 50
+    },
+    {
+     "id": "home-355",
+     "name": "O'Nien",
+     "num": 13,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 28
+    },
+    {
+     "id": "home-347",
+     "name": "Hume",
+     "num": 32,
+     "pos": "RWB",
+     "role": "MID",
+     "x": 28,
+     "y": 90
+    },
+    {
+     "id": "home-346",
+     "name": "Mandava",
+     "num": 17,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 25,
+     "y": 60
+    },
+    {
+     "id": "home-349",
+     "name": "Sadiki",
+     "num": 27,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 25,
+     "y": 40
+    },
+    {
+     "id": "home-1446",
+     "name": "Meunier",
+     "num": null,
+     "pos": "LWB",
+     "role": "MID",
+     "x": 28,
+     "y": 10
+    },
+    {
+     "id": "home-351",
+     "name": "Le Fée",
+     "num": 28,
+     "pos": "RAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 66
+    },
+    {
+     "id": "home-7347",
+     "name": "Angulo",
+     "num": 10,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 34
+    },
+    {
+     "id": "home-353",
+     "name": "Isidor",
+     "num": 18,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-away-71-like-for-like",
+   "minute": 71,
+   "side": "away",
+   "name": "71' Hull freshen it up",
+   "note": "Belloumi on for Cho on 71', same job.",
+   "ruleId": "like-for-like",
+   "formation": "5-3-2",
+   "players": [
+    {
+     "id": "away-3476",
+     "name": "Tzolakis",
+     "num": 19,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-6706",
+     "name": "Ajayi",
+     "num": 6,
+     "pos": "RWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 12
+    },
+    {
+     "id": "away-6184",
+     "name": "Egan",
+     "num": 15,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 84,
+     "y": 30
+    },
+    {
+     "id": "away-12179",
+     "name": "Herrington",
+     "num": 22,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 86,
+     "y": 50
+    },
+    {
+     "id": "away-6183",
+     "name": "Coyle",
+     "num": 2,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 84,
+     "y": 70
+    },
+    {
+     "id": "away-3923",
+     "name": "Norton-Cuffy",
+     "num": 18,
+     "pos": "LWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 88
+    },
+    {
+     "id": "away-6189",
+     "name": "Crooks",
+     "num": 25,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 70,
+     "y": 32
+    },
+    {
+     "id": "away-4189",
+     "name": "Gourna-Douath",
+     "num": 29,
+     "pos": "CM",
+     "role": "MID",
+     "x": 72,
+     "y": 50
+    },
+    {
+     "id": "away-6188",
+     "name": "Slater",
+     "num": 27,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 70,
+     "y": 68
+    },
+    {
+     "id": "away-6055",
+     "name": "Thomas",
+     "num": 7,
+     "pos": "RS",
+     "role": "FWD",
+     "x": 58,
+     "y": 40
+    },
+    {
+     "id": "away-6187",
+     "name": "Belloumi",
+     "num": null,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 58,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "id": "shift-home-76-double-change",
+   "minute": 76,
+   "side": "home",
+   "name": "76' Sunderland make a double change",
+   "note": "Rigg, Ballard and Mundle on together for Mukiele, Danso and Angulo on 76'.",
+   "ruleId": "double-change",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "id": "home-342",
+     "name": "Roefs",
+     "num": 22,
+     "pos": "GK",
+     "role": "GK",
+     "x": 4,
+     "y": 50
+    },
+    {
+     "id": "home-2369",
+     "name": "Rigg",
+     "num": null,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 72
+    },
+    {
+     "id": "home-344",
+     "name": "Ballard",
+     "num": null,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 12,
+     "y": 50
+    },
+    {
+     "id": "home-355",
+     "name": "O'Nien",
+     "num": 13,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 14,
+     "y": 28
+    },
+    {
+     "id": "home-347",
+     "name": "Hume",
+     "num": 32,
+     "pos": "RWB",
+     "role": "MID",
+     "x": 28,
+     "y": 90
+    },
+    {
+     "id": "home-346",
+     "name": "Mandava",
+     "num": 17,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 25,
+     "y": 60
+    },
+    {
+     "id": "home-349",
+     "name": "Sadiki",
+     "num": 27,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 25,
+     "y": 40
+    },
+    {
+     "id": "home-1446",
+     "name": "Meunier",
+     "num": null,
+     "pos": "LWB",
+     "role": "MID",
+     "x": 28,
+     "y": 10
+    },
+    {
+     "id": "home-351",
+     "name": "Le Fée",
+     "num": 28,
+     "pos": "RAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 66
+    },
+    {
+     "id": "home-359",
+     "name": "Mundle",
+     "num": null,
+     "pos": "LAM",
+     "role": "FWD",
+     "x": 38,
+     "y": 34
+    },
+    {
+     "id": "home-353",
+     "name": "Isidor",
+     "num": 18,
+     "pos": "ST",
+     "role": "FWD",
+     "x": 45,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "id": "shift-away-82-like-for-like",
+   "minute": 82,
+   "side": "away",
+   "name": "82' Hull freshen it up",
+   "note": "Gyabi on for Gourna-Douath on 82', same job.",
+   "ruleId": "like-for-like",
+   "formation": "5-3-2",
+   "players": [
+    {
+     "id": "away-3476",
+     "name": "Tzolakis",
+     "num": 19,
+     "pos": "GK",
+     "role": "GK",
+     "x": 96,
+     "y": 50
+    },
+    {
+     "id": "away-6706",
+     "name": "Ajayi",
+     "num": 6,
+     "pos": "RWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 12
+    },
+    {
+     "id": "away-6184",
+     "name": "Egan",
+     "num": 15,
+     "pos": "RCB",
+     "role": "DEF",
+     "x": 84,
+     "y": 30
+    },
+    {
+     "id": "away-12179",
+     "name": "Herrington",
+     "num": 22,
+     "pos": "CB",
+     "role": "DEF",
+     "x": 86,
+     "y": 50
+    },
+    {
+     "id": "away-6183",
+     "name": "Coyle",
+     "num": 2,
+     "pos": "LCB",
+     "role": "DEF",
+     "x": 84,
+     "y": 70
+    },
+    {
+     "id": "away-3923",
+     "name": "Norton-Cuffy",
+     "num": 18,
+     "pos": "LWB",
+     "role": "DEF",
+     "x": 78,
+     "y": 88
+    },
+    {
+     "id": "away-6189",
+     "name": "Crooks",
+     "num": 25,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 70,
+     "y": 32
+    },
+    {
+     "id": "away-6197",
+     "name": "Gyabi",
+     "num": null,
+     "pos": "CM",
+     "role": "MID",
+     "x": 72,
+     "y": 50
+    },
+    {
+     "id": "away-6188",
+     "name": "Slater",
+     "num": 27,
+     "pos": "LCM",
+     "role": "MID",
+     "x": 70,
+     "y": 68
+    },
+    {
+     "id": "away-6055",
+     "name": "Thomas",
+     "num": 7,
+     "pos": "RS",
+     "role": "FWD",
+     "x": 58,
+     "y": 40
+    },
+    {
+     "id": "away-6187",
+     "name": "Belloumi",
+     "num": null,
+     "pos": "LS",
+     "role": "FWD",
+     "x": 58,
+     "y": 60
+    }
+   ]
+  }
+ ],
  "shifts": []
 }

@@ -1,12 +1,12 @@
 {
  "fixtureId": 209718,
- "minute": 0,
- "status": "notstarted",
+ "minute": 90,
+ "status": "FT",
  "goals": {
-  "home": 0,
-  "away": 0
+  "home": 4,
+  "away": 2
  },
- "lineupsConfirmed": false,
+ "lineupsConfirmed": true,
  "teams": {
   "home": {
    "code": "BHA",
@@ -58,10 +58,10 @@
      "y": 37
     },
     {
-     "id": "home-3490",
-     "providerId": 3490,
-     "name": "Costinha",
-     "num": 20,
+     "id": "home-3202",
+     "providerId": 3202,
+     "name": "Hadjam",
+     "num": null,
      "pos": "LB",
      "role": "DEF",
      "x": 18,
@@ -78,50 +78,50 @@
      "y": 62
     },
     {
-     "id": "home-1614",
-     "providerId": 1614,
-     "name": "Andrés",
-     "num": 14,
+     "id": "home-483",
+     "providerId": 483,
+     "name": "Wieffer",
+     "num": null,
      "pos": "LDM",
      "role": "MID",
      "x": 25,
      "y": 38
     },
     {
-     "id": "home-2102",
-     "providerId": 2102,
-     "name": "Osman",
-     "num": 15,
+     "id": "home-3490",
+     "providerId": 3490,
+     "name": "Costinha",
+     "num": null,
      "pos": "RW",
      "role": "MID",
      "x": 35,
      "y": 84
     },
     {
-     "id": "home-488",
-     "providerId": 488,
-     "name": "Gómez",
-     "num": 25,
+     "id": "home-1632",
+     "providerId": 1632,
+     "name": "Ayari",
+     "num": null,
      "pos": "AM",
      "role": "MID",
      "x": 34,
      "y": 50
     },
     {
-     "id": "home-1633",
-     "providerId": 1633,
-     "name": "Rutter",
-     "num": 10,
+     "id": "home-491",
+     "providerId": 491,
+     "name": "De Cuyper",
+     "num": 29,
      "pos": "LW",
      "role": "MID",
      "x": 35,
      "y": 16
     },
     {
-     "id": "home-495",
-     "providerId": 495,
-     "name": "Kostoulas",
-     "num": 19,
+     "id": "home-1633",
+     "providerId": 1633,
+     "name": "Rutter",
+     "num": null,
      "pos": "ST",
      "role": "FWD",
      "x": 45,
@@ -136,7 +136,7 @@
    "nick": "Man Utd",
    "providerId": 17,
    "coach": null,
-   "formation": "4-2-3-1",
+   "formation": "4-4-2",
    "derivedShape": true,
    "players": [
     {
@@ -150,10 +150,10 @@
      "y": 50
     },
     {
-     "id": "away-1791",
-     "providerId": 1791,
-     "name": "Shaw",
-     "num": 23,
+     "id": "away-1792",
+     "providerId": 1792,
+     "name": "Diallo",
+     "num": null,
      "pos": "RB",
      "role": "DEF",
      "x": 82,
@@ -170,84 +170,84 @@
      "y": 37
     },
     {
-     "id": "away-1800",
-     "providerId": 1800,
-     "name": "Martínez",
-     "num": 6,
+     "id": "away-73804",
+     "providerId": 73804,
+     "name": "Armer",
+     "num": null,
      "pos": "LCB",
      "role": "DEF",
      "x": 87,
      "y": 63
     },
     {
-     "id": "away-1799",
-     "providerId": 1799,
-     "name": "Mazraoui",
-     "num": 3,
+     "id": "away-1801",
+     "providerId": 1801,
+     "name": "Dorgu",
+     "num": 13,
      "pos": "LB",
      "role": "DEF",
      "x": 82,
      "y": 85
     },
     {
-     "id": "away-514",
-     "providerId": 514,
-     "name": "Tielemans",
-     "num": 18,
-     "pos": "RDM",
+     "id": "away-1795",
+     "providerId": 1795,
+     "name": "Dalot",
+     "num": 2,
+     "pos": "RM",
      "role": "MID",
-     "x": 75,
-     "y": 38
+     "x": 68,
+     "y": 14
+    },
+    {
+     "id": "away-1798",
+     "providerId": 1798,
+     "name": "Zirkzee",
+     "num": null,
+     "pos": "RCM",
+     "role": "MID",
+     "x": 72,
+     "y": 40
     },
     {
      "id": "away-1802",
      "providerId": 1802,
      "name": "Mainoo",
      "num": 37,
-     "pos": "LDM",
+     "pos": "LCM",
      "role": "MID",
-     "x": 75,
-     "y": 62
+     "x": 72,
+     "y": 60
     },
     {
      "id": "away-1794",
      "providerId": 1794,
      "name": "Fernandes",
      "num": 8,
-     "pos": "RW",
+     "pos": "LM",
      "role": "MID",
-     "x": 65,
-     "y": 16
+     "x": 68,
+     "y": 86
     },
     {
-     "id": "away-1792",
-     "providerId": 1792,
-     "name": "Diallo",
-     "num": 16,
-     "pos": "AM",
-     "role": "MID",
-     "x": 66,
-     "y": 50
+     "id": "away-1807",
+     "providerId": 1807,
+     "name": "Lacey",
+     "num": null,
+     "pos": "RS",
+     "role": "FWD",
+     "x": 57,
+     "y": 40
     },
     {
      "id": "away-750",
      "providerId": 750,
      "name": "Rashford",
      "num": 9,
-     "pos": "LW",
-     "role": "MID",
-     "x": 65,
-     "y": 84
-    },
-    {
-     "id": "away-1796",
-     "providerId": 1796,
-     "name": "Mbeumo",
-     "num": 19,
-     "pos": "ST",
+     "pos": "LS",
      "role": "FWD",
-     "x": 55,
-     "y": 50
+     "x": 57,
+     "y": 60
     }
    ],
    "bench": []
@@ -255,5 +255,5 @@
  },
  "kickoff": "2027-01-02T12:30:00+00:00",
  "venue": null,
- "fetchedAt": "2027-01-02T00:29:16.337Z"
+ "fetchedAt": "2027-01-02T16:47:05.507Z"
 }
