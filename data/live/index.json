@@ -1274,6 +1274,13 @@
    "away": "MUN",
    "confirmed": false
   },
+  "209719": {
+   "kickoff": "2027-01-03T14:00:00+00:00",
+   "status": "notstarted",
+   "home": "CHE",
+   "away": "NEW",
+   "confirmed": false
+  },
   "209720": {
    "kickoff": "2027-01-01T20:00:00+00:00",
    "status": "FT",
@@ -1286,6 +1293,13 @@
    "status": "notstarted",
    "home": "LIV",
    "away": "COV",
+   "confirmed": false
+  },
+  "209722": {
+   "kickoff": "2027-01-03T16:30:00+00:00",
+   "status": "notstarted",
+   "home": "MCI",
+   "away": "TOT",
    "confirmed": false
   },
   "209723": {
@@ -1311,5 +1325,5 @@
   }
  },
  "note": "Written by scripts/fetch-lineups.mjs once an API key is configured.",
- "updatedAt": "2027-01-01T22:28:26.788Z"
+ "updatedAt": "2027-01-02T00:29:17.240Z"
 }
